@@ -1,21 +1,20 @@
 {
-  "gerado_em": "2026-11-28T00:36:47.894868-03:00",
+  "gerado_em": "2026-11-28T17:19:12.729165-03:00",
   "etapa": 2,
   "status_etapa": "EM_ANDAMENTO",
   "metodo": "inventario_todos_sem_prazo_com_diagnostico_sem_promocao_automatica",
   "sumario": {
-    "total_catalogo": 243,
+    "total_catalogo": 242,
     "sem_prazo_atuais": 212,
     "linha_de_base_historica": 168,
     "com_auditoria_de_link": 192,
     "nao_visitados_automaticamente": 20,
     "status_por_categoria": {
-      "bloqueio_editorial_a_conferir": 13,
+      "bloqueio_editorial_a_conferir": 19,
       "datas_ambiguas": 1,
       "falha_de_acesso_ou_formato": 71,
       "inscricoes_encerradas_confirmadas_por_errata": 1,
       "nao_extraido_do_link": 69,
-      "noticia_institucional_sem_inscricoes": 6,
       "pagina_agregadora_nao_e_edital": 1,
       "prazo_de_inscricao_encerrado": 50
     },
@@ -39,7 +38,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -60,7 +59,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -107,7 +106,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -128,7 +127,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -149,7 +148,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -170,7 +169,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -191,7 +190,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -212,7 +211,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -233,7 +232,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -276,7 +275,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -297,7 +296,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -567,7 +566,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T18:27:33.390385-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -966,7 +965,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -988,7 +987,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1031,7 +1030,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1053,7 +1052,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1075,7 +1074,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1097,7 +1096,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T16:39:22.583123-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1119,7 +1118,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T16:39:22.583123-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1141,7 +1140,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T16:39:22.583123-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1163,7 +1162,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T18:27:33.390385-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1185,7 +1184,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T18:27:33.390385-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1207,7 +1206,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T18:27:33.390385-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1229,7 +1228,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T18:27:33.390385-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1250,7 +1249,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T18:27:33.390385-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2067,7 +2066,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2088,7 +2087,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2109,7 +2108,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2130,7 +2129,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2151,7 +2150,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2172,7 +2171,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T16:39:22.583123-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2277,7 +2276,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2298,7 +2297,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2309,13 +2308,14 @@
       "titulo": "Fapern celebra 23 anos de contribuição à ciência e ao desenvolvimento do RN",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/fapern-celebra-23-anos-de-contribuicao-a-ciencia-e-ao-desenvolvimento-do-rn/",
-      "status": "noticia_institucional_sem_inscricoes",
-      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Noticia institucional sem edital ou candidaturas abertas.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
@@ -2340,7 +2340,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2361,7 +2361,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2382,7 +2382,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2403,7 +2403,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T16:39:22.583123-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2424,7 +2424,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T16:39:22.583123-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2435,13 +2435,14 @@
       "titulo": "Ciência Perto da Comunidade reúne mais de 400 estudantes em Serra de São Bento",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/ciencia-perto-da-comunidade-reune-mais-de-400-estudantes-em-serra-de-sao-bento/",
-      "status": "noticia_institucional_sem_inscricoes",
-      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Noticia institucional sem edital ou candidaturas abertas.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
@@ -2466,7 +2467,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T18:27:33.390385-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2487,7 +2488,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T18:27:33.390385-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2508,7 +2509,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T18:27:33.390385-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2519,13 +2520,14 @@
       "titulo": "Encontro reúne pesquisadores bolsistas da Fapern que atuam no Instituto Internacional de Física da UFRN",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/encontro-reune-pesquisadores-bolsistas-da-fapern-que-atuam-no-instituto-internacional-de-fisica-da-ufrn/",
-      "status": "noticia_institucional_sem_inscricoes",
-      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Noticia institucional sem edital ou candidaturas abertas.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
@@ -2540,15 +2542,16 @@
       "titulo": "Elas na Ciência: 2ª edição reúne pesquisadoras para debate",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/elas-na-ciencia-2a-edicao-reune-pesquisadoras-para-debate/",
-      "status": "noticia_institucional_sem_inscricoes",
-      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas.; Resumo curto para postagem automatica. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Noticia institucional sem edital ou candidaturas abertas.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
       "ultima_verificacao_automatica": "2026-11-27T18:27:33.390385-03:00",
@@ -2572,7 +2575,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T18:27:33.390385-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2731,12 +2734,13 @@
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/fapern-mais-inovadora-apresenta-produtos-em-seminario/",
       "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Noticia institucional sem edital ou candidaturas abertas.",
         "Prazo final nao identificado.",
         "Titulo com perfil de noticia lateral ou institucional."
       ],
@@ -2837,13 +2841,14 @@
       "titulo": "I SIMAC inicia debates sobre ciência e território no Vale do Assú",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/i-simac-inicia-debates-sobre-ciencia-e-territorio-no-vale-do-assu/",
-      "status": "noticia_institucional_sem_inscricoes",
-      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Noticia institucional sem edital ou candidaturas abertas.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
@@ -2859,12 +2864,13 @@
       "fonte": "FAPERN",
       "link_catalogado": "https://meet.google.com/yyj-vnkw-qxn?utm_source=chatgpt.com",
       "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Noticia institucional sem edital ou candidaturas abertas.",
         "Prazo final nao identificado.",
         "Titulo com perfil de noticia lateral ou institucional."
       ],
@@ -2880,13 +2886,14 @@
       "titulo": "FECITERN 2026 reúne estudantes e celebra a ciência produzida nas escolas potiguares",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/fecitern-2026-reune-estudantes-e-celebra-a-ciencia-produzida-nas-escolas-potiguares/",
-      "status": "noticia_institucional_sem_inscricoes",
-      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Noticia institucional sem edital ou candidaturas abertas.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
@@ -2923,12 +2930,13 @@
       "fonte": "FAPERN",
       "link_catalogado": "https://isimac.wixsite.com/isimac",
       "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Noticia institucional sem edital ou candidaturas abertas.",
         "Prazo final nao identificado.",
         "Titulo com perfil de noticia lateral ou institucional."
       ],
@@ -2955,7 +2963,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2977,7 +2985,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2989,13 +2997,13 @@
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/pesquisa-apoiada-pela-fapern-recebe-premio-em-encontro-nacional-de-fisica/",
       "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Noticia de resultados, finalistas ou premiacoes; nao e uma oportunidade de inscricao. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Noticia de resultados, finalistas ou premiacoes; nao e uma oportunidade de inscricao.",
+        "Noticia institucional sem edital ou candidaturas abertas.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
@@ -3020,7 +3028,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3041,7 +3049,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3062,7 +3070,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3083,7 +3091,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3687,7 +3695,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-11-28T17:19:12.729165-03:00",
       "evidencia_extrator": [
         {
           "data": "2026-12-02",
