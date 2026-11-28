@@ -35266,3 +35266,56 @@ requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://rond
 2026-11-28 11:55:40,665 [INFO] Tentativas de publicacao apos sync: 1
 2026-11-28 11:55:40,665 [INFO] Publicacoes concluidas apos sync: 1
 2026-11-28 11:55:40,665 [INFO] Novos editais publicados no feed hoje: 0/10.
+2026-11-28 22:01:16,871 [INFO] Inicio da execucao
+2026-11-28 22:01:51,027 [INFO] Fonte ANP retornou 0 itens
+2026-11-28 22:01:51,865 [INFO] Fonte CNPQ retornou 0 itens
+2026-11-28 22:02:25,659 [INFO] Fonte CAPES retornou 0 itens
+2026-11-28 22:02:27,698 [INFO] Fonte CONFAP retornou 8 itens
+2026-11-28 22:02:39,371 [WARNING] Falha ao ler PDF de edital: Stream has ended unexpectedly
+2026-11-28 22:03:18,643 [WARNING] Falha ao enriquecer item https://www.britishcouncil.org.br/atividades/educacao/alumni-awards-2027: HTTPSConnectionPool(host='www.britishcouncil.org.br', port=443): Read timed out. (read timeout=30)
+2026-11-28 22:03:34,549 [INFO] Fonte IPEA retornou 10 itens
+2026-11-28 22:04:12,939 [WARNING] Falha ao enriquecer item https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027: HTTPSConnectionPool(host='www.ipea.gov.br', port=443): Max retries exceeded with url: /portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ipea.gov.br', port=443) at 0x72d678eccd90>, 'Connection to www.ipea.gov.br timed out. (connect timeout=30)'))
+2026-11-28 22:04:14,155 [INFO] Fonte FIOCRUZ retornou 7 itens
+2026-11-28 22:04:29,296 [INFO] Fonte EMBRAPA retornou 0 itens
+2026-11-28 22:04:35,361 [INFO] Fonte EMBRAPII retornou 10 itens
+2026-11-28 22:04:39,972 [INFO] Fonte FUNDECI retornou 0 itens
+2026-11-28 22:04:41,261 [INFO] Fonte BASA retornou 0 itens
+2026-11-28 22:04:50,611 [INFO] Fonte BNDES retornou 0 itens
+2026-11-28 22:04:51,080 [INFO] Fonte FINEP retornou 0 itens
+2026-11-28 22:05:01,344 [INFO] Fonte DECIT retornou 0 itens
+2026-11-28 22:05:02,385 [INFO] Fonte FAPESP retornou 13 itens
+2026-11-28 22:05:28,640 [INFO] Fonte FAPERJ retornou 30 itens
+2026-11-28 22:07:05,991 [INFO] Fonte FACEPE retornou 0 itens
+2026-11-28 22:07:07,602 [INFO] Fonte FAPAC retornou 28 itens
+2026-11-28 22:08:23,478 [INFO] Fonte FAPEAL retornou 15 itens
+2026-11-28 22:08:42,094 [INFO] Fonte FAPEPI retornou 0 itens
+2026-11-28 22:08:48,306 [INFO] Fonte FAPES retornou 0 itens
+2026-11-28 22:08:50,371 [INFO] Fonte FAPEG retornou 1 itens
+2026-11-28 22:08:52,849 [INFO] Fonte FAPEMA retornou 0 itens
+2026-11-28 22:08:54,734 [INFO] Fonte FAPEMAT retornou 0 itens
+2026-11-28 22:09:00,990 [INFO] Fonte FUNDECT retornou 1 itens
+2026-11-28 22:14:27,824 [INFO] Fonte FAPESPA retornou 21 itens
+2026-11-28 22:19:14,296 [INFO] Fonte FAPESQ retornou 2 itens
+2026-11-28 22:20:52,463 [INFO] Fonte FAPESB retornou 0 itens
+2026-11-28 22:20:53,746 [INFO] Fonte FUNCAP retornou 0 itens
+2026-11-28 22:22:29,858 [INFO] Fonte FAPEAM retornou 0 itens
+2026-11-28 22:22:36,113 [INFO] Fonte FAPEAP retornou 0 itens
+2026-11-28 22:24:10,528 [INFO] Fonte FAPDF retornou 0 itens
+2026-11-28 22:24:13,431 [INFO] Fonte FAPEMIG retornou 0 itens
+2026-11-28 22:24:14,718 [INFO] Fonte FAPPR retornou 4 itens
+2026-11-28 22:25:57,131 [INFO] Fonte FAPERGS retornou 0 itens
+2026-11-28 22:29:03,763 [INFO] Fonte FAPERN retornou 0 itens
+2026-11-28 22:29:04,701 [INFO] Fonte FAPERO retornou 0 itens
+2026-11-28 22:30:38,515 [INFO] Fonte FAPITEC retornou 0 itens
+2026-11-28 22:35:13,384 [INFO] Fonte FAPT retornou 0 itens
+2026-11-28 22:35:16,144 [INFO] Fonte FAPESC retornou 3 itens
+2026-11-28 22:35:26,477 [INFO] Fonte SERRAPILHEIRA retornou 16 itens
+2026-11-28 22:35:40,661 [INFO] Prazos recuperados documentalmente (sob HOLD): {'documentados': 2, 'aplicados': 2, 'links_divergentes': 0, 'invalidos': 0}
+2026-11-28 22:36:08,449 [INFO] Publicacao adiada para etapa posterior ao sync dos assets publicos.
+2026-11-28 22:36:08,470 [INFO] Total coletado: 98
+2026-11-28 22:36:08,470 [INFO] Novos: 0 | Prorrogados: 0 | Atualizados: 98 | Mantidos: 0 | Deduplicados por chave: 34
+2026-11-28 22:36:08,470 [INFO] Repostados/Publicados: 0
+2026-11-28 22:36:08,470 [INFO] Bloqueados para postagem: 0
+2026-11-28 22:36:08,470 [INFO] Expirados removidos da base: 0
+2026-11-28 22:36:08,470 [INFO] Erros por fonte: 0
+2026-11-28 22:36:08,470 [INFO] Fim da execucao
