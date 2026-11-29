@@ -35381,3 +35381,59 @@ requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://rond
 2026-11-29 11:56:22,935 [INFO] Tentativas de publicacao apos sync: 1
 2026-11-29 11:56:22,935 [INFO] Publicacoes concluidas apos sync: 1
 2026-11-29 11:56:22,935 [INFO] Novos editais publicados no feed hoje: 0/10.
+2026-11-29 22:01:14,653 [INFO] Inicio da execucao
+2026-11-29 22:01:20,863 [INFO] Fonte ANP retornou 1 itens
+2026-11-29 22:01:26,819 [INFO] Fonte CNPQ retornou 0 itens
+2026-11-29 22:01:27,968 [INFO] Fonte CAPES retornou 0 itens
+2026-11-29 22:01:30,709 [INFO] Fonte CONFAP retornou 8 itens
+2026-11-29 22:02:06,733 [WARNING] Falha ao enriquecer item https://fapesq.rpp.br/editais/2026/edital-no-42-2026-concessao-de-bolsas-de-pos-doutorado: HTTPSConnectionPool(host='fapesq.rpp.br', port=443): Max retries exceeded with url: /editais/2026/edital-no-42-2026-concessao-de-bolsas-de-pos-doutorado (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapesq.rpp.br', port=443) at 0x7afddacf1310>, 'Connection to fapesq.rpp.br timed out. (connect timeout=30)'))
+2026-11-29 22:02:11,160 [WARNING] Falha ao ler PDF de edital: Stream has ended unexpectedly
+2026-11-29 22:02:14,787 [INFO] Fallback SSL sem verificacao usado para https://fapesc.sc.gov.br/edital-de-chamada-publica-fapesc-cnpq-capes-n-o-55-2026-programa-de-apoio-a-fixacao-de-doutores-no-brasil-profix-cb/
+2026-11-29 22:02:17,678 [INFO] Fallback SSL sem verificacao usado para https://fapesc.sc.gov.br/wp-content/uploads/2026/09/CP-55_2026-PROFIX.pdf
+2026-11-29 22:02:53,034 [WARNING] Falha ao enriquecer item https://www.britishcouncil.org.br/atividades/educacao/alumni-awards-2027: HTTPSConnectionPool(host='www.britishcouncil.org.br', port=443): Read timed out. (read timeout=30)
+2026-11-29 22:03:13,487 [INFO] Fonte IPEA retornou 10 itens
+2026-11-29 22:03:51,870 [WARNING] Falha ao enriquecer item https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027: HTTPSConnectionPool(host='www.ipea.gov.br', port=443): Max retries exceeded with url: /portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ipea.gov.br', port=443) at 0x7afddaba0b10>, 'Connection to www.ipea.gov.br timed out. (connect timeout=30)'))
+2026-11-29 22:03:53,521 [INFO] Fonte FIOCRUZ retornou 7 itens
+2026-11-29 22:04:11,724 [INFO] Fonte EMBRAPA retornou 0 itens
+2026-11-29 22:04:20,080 [INFO] Fonte EMBRAPII retornou 10 itens
+2026-11-29 22:04:23,752 [INFO] Fonte FUNDECI retornou 0 itens
+2026-11-29 22:04:25,343 [INFO] Fonte BASA retornou 0 itens
+2026-11-29 22:04:34,104 [INFO] Fonte BNDES retornou 0 itens
+2026-11-29 22:04:34,753 [INFO] Fonte FINEP retornou 0 itens
+2026-11-29 22:05:05,212 [INFO] Fonte DECIT retornou 0 itens
+2026-11-29 22:05:06,242 [INFO] Fonte FAPESP retornou 13 itens
+2026-11-29 22:05:34,703 [INFO] Fonte FAPERJ retornou 30 itens
+2026-11-29 22:07:13,813 [INFO] Fonte FACEPE retornou 0 itens
+2026-11-29 22:07:16,233 [INFO] Fonte FAPAC retornou 28 itens
+2026-11-29 22:08:49,269 [INFO] Fonte FAPEAL retornou 15 itens
+2026-11-29 22:09:09,088 [INFO] Fonte FAPEPI retornou 0 itens
+2026-11-29 22:09:16,475 [INFO] Fonte FAPES retornou 0 itens
+2026-11-29 22:09:19,123 [INFO] Fonte FAPEG retornou 1 itens
+2026-11-29 22:09:23,562 [INFO] Fonte FAPEMA retornou 0 itens
+2026-11-29 22:09:27,597 [INFO] Fonte FAPEMAT retornou 0 itens
+2026-11-29 22:09:36,521 [INFO] Fonte FUNDECT retornou 1 itens
+2026-11-29 22:10:11,079 [INFO] Fonte FAPESPA retornou 0 itens
+2026-11-29 22:11:44,886 [INFO] Fonte FAPESQ retornou 0 itens
+2026-11-29 22:11:49,806 [INFO] Fonte FAPESB retornou 10 itens
+2026-11-29 22:12:29,762 [INFO] Fonte FUNCAP retornou 0 itens
+2026-11-29 22:14:03,819 [INFO] Fonte FAPEAM retornou 0 itens
+2026-11-29 22:14:09,888 [INFO] Fonte FAPEAP retornou 0 itens
+2026-11-29 22:15:43,803 [INFO] Fonte FAPDF retornou 0 itens
+2026-11-29 22:15:49,635 [INFO] Fonte FAPEMIG retornou 0 itens
+2026-11-29 22:15:51,870 [INFO] Fonte FAPPR retornou 4 itens
+2026-11-29 22:16:10,216 [INFO] Fonte FAPERGS retornou 0 itens
+2026-11-29 22:19:16,893 [INFO] Fonte FAPERN retornou 0 itens
+2026-11-29 22:19:18,166 [INFO] Fonte FAPERO retornou 0 itens
+2026-11-29 22:19:20,909 [INFO] Fonte FAPITEC retornou 1 itens
+2026-11-29 22:23:55,852 [INFO] Fonte FAPT retornou 0 itens
+2026-11-29 22:23:58,748 [INFO] Fonte FAPESC retornou 0 itens
+2026-11-29 22:23:59,016 [INFO] Fonte SERRAPILHEIRA retornou 16 itens
+2026-11-29 22:24:09,330 [INFO] Prazos recuperados documentalmente (sob HOLD): {'documentados': 2, 'aplicados': 2, 'links_divergentes': 0, 'invalidos': 0}
+2026-11-29 22:24:23,640 [INFO] Publicacao adiada para etapa posterior ao sync dos assets publicos.
+2026-11-29 22:24:23,656 [INFO] Total coletado: 85
+2026-11-29 22:24:23,656 [INFO] Novos: 1 | Prorrogados: 0 | Atualizados: 84 | Mantidos: 0 | Deduplicados por chave: 16
+2026-11-29 22:24:23,656 [INFO] Repostados/Publicados: 0
+2026-11-29 22:24:23,656 [INFO] Bloqueados para postagem: 0
+2026-11-29 22:24:23,656 [INFO] Expirados removidos da base: 0
+2026-11-29 22:24:23,656 [INFO] Erros por fonte: 0
+2026-11-29 22:24:23,656 [INFO] Fim da execucao

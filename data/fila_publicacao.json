@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T08:56:09.867215-03:00",
+  "generated_at": "2026-11-29T19:01:14.653422-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
   "total_elegiveis_automaticamente": 0,
   "previsao_capacidade": {
-    "gerado_em": "2026-11-29T08:56:22.873615-03:00",
+    "gerado_em": "2026-11-29T19:24:23.602588-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
     "publicacoes_feed_hoje": 0,
@@ -20,9 +20,9 @@
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
   },
-  "total_registros_catalogo_distintos": 242,
-  "total_bloqueados_ou_sem_prazo": 212,
-  "total_encerrados_monitorados": 2,
+  "total_registros_catalogo_distintos": 243,
+  "total_bloqueados_ou_sem_prazo": 213,
+  "total_encerrados_monitorados": 4,
   "tipo_fila": "fila_1_ineditos",
   "total_prontos": 0,
   "total_ineditos": 0,
