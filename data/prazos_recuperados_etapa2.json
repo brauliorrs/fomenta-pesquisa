@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-29",
   "policy": "Registrar dados de inscrição conforme evidência oficial sem autorização automática de publicações. A fase e as restrições devem constar no catálogo.",
   "registros": {
     "fundacao_de_amparo_a_pesquisa_do_estado__70bb5a90": {
@@ -33,6 +33,19 @@
       "decisao": "DOCUMENTADO_PENDENTE_LIBERACAO",
       "revisado_em": "2026-11-27",
       "nota": "Cronograma: 18/11/2026 a 08/01/2027 são pré-propostas das Unidades EMBRAPII. Hora final não confirmada. Não usar fase de proposta final nem resultados."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_33097a1b": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_33097a1b",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/10/2026.10.22-Cientista-Arretado-Atualizado.pdf",
+      "fase": "submissao_primeira_fase_22a_rodada_adendo_01",
+      "inicio_inscricao": "2026-10-05",
+      "prazo_inscricao": "2026-12-14T23:59:00-03:00",
+      "publico_alvo": "Pesquisadores seniores de Instituições de Ciência e Tecnologia (ICTs) pernambucanas, conforme requisitos do edital",
+      "fonte_documental": "https://www2.facepe.br/facepe-realiza-segunda-prorrogacao-das-inscricoes-do-edital-cientista-arretado-no-31-2026/",
+      "houve_prorrogacao": true,
+      "decisao": "DOCUMENTADO_PENDENTE_LIBERACAO",
+      "revisado_em": "2026-11-29",
+      "nota": "Comunicado institucional de 23/11 confirma segunda prorrogação da primeira fase da 22ª rodada (AgilFAP). Data de abertura 05/10 consta do adendo oficial de 03/11: https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.03-Adendo-01-Prorrogacao.pdf. Notícia e listagem oficial indexadas; acesso direto à segunda prorrogação retornou timeout; PDF mais recente não recuperado. Não atribuir prazo de 2ª fase, não promover versão antiga ffdd70ba nem autorizar publicação."
     }
   }
 }
