@@ -1,4 +1,6 @@
 name: Auditar Prazos de Inscricao
+# Registrar o gatilho e a revisao exata usados na auditoria operacional.
+run-name: P1 auditoria (${{ github.event_name }}) — ${{ github.sha }}
 
 on:
   workflow_dispatch:
