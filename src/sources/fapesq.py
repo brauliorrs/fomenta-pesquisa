@@ -72,17 +72,18 @@ class FAPESQSource(BaseSource):
         combined = f'{title} {summary}'.lower()
         if 'bolsa' in combined:
             return 'bolsa'
-        if any(token in combined for token in ('inov', 'empresa', 'startup')):
+        if any(token in combined for token in (
+            'inov', 'empresa', 'startup', 'game dev', 'jogos digitais',
+            'desenvolvimento de jogos',
+        )):
             return 'inovacao'
-        return 'pesquisa'
+        # A notícia não identifica, por si só, o tipo de financiamento.
+        return 'geral'
 
     def _infer_publico_alvo(self, title: str, summary: str) -> str:
-        combined = f'{title} {summary}'.lower()
-        if any(token in combined for token in ('empresa', 'startup', 'inov')):
-            return 'Empresas, empreendedores, pesquisadores e ICTs da Paraiba'
-        if 'bolsa' in combined:
-            return 'Estudantes, bolsistas e pesquisadores vinculados a instituicoes da Paraiba'
-        return 'Pesquisadores, grupos de pesquisa e instituicoes cientificas da Paraiba'
+        # Não deduzir elegibilidade de palavras-chave da notícia.
+        # O gate requer revisão do edital integral antes de publicar.
+        return 'Público-alvo não confirmado no edital oficial'
 
     def _clean_text(self, value: Any) -> str:
         if value is None:
