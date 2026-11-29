@@ -115,6 +115,26 @@ class DeadlineAuditService:
             )
         return None
 
+    @classmethod
+    def _official_errata_pdfs(cls, section: BeautifulSoup, base_url: str) -> list[str]:
+        """Localizar erratas textualmente identificadas, nunca adivinhar anexos."""
+        host = (urlsplit(base_url).hostname or '').lower().removeprefix('www.')
+        found: set[str] = set()
+        for anchor in section.select('a[href]'):
+            label = anchor.get_text(' ', strip=True).casefold()
+            href = str(anchor.get('href') or '')
+            if not any(k in label or k in href.casefold() for k in (
+                'errata', 'retifica', 'adendo', 'prorrogacao',
+            )):
+                continue
+            linked = urljoin(base_url, href)
+            parsed = urlsplit(linked)
+            if (parsed.hostname or '').lower().removeprefix('www.') != host:
+                continue
+            if parsed.path.lower().endswith('.pdf') and cls.safe_url(linked):
+                found.add(linked)
+        return sorted(found)
+
     def _fetch_text(self, url: str, follow_pdf: bool = True,
                     allow_official_fallback: bool = True) -> tuple[str, str, str]:
         if not self.safe_url(url):
@@ -169,6 +189,22 @@ class DeadlineAuditService:
                     node.decompose()
                 section = soup.select_one('main, article, .entry-content') or soup.body or soup
                 original = section.get_text('\n', strip=True)[:600_000]
+                if follow_pdf:
+                    erratas = self._official_errata_pdfs(section, current)
+                    # Nenhum prazo antigo é homologado quando há retificações
+                    # não conciliadas. Duas fontes divergentes são ambiguas.
+                    if len(erratas) > 2:
+                        return '', current, 'multiplas_erratas_revisao'
+                    for linked in erratas:
+                        extra, consulted, failure = self._fetch_text(
+                            linked, follow_pdf=False, allow_official_fallback=False
+                        )
+                        if failure or not extract_registration_deadlines(extra):
+                            return '', current, 'errata_pendente_de_revisao'
+                        original += '\n' + extra
+                        current = consulted
+                    if erratas:
+                        return original, current, ''
                 if follow_pdf and not extract_registration_deadlines(original):
                     linked = self._single_official_pdf(section, current)
                     if linked:
