@@ -35437,3 +35437,7 @@ requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://rond
 2026-11-29 22:24:23,656 [INFO] Expirados removidos da base: 0
 2026-11-29 22:24:23,656 [INFO] Erros por fonte: 0
 2026-11-29 22:24:23,656 [INFO] Fim da execucao
+2026-11-29 22:24:27,826 [INFO] Excecao editorial etapa 6: excecao_desabilitada; itens aprovados=0
+2026-11-29 22:24:27,878 [INFO] Tentativas de publicacao apos sync: 0
+2026-11-29 22:24:27,879 [INFO] Publicacoes concluidas apos sync: 0
+2026-11-29 22:24:27,879 [INFO] Novos editais publicados no feed hoje: 0/10.
