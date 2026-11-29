@@ -47,7 +47,8 @@ class FACEPESource(BaseSource):
             # Arquivos explicitamente identificados como resultado ou
             # declaracao-modelo nao sao novas chamadas, mesmo com titulo curto.
             filename = unquote(urlsplit(full_href).path.rsplit('/', 1)[-1]).lower()
-            if re.search(r'(?:^|[_\-\s])(?:resultado|enquadramento|anexo[_\-\s]+(?:ii|iii)[._\-\s]*declaracao)(?:$|[._\-\s])', filename):
+            if (re.search(r'(?:^|[_\-\s])(?:resultado|enquadramento)(?:$|[._\-\s])', filename)
+                    or re.match(r'anexo[_\-\s]+(?:ii|iii)[._\-\s]+declaracao', filename)):
                 continue
             if full_href in seen:
                 continue
