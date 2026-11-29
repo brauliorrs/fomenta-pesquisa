@@ -665,5 +665,35 @@ class EvidenceTests(unittest.TestCase):
         self.assertIsNone(items[0]['data_expiracao'])
 
 
+
+    def test_issue27_facepe_cronograma_primeira_prorrogacao_fases_distintas(self):
+        # Cronograma oficial de 03/11/2026: adendo 01, 22a rodada.
+        # A homologacao em 14/12 nao e prazo de candidatura neste documento.
+        text = ('Limite para submissão (Sistema AgilFAP) – 1ª Fase | 23/11/2026 (até 23h59)\n'
+                'Resultado preliminar da 1ª Fase | A partir de 07/12/2026\n'
+                'Homologação do resultado da 1ª Fase | A partir de 14/12/2026\n'
+                'Disponibilização do formulário eletrônico para submissão | A partir de 15/12/2026\n'
+                'Limite para submissão (Sistema AgilFAP) – 2ª Fase | 25/01/2027 (até 23h59)')
+        row = assess_deadline({'id':'facepe-31','fonte':'FACEPE'}, text,
+                              '2026-11-29T12:00:00-03:00',
+                              'https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.03-Adendo-01-Prorrogacao.pdf')
+        self.assertEqual(row['datas_identificadas'], ['2026-11-23', '2027-01-25'])
+        self.assertEqual(row['classificacao'], 'multiplos_prazos_revisao')
+        self.assertFalse(row['publicacao_autorizada_pela_auditoria'])
+
+    def test_issue27_facepe_segunda_prorrogacao_data_explicita_sem_resultados(self):
+        # Fixture normalizada do comunicado oficial de 23/11/2026.
+        # Ano explicitado na fixture; nao implica leitura automatica do PDF.
+        text = ('Prazo de submissão da primeira fase até 14/12/2026 às 23h59\n'
+                'Resultado preliminar da primeira fase a partir de 15/01/2027\n'
+                'Homologação a partir de 29/01/2027')
+        row = assess_deadline({'id':'facepe-31','fonte':'FACEPE'}, text,
+                              '2026-11-29T12:00:00-03:00',
+                              'https://www2.facepe.br/facepe-realiza-segunda-prorrogacao-das-inscricoes-do-edital-cientista-arretado-no-31-2026/')
+        self.assertEqual(row['datas_identificadas'], ['2026-12-14'])
+        self.assertEqual(row['classificacao'], 'possivel_recuperacao')
+        self.assertFalse(row['publicacao_autorizada_pela_auditoria'])
+
+
 if __name__ == '__main__':
     unittest.main()
