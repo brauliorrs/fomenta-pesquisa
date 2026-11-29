@@ -262,6 +262,35 @@ class TestOpportunityGuard(unittest.TestCase):
         self.assertTrue(opportunity_gate(item, NOW)[0])
 
 
+    def test_mudanca_de_prazo_na_coleta_nao_gera_prorrogacao_sem_prova(self):
+        from src.models import Edital
+        from src.services.dedup_service import DedupService
+        from src.services.opportunity_guard import opportunity_gate
+        base = dict(id='edital_atual',titulo='Chamada para projetos de pesquisa',
+                    orgao='Fundação',fonte='FAP',uf='PB',categoria='pesquisa',
+                    link='https://fap.org.br/chamada',resumo='Chamada para pesquisadores',
+                    publico_alvo='ICTs',data_abertura='2026-11-01',
+                    data_expiracao='2026-12-10',data_ultima_coleta='2026-11-29')
+        for new_date, expected in [
+            ('2026-12-20','prorrogacao_em_revisao'),
+            ('2026-12-01','antecipacao_em_revisao'),
+            ('2026-12-10T17:00:00-03:00','ajuste_horario_em_revisao'),
+        ]:
+            with self.subTest(new_date=new_date):
+                service = DedupService()
+                previous = Edital(**base).to_dict()
+                arriving = Edital(**{**base,'data_expiracao':new_date})
+                merged, counters = service.merge(
+                    service.index_existing([previous]),[arriving])
+                row = merged[0].to_dict()
+                self.assertEqual(row['status'],expected)
+                self.assertFalse(row['pronto_para_postagem'])
+                self.assertTrue(row['bloqueio_recuperacao_prazo'])
+                self.assertFalse(row['houve_prorrogacao'])
+                self.assertEqual(counters['prorrogados'],0)
+                self.assertFalse(opportunity_gate(row, NOW)[0])
+
+
 
 if __name__ == '__main__':
     unittest.main()
