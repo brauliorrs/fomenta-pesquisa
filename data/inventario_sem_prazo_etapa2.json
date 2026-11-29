@@ -1,27 +1,50 @@
 {
-  "gerado_em": "2026-11-29T19:25:09.438544-03:00",
+  "gerado_em": "2026-11-29T19:46:13.866959-03:00",
   "etapa": 2,
   "status_etapa": "EM_ANDAMENTO",
   "metodo": "inventario_todos_sem_prazo_com_diagnostico_sem_promocao_automatica",
   "sumario": {
-    "total_catalogo": 242,
-    "sem_prazo_atuais": 212,
+    "total_catalogo": 246,
+    "sem_prazo_atuais": 211,
     "linha_de_base_historica": 168,
-    "com_auditoria_de_link": 192,
+    "com_auditoria_de_link": 191,
     "nao_visitados_automaticamente": 20,
     "status_por_categoria": {
-      "bloqueio_editorial_a_conferir": 19,
+      "bloqueio_editorial_a_conferir": 12,
       "falha_de_acesso_ou_formato": 68,
       "inscricoes_encerradas_confirmadas_por_errata": 1,
-      "nao_extraido_do_link": 73,
+      "inscricoes_encerradas_confirmadas_por_resultado_final": 1,
+      "nao_extraido_do_link": 72,
+      "noticia_institucional_sem_inscricoes": 7,
       "pagina_agregadora_nao_e_edital": 1,
-      "prazo_de_inscricao_encerrado": 50
+      "prazo_de_inscricao_encerrado": 49
     },
-    "confrontos_oficiais_no_catalogo": 1,
-    "casos_historicos_fora_do_catalogo": 3,
+    "confrontos_oficiais_no_catalogo": 2,
+    "casos_historicos_fora_do_catalogo": 4,
     "recuperacoes_autorizadas": 0
   },
   "registros": [
+    {
+      "id": "agencia_nacional_do_petroleo_gas_natural_e74b0376",
+      "titulo": "Edital de Chamada Pública nº 01/PRH-ANP/2025",
+      "fonte": "ANP",
+      "link_catalogado": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/prh-anp-programa-de-formacao-de-recursos-humanos/arquivos-3a-fase/edital-academico-1-prh-2025.pdf",
+      "status": "falha_de_acesso_ou_formato",
+      "motivo": "Coleta nao concluiu: timeout_http.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
     {
       "id": "banco_nacional_de_desenvolvimento_econom_0631e519",
       "titulo": "BNDES FEP Fomento nº 01/2022",
@@ -105,7 +128,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -126,7 +149,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -147,7 +170,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -168,7 +191,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -189,7 +212,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -497,6 +520,27 @@
       "publicacao_autorizada": false
     },
     {
+      "id": "conselho_nacional_das_fundacoes_estaduai_3beeb7ca",
+      "titulo": "Governo da Paraíba lança três editais para bolsas de pós-graduação com investimento de R$ 37,1 milhões",
+      "fonte": "CONFAP",
+      "link_catalogado": "https://fapesq.rpp.br/editais/2026/edital-no-42-2026-concessao-de-bolsas-de-pos-doutorado",
+      "status": "falha_de_acesso_ou_formato",
+      "motivo": "Coleta nao concluiu: timeout_http.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
       "id": "conselho_nacional_das_fundacoes_estaduai_435a9a62",
       "titulo": "FAPEMA e Emap lançam edital voltado à inovação nos setores portuário e marítimo",
       "fonte": "CONFAP",
@@ -524,33 +568,6 @@
       "publicacao_autorizada": false
     },
     {
-      "id": "conselho_nacional_das_fundacoes_estaduai_438c1f8d",
-      "titulo": "Governo da Paraíba lança três editais para bolsas de pós-graduação com investimento de R$ 37,1 milhões",
-      "fonte": "CONFAP",
-      "link_catalogado": "https://fapesq.rpp.br/editais/editais-2026/01_07_26-edital-no-42-2026-concessao-de-bolsas-de-pos-doutorado.pdf",
-      "status": "prazo_de_inscricao_encerrado",
-      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": "2026-11-09",
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T16:39:22.583123-03:00",
-      "evidencia_extrator": [
-        {
-          "data": "2026-11-09",
-          "trecho": "Término do prazo para submissão de propostas (até às 17h) 09/11/2026"
-        }
-      ],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
       "id": "conselho_nacional_das_fundacoes_estaduai_5f5aa879",
       "titulo": "Fapern e Emparn lançam edital para selecionar pesquisadores no RN",
       "fonte": "CONFAP",
@@ -565,7 +582,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1029,29 +1046,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
-      "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_33097a1b",
-      "titulo": "31/2026 -",
-      "fonte": "FACEPE",
-      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/10/2026.10.22-Cientista-Arretado-Atualizado.pdf",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": null,
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1073,7 +1068,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1095,7 +1090,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1117,7 +1112,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1139,7 +1134,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1161,7 +1156,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1183,7 +1178,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1205,7 +1200,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1227,7 +1222,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1248,7 +1243,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1269,7 +1264,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1280,19 +1275,21 @@
       "titulo": "• Adendo n.° 01/2026 ao Edital nº 30/2026 – Programa de Desenvolvimento da Pós-Graduação (PDPG) Redes",
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_30-2026-PDPG-Redes-CAPES-ADENDO_01-1.pdf",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
+      "status": "inscricoes_encerradas_confirmadas_por_resultado_final",
+      "motivo": "Resultado final oficial divulgado em 25/11/2026. Não há novas inscrições; data exata de encerramento não reconciliada com o adendo, por isso mantida nula.",
+      "origem_do_diagnostico": "confronto_oficial",
+      "fonte_de_evidencia": [
+        "https://www2.facepe.br/facepe-divulga-resultado-final-do-edital-pdpg-redes-ne-no-30-2026/"
+      ],
       "data_candidata": null,
-      "fase": null,
+      "fase": "resultado_final",
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado."
+        "Resultado final divulgado em 25/11/2026; não há nova submissão."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
-      "confronto_oficial": false,
+      "confronto_oficial": true,
       "revisao_editorial_concluida": false,
       "publicacao_autorizada": false
     },
@@ -1312,7 +1309,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1334,7 +1331,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1356,7 +1353,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1374,11 +1371,10 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Versao anterior do edital 31/2026; nao publicar como oportunidade independente."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2107,7 +2103,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2128,7 +2124,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2149,7 +2145,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2170,7 +2166,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2272,6 +2268,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -2293,6 +2290,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -2307,14 +2305,14 @@
       "titulo": "Fapern celebra 23 anos de contribuição à ciência e ao desenvolvimento do RN",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/fapern-celebra-23-anos-de-contribuicao-a-ciencia-e-ao-desenvolvimento-do-rn/",
-      "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "status": "noticia_institucional_sem_inscricoes",
+      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Noticia institucional sem edital ou candidaturas abertas.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
@@ -2336,10 +2334,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2357,10 +2356,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2378,10 +2378,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2399,10 +2400,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2420,10 +2422,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2434,14 +2437,14 @@
       "titulo": "Ciência Perto da Comunidade reúne mais de 400 estudantes em Serra de São Bento",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/ciencia-perto-da-comunidade-reune-mais-de-400-estudantes-em-serra-de-sao-bento/",
-      "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "status": "noticia_institucional_sem_inscricoes",
+      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Noticia institucional sem edital ou candidaturas abertas.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
@@ -2463,10 +2466,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2484,10 +2488,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2505,10 +2510,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2519,14 +2525,14 @@
       "titulo": "Encontro reúne pesquisadores bolsistas da Fapern que atuam no Instituto Internacional de Física da UFRN",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/encontro-reune-pesquisadores-bolsistas-da-fapern-que-atuam-no-instituto-internacional-de-fisica-da-ufrn/",
-      "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "status": "noticia_institucional_sem_inscricoes",
+      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Noticia institucional sem edital ou candidaturas abertas.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
@@ -2541,14 +2547,14 @@
       "titulo": "Elas na Ciência: 2ª edição reúne pesquisadoras para debate",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/elas-na-ciencia-2a-edicao-reune-pesquisadoras-para-debate/",
-      "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas.; Resumo curto para postagem automatica. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "status": "noticia_institucional_sem_inscricoes",
+      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Noticia institucional sem edital ou candidaturas abertas.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Resumo curto para postagem automatica.",
         "Prazo final nao identificado."
       ],
@@ -2571,10 +2577,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2592,6 +2599,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -2613,10 +2621,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2634,10 +2643,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2655,10 +2665,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2676,10 +2687,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2697,10 +2709,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2718,6 +2731,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -2733,13 +2747,13 @@
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/fapern-mais-inovadora-apresenta-produtos-em-seminario/",
       "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Noticia institucional sem edital ou candidaturas abertas.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado.",
         "Titulo com perfil de noticia lateral ou institucional."
       ],
@@ -2762,10 +2776,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2783,10 +2798,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2804,11 +2820,12 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2826,10 +2843,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2840,14 +2858,14 @@
       "titulo": "I SIMAC inicia debates sobre ciência e território no Vale do Assú",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/i-simac-inicia-debates-sobre-ciencia-e-territorio-no-vale-do-assu/",
-      "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "status": "noticia_institucional_sem_inscricoes",
+      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Noticia institucional sem edital ou candidaturas abertas.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
@@ -2863,13 +2881,13 @@
       "fonte": "FAPERN",
       "link_catalogado": "https://meet.google.com/yyj-vnkw-qxn?utm_source=chatgpt.com",
       "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Noticia institucional sem edital ou candidaturas abertas.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado.",
         "Titulo com perfil de noticia lateral ou institucional."
       ],
@@ -2885,14 +2903,14 @@
       "titulo": "FECITERN 2026 reúne estudantes e celebra a ciência produzida nas escolas potiguares",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/fecitern-2026-reune-estudantes-e-celebra-a-ciencia-produzida-nas-escolas-potiguares/",
-      "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "status": "noticia_institucional_sem_inscricoes",
+      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Noticia institucional sem edital ou candidaturas abertas.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
@@ -2914,6 +2932,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -2929,40 +2948,18 @@
       "fonte": "FAPERN",
       "link_catalogado": "https://isimac.wixsite.com/isimac",
       "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Noticia institucional sem edital ou candidaturas abertas.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado.",
         "Titulo com perfil de noticia lateral ou institucional."
       ],
       "auditoria_automatica_executada": false,
       "ultima_verificacao_automatica": null,
-      "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_da793d40",
-      "titulo": "Seguem abertas as inscrições para o Programa Assú Mais Científico",
-      "fonte": "FAPERN",
-      "link_catalogado": "https://www.fapern.rn.gov.br/materia/seguem-abertas-as-inscricoes-para-o-programa-assu-mais-cientifico/",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: falha_conexao_http.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": null,
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2980,8 +2977,9 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
@@ -2995,14 +2993,14 @@
       "titulo": "Pesquisa apoiada pela Fapern recebe prêmio em encontro nacional de Física",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/materia/pesquisa-apoiada-pela-fapern-recebe-premio-em-encontro-nacional-de-fisica/",
-      "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Noticia institucional sem edital ou candidaturas abertas. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "status": "noticia_institucional_sem_inscricoes",
+      "motivo": "Noticia de atividade institucional sem indicacao de processo de candidatura.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Noticia institucional sem edital ou candidaturas abertas.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": false,
@@ -3024,6 +3022,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3045,6 +3044,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3066,6 +3066,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3087,6 +3088,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3410,6 +3412,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3431,8 +3434,9 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-11-26T19:27:26.405039-03:00",
@@ -3453,6 +3457,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3474,6 +3479,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3495,6 +3501,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3516,6 +3523,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3537,6 +3545,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3558,6 +3567,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3579,6 +3589,7 @@
       "data_candidata": "2026-07-10",
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3605,8 +3616,9 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-11-27T16:39:22.583123-03:00",
@@ -3627,6 +3639,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3648,6 +3661,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3669,8 +3683,9 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-11-27T16:39:22.583123-03:00",
@@ -3691,10 +3706,11 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3712,6 +3728,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
@@ -3722,12 +3739,12 @@
       "publicacao_autorizada": false
     },
     {
-      "id": "fundacao_de_apoio_a_pesquisa_e_a_inovaca_2e97ebe9",
-      "titulo": "EDITAL FAPITEC/SE/SEAD Nº 13/2026 – PROGRAMA DE APOIO À PESQUISA E DESENVOLVIMENTO TECNOLÓGICO EM INSTITUIÇÕES ESTADUAIS (BOLSAS DTI)",
+      "id": "fundacao_de_apoio_a_pesquisa_e_a_inovaca_ea0f0dc3",
+      "titulo": "EDITAL FAPITEC/SE/SEMAC Nº 14/2026 – PROGRAMA DE APOIO À PESQUISA E DESENVOLVIMENTO TECNOLÓGICO EM INSTITUIÇÕES ESTADUAIS (BOLSAS DTI)",
       "fonte": "FAPITEC",
       "link_catalogado": "https://fapitec.se.gov.br/editais-e-ou-chamadas-de-instituicoes-parceiras/",
-      "status": "nao_extraido_do_link",
-      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
+      "status": "falha_de_acesso_ou_formato",
+      "motivo": "Coleta nao concluiu: timeout_http.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -3736,7 +3753,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T16:23:25.069264-03:00",
+      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -4918,7 +4935,18 @@
         "https://www.fapesb.ba.gov.br/wp-content/uploads/2019/08/Errata_4_CNM_5.pdf"
       ],
       "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_da793d40",
+      "titulo": "FAPERN — Assú Mais Científico, vagas remanescentes",
+      "status": "fora_do_catalogo_atual_preservado_para_revisao",
+      "motivo": "Prefeitura de Assú informa encerramento das inscrições para cadastro reserva em 18/01/2026; notícia de 13/01/2026 confirma o mesmo prazo para as 14 vagas remanescentes. Atividades iniciadas em fevereiro.",
+      "fontes_oficiais": [
+        "https://assu.rn.gov.br/prefeitura-e-fapern-abrem-cadastro-reserva-para-bolsistas-do-programa-assu-mais-cientifico/",
+        "https://assu.rn.gov.br/programa-assu-mais-cientifico-inicia-trabalhos-em-assu/"
+      ],
+      "publicacao_autorizada": false
     }
   ],
-  "catalogo_sha256": "6d879fa3bec00cfaf005fe67d9a370e1a90bfe70fe5678fe87252e14d8c819bf"
+  "catalogo_sha256": "3d2f47d9715fafef0f26f1660a4e0084846d26ea36bcea4d70435724e4cbca5b"
 }
