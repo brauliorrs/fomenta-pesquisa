@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import re
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import unquote, urljoin, urlsplit
 
 from bs4 import NavigableString, Tag
 
@@ -32,6 +32,9 @@ class FACEPESource(BaseSource):
 
         for heading in soup.select('h5 a[href]'):
             title = heading.get_text(' ', strip=True)
+            # O link pode conter apenas o numero; o restante esta no h5.
+            if re.fullmatch(r'\d{1,3}/\d{4}\s*[-–—]?\s*', title):
+                title = heading.parent.get_text(' ', strip=True)
             href = (heading.get('href') or '').strip()
             if not title or not href:
                 continue
@@ -41,6 +44,12 @@ class FACEPESource(BaseSource):
                 continue
 
             full_href = urljoin(self.config.site_oficial, href)
+            # Arquivos explicitamente identificados como resultado ou
+            # declaracao-modelo nao sao novas chamadas, mesmo com titulo curto.
+            filename = unquote(urlsplit(full_href).path.rsplit('/', 1)[-1]).lower()
+            if (re.search(r'(?:^|[_\-\s])(?:resultado|enquadramento)(?:$|[._\-\s])', filename)
+                    or re.match(r'anexo[_\-\s]+(?:ii|iii)[._\-\s]+declaracao', filename)):
+                continue
             if full_href in seen:
                 continue
 

@@ -39,7 +39,7 @@ REGISTRATION = re.compile(
     re.IGNORECASE,
 )
 DEADLINE = re.compile(
-    r'\b(?:ate|prazo|data[\s-]*limite|data[\s-]*final|'
+    r'\b(?:ate|prazo|limite\s+(?:para|de)|data[\s-]*limite|data[\s-]*final|'
     r'encerrament[oa]|encerra(?:m)?|termina(?:m)?|'
     r'ultimo\s+dia|deadline|closing\s+date|due\s+date)\b',
     re.IGNORECASE,

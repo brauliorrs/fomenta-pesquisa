@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import re
 from typing import Any
+from urllib.parse import unquote, urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
@@ -126,7 +127,7 @@ class FAPERNSource(BaseSource):
         if not any(hint in combined for hint in self.INCLUDE_HINTS):
             return None
 
-        official_link = self._extract_notice_link(content_html) or link
+        official_link = self._extract_notice_link(content_html, link) or link
         opening_date = self._clean_text(entry.get('date')).split('T', 1)[0] or None
         expiration_date = self._extract_deadline(summary, content_text, opening_date)
         final_summary = summary or self._first_sentence(content_text) or f'{title}.'
@@ -145,7 +146,7 @@ class FAPERNSource(BaseSource):
             'status': 'aberto',
         }
 
-    def _extract_notice_link(self, html_content: str) -> str | None:
+    def _extract_notice_link(self, html_content: str, page_url: str = 'https://www.fapern.rn.gov.br/') -> str | None:
         if not html_content:
             return None
 
@@ -159,13 +160,23 @@ class FAPERNSource(BaseSource):
             if not href:
                 continue
 
-            score = 0
-            if href.lower().endswith('.pdf') or '.pdf?' in href.lower():
+            href = urljoin(page_url, href)
+            parsed = urlsplit(href)
+            if parsed.scheme not in ('http', 'https') or parsed.hostname not in (
+                'www.fapern.rn.gov.br', 'fapern.rn.gov.br',
+            ) or parsed.username or parsed.password:
+                continue
+            document_path = unquote(unquote(parsed.path + '?' + parsed.query)).lower()
+            # Nao substituir a noticia por um PDF qualquer, menu ou link
+            # externo. Na duvida, preservar a pagina institucional.
+            if not any(token in label or token in document_path
+                       for token in ('edital', 'chamada')):
+                continue
+            score = 1
+            if '.pdf' in document_path:
                 score += 3
             if any(token in label for token in ('edital', 'chamada')):
                 score += 4
-            if 'fapern.rn.gov.br' in href:
-                score += 1
 
             if score > best_score:
                 best_score = score

@@ -629,5 +629,71 @@ class EvidenceTests(unittest.TestCase):
 
 
 
+
+    def test_issue27_fapern_preserva_noticia_sem_anexo_inequivoco(self):
+        from src.sources.fapern import FAPERNSource
+        from src.models import SourceConfig
+        cfg = SourceConfig(nome='FAPERN', sigla='FAPERN', uf='RN',
+                           site_oficial='https://www.fapern.rn.gov.br',
+                           pagina_editais='https://www.fapern.rn.gov.br/',
+                           tipo_coleta='api', parser='generic', selectors={})
+        source = FAPERNSource(cfg)
+        news = 'https://www.fapern.rn.gov.br/materia/abertura/'
+        html = '<a href="https://transforma.fbb.org.br/generate-pdf?id=263">PDF</a>'
+        html += '<a href="/materia/outro/">Outra notícia</a>'
+        self.assertIsNone(source._extract_notice_link(html, news))
+        html += '<a href="/documentos/edital-11-2026.pdf">Edital 11/2026</a>'
+        self.assertEqual(source._extract_notice_link(html, news),
+                         'https://www.fapern.rn.gov.br/documentos/edital-11-2026.pdf')
+
+    def test_issue27_facepe_titulo_completo_e_resultado_nao_e_edital(self):
+        from src.sources.facepe import FACEPESource
+        from src.models import SourceConfig
+        cfg = SourceConfig(nome='FACEPE', sigla='FACEPE', uf='PE',
+                           site_oficial='https://www.facepe.br',
+                           pagina_editais='https://www2.facepe.br/editais/todos/',
+                           tipo_coleta='html', parser='generic', selectors={})
+        html = ('<h5><a href="/wp-content/uploads/edital.pdf">31/2026 -</a>'
+                'Programa Cientista Arretado</h5><hr>'
+                '<h5><a href="/wp-content/uploads/Resultado_Final.pdf">'
+                '40/2024 -</a></h5><hr>'
+                '<h5><a href="/wp-content/uploads/Anexo_III.DeclaracaoAmbiental.pdf">'
+                'Anexo complementar</a></h5><hr>')
+        items = FACEPESource(cfg).parse(html)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]['titulo'], '31/2026 - Programa Cientista Arretado')
+        self.assertIsNone(items[0]['data_expiracao'])
+
+
+
+    def test_issue27_facepe_cronograma_primeira_prorrogacao_fases_distintas(self):
+        # Cronograma oficial de 03/11/2026: adendo 01, 22a rodada.
+        # A homologacao em 14/12 nao e prazo de candidatura neste documento.
+        text = ('Limite para submissão (Sistema AgilFAP) – 1ª Fase | 23/11/2026 (até 23h59)\n'
+                'Resultado preliminar da 1ª Fase | A partir de 07/12/2026\n'
+                'Homologação do resultado da 1ª Fase | A partir de 14/12/2026\n'
+                'Disponibilização do formulário eletrônico para submissão | A partir de 15/12/2026\n'
+                'Limite para submissão (Sistema AgilFAP) – 2ª Fase | 25/01/2027 (até 23h59)')
+        row = assess_deadline({'id':'facepe-31','fonte':'FACEPE'}, text,
+                              '2026-11-29T12:00:00-03:00',
+                              'https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.03-Adendo-01-Prorrogacao.pdf')
+        self.assertEqual(row['datas_identificadas'], ['2026-11-23', '2027-01-25'])
+        self.assertEqual(row['classificacao'], 'multiplos_prazos_revisao')
+        self.assertFalse(row['publicacao_autorizada_pela_auditoria'])
+
+    def test_issue27_facepe_segunda_prorrogacao_data_explicita_sem_resultados(self):
+        # Fixture normalizada do comunicado oficial de 23/11/2026.
+        # Ano explicitado na fixture; nao implica leitura automatica do PDF.
+        text = ('Prazo de submissão da primeira fase até 14/12/2026 às 23h59\n'
+                'Resultado preliminar da primeira fase a partir de 15/01/2027\n'
+                'Homologação a partir de 29/01/2027')
+        row = assess_deadline({'id':'facepe-31','fonte':'FACEPE'}, text,
+                              '2026-11-29T12:00:00-03:00',
+                              'https://www2.facepe.br/facepe-realiza-segunda-prorrogacao-das-inscricoes-do-edital-cientista-arretado-no-31-2026/')
+        self.assertEqual(row['datas_identificadas'], ['2026-12-14'])
+        self.assertEqual(row['classificacao'], 'possivel_recuperacao')
+        self.assertFalse(row['publicacao_autorizada_pela_auditoria'])
+
+
 if __name__ == '__main__':
     unittest.main()
