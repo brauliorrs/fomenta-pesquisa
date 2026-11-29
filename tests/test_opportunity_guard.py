@@ -246,6 +246,22 @@ class TestOpportunityGuard(unittest.TestCase):
             for row in catalog
         ))
 
+    def test_fapesq_publico_inferido_nao_autoriza_postagem(self):
+        from src.sources.fapesq import FAPESQSource
+        item=edital('Governo da PB abre inscricoes para Game Dev Quest', '2099-12-31',
+                    fonte='FAPESQ', publico_alvo=
+                    'Pesquisadores, grupos de pesquisa e instituicoes cientificas da Paraiba')
+        self.assertFalse(opportunity_gate(item, NOW)[0])
+        self.assertEqual(
+            FAPESQSource._infer_publico_alvo(None, item['titulo'], item['resumo']),
+            'Público-alvo não confirmado no edital oficial'
+        )
+        self.assertEqual(FAPESQSource._infer_categoria(None,
+            item['titulo'], item['resumo']), 'inovacao')
+        item['publico_alvo']='Equipes de desenvolvimento de jogos digitais'
+        self.assertTrue(opportunity_gate(item, NOW)[0])
+
+
 
 if __name__ == '__main__':
     unittest.main()

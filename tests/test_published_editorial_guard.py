@@ -85,6 +85,38 @@ class PublishedEditorialGuardTests(unittest.TestCase):
         self.assertTrue(rendered['repostagem_bloqueada'])
         self.assertEqual(rendered['validacao_inscricoes'], 'HOLD_editorial_repostagem_suspensa')
 
+    def test_novos_ids_ja_publicados_sem_decisao_ficam_bloqueados(self):
+        published = {
+            'id': 'id_publicado_nao_homologado',
+            'instagram_feed_publicado': True,
+            'instagram_feed_media_id': '123456',
+            'pronto_para_postagem': True,
+            'data_expiracao': '2099-12-31',
+            'status': 'novo',
+            'titulo': 'Edital de pesquisa com submissao aberta',
+            'resumo': 'Chamada de pesquisa',
+        }
+        self.assertIn('sem decisao editorial individual',
+                      published_repost_block_reason(published))
+        self.assertFalse(eligible_for_publication(published))
+        self.assertTrue(published_repost_block_reason({
+            **published, 'instagram_feed_media_id': '',
+        }))
+        self.assertFalse(published_repost_block_reason({
+            **published, 'instagram_feed_publicado': False,
+            'instagram_feed_media_id': '',
+        }))
+
+    def test_uma_liberacao_individual_explicita_nao_afeta_outro_id(self):
+        with patch('src.services.published_editorial_guard.read_published_decisions',
+                   return_value={'a':{'liberar_repostagem':True,'estado':'LIBERADO'}}):
+            self.assertFalse(published_repost_block_reason({
+                'id':'a','instagram_feed_publicado':True,
+            }))
+            self.assertTrue(published_repost_block_reason({
+                'id':'b','instagram_feed_publicado':True,
+            }))
+
     def test_policy_malformed_fails_closed(self):
         with patch('src.services.published_editorial_guard.read_published_decisions', side_effect=ValueError('malformed')):
             with self.assertRaises(ValueError):
