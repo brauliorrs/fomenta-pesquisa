@@ -35376,3 +35376,8 @@ requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://rond
 2026-11-29 11:56:04,579 [INFO] Expirados removidos da base: 0
 2026-11-29 11:56:04,579 [INFO] Erros por fonte: 0
 2026-11-29 11:56:04,579 [INFO] Fim da execucao
+2026-11-29 11:56:09,911 [INFO] Excecao editorial etapa 6: excecao_desabilitada; itens aprovados=0
+2026-11-29 11:56:09,911 [INFO] Tentando repostar story diario para edital valido fundacao_de_apoio_a_pesquisa_do_estado_d_3b688abf usando asset publico draft_fundacao_de_apoio_a_pesquisa_do_estado_d_3b688abf.jpg
+2026-11-29 11:56:22,935 [INFO] Tentativas de publicacao apos sync: 1
+2026-11-29 11:56:22,935 [INFO] Publicacoes concluidas apos sync: 1
+2026-11-29 11:56:22,935 [INFO] Novos editais publicados no feed hoje: 0/10.
