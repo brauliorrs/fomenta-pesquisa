@@ -629,5 +629,41 @@ class EvidenceTests(unittest.TestCase):
 
 
 
+
+    def test_issue27_fapern_preserva_noticia_sem_anexo_inequivoco(self):
+        from src.sources.fapern import FAPERNSource
+        from src.models import SourceConfig
+        cfg = SourceConfig(nome='FAPERN', sigla='FAPERN', uf='RN',
+                           site_oficial='https://www.fapern.rn.gov.br',
+                           pagina_editais='https://www.fapern.rn.gov.br/',
+                           tipo_coleta='api', parser='generic', selectors={})
+        source = FAPERNSource(cfg)
+        news = 'https://www.fapern.rn.gov.br/materia/abertura/'
+        html = '<a href="https://transforma.fbb.org.br/generate-pdf?id=263">PDF</a>'
+        html += '<a href="/materia/outro/">Outra notícia</a>'
+        self.assertIsNone(source._extract_notice_link(html, news))
+        html += '<a href="/documentos/edital-11-2026.pdf">Edital 11/2026</a>'
+        self.assertEqual(source._extract_notice_link(html, news),
+                         'https://www.fapern.rn.gov.br/documentos/edital-11-2026.pdf')
+
+    def test_issue27_facepe_titulo_completo_e_resultado_nao_e_edital(self):
+        from src.sources.facepe import FACEPESource
+        from src.models import SourceConfig
+        cfg = SourceConfig(nome='FACEPE', sigla='FACEPE', uf='PE',
+                           site_oficial='https://www.facepe.br',
+                           pagina_editais='https://www2.facepe.br/editais/todos/',
+                           tipo_coleta='html', parser='generic', selectors={})
+        html = ('<h5><a href="/wp-content/uploads/edital.pdf">31/2026 -</a>'
+                'Programa Cientista Arretado</h5><hr>'
+                '<h5><a href="/wp-content/uploads/Resultado_Final.pdf">'
+                '40/2024 -</a></h5><hr>'
+                '<h5><a href="/wp-content/uploads/Anexo_III.DeclaracaoAmbiental.pdf">'
+                'Anexo complementar</a></h5><hr>')
+        items = FACEPESource(cfg).parse(html)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]['titulo'], '31/2026 - Programa Cientista Arretado')
+        self.assertIsNone(items[0]['data_expiracao'])
+
+
 if __name__ == '__main__':
     unittest.main()
