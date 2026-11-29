@@ -12,7 +12,7 @@ on:
     - cron: "0 3,15 * * *"
 
 concurrency:
-  group: bot-editais
+  group: editais-write-serialized
   cancel-in-progress: false
 
 jobs:

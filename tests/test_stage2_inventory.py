@@ -176,6 +176,15 @@ class Stage2InventoryTests(unittest.TestCase):
         self.assertEqual(report['excluidos_da_visita_por_filtro_editorial'],
                          {'noticia_institucional_sem_inscricoes':1})
 
+    def test_fingerprint_distingue_catalogo_atual_de_snapshot_antigo(self):
+        from src.audit_deadlines import catalog_digest
+        old=[{'id':'a','data_expiracao':None}]
+        new=[{'id':'a','data_expiracao':'2026-12-10'}]
+        self.assertEqual(catalog_digest(old),catalog_digest([dict(old[0])]))
+        self.assertNotEqual(catalog_digest(old),catalog_digest(new))
+        self.assertEqual(len(catalog_digest(old)),64)
+
+
 
 if __name__ == '__main__':
     unittest.main()

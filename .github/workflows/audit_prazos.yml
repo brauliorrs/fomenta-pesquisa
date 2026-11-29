@@ -21,7 +21,7 @@ on:
     - cron: "20 12 * * *"
 
 concurrency:
-  group: deadline-audit
+  group: editais-write-serialized
   cancel-in-progress: false
 
 jobs:
@@ -58,6 +58,7 @@ jobs:
           lines = [
               '## P1 — Auditoria de prazos sem publicacao',
               f"- Gerado em: {r['gerado_em']}",
+              f"- Catálogo auditado SHA-256: {r['catalogo_sha256']}",
               f"- Elegiveis consultados: {r['visitados_elegiveis']}/{r['elegiveis_para_visita']}",
               f"- Pendentes elegiveis: {r['pendentes_de_visita_elegiveis']}",
               f"- Excluidos por filtro editorial ou listagem: {r['excluidos_da_visita_por_filtro_editorial']}",
@@ -65,6 +66,7 @@ jobs:
               f"- Acessos recuperados neste ciclo: {r['falhas_de_acesso_recuperadas_nesta_execucao']}",
               f"- Falhas de acesso/formato: {r['erros_de_acesso_ou_formato_atuais']}",
               f"- Sem prazo extraivel do documento: {r['fontes_sem_prazo_extraivel_atuais']}",
+              '- Arquivo do catálogo pode mudar em execução posterior; compare SHA-256.',
               '- Este job nao altera editais, flags, filas nem autoriza Instagram.',
           ]
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
