@@ -82,9 +82,24 @@ class DedupService:
             previous_expiration = previous.get('data_expiracao')
             effective_expiration = updated.data_expiracao
             if effective_expiration and previous_expiration and effective_expiration != previous_expiration:
-                updated.status = 'prorrogado'
-                updated.houve_prorrogacao = True
-                counters['prorrogados'] += 1
+                # Mudança de data não comprova prorrogação: pode antecipar
+                # o prazo ou refletir outra fase. Exigir reconciliação oficial.
+                old_day = str(previous_expiration)[:10]
+                new_day = str(effective_expiration)[:10]
+                if new_day > old_day:
+                    updated.status = 'prorrogacao_em_revisao'
+                elif new_day < old_day:
+                    updated.status = 'antecipacao_em_revisao'
+                else:
+                    updated.status = 'ajuste_horario_em_revisao'
+                updated.bloqueio_recuperacao_prazo = True
+                updated.revisao_humana_obrigatoria = True
+                updated.pronto_para_postagem = False
+                updated.motivo_bloqueio_postagem = 'Alteracao de prazo requer documento oficial e revisao da fase.'
+                updated.pendencias_editoriais = list(dict.fromkeys(
+                    [*updated.pendencias_editoriais, updated.motivo_bloqueio_postagem]
+                ))
+                counters['atualizados'] += 1
             elif previous.get('status') == 'encerrado' and edital.data_expiracao and edital.data_expiracao < edital.data_ultima_coleta[:10]:
                 updated.status = 'encerrado'
                 counters['mantidos'] += 1

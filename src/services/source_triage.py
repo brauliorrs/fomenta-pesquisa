@@ -12,8 +12,9 @@ from typing import Any
 from src.services.deadline_evidence import fold
 
 REGISTRATION_TITLE = re.compile(
-    r'\b(?:edital|chamada\s+publica|inscri(?:cao|coes)|candidat|'
-    r'submiss|processo\s+seletivo|selecao\s+de\s+bolsistas|'
+    r'\b(?:edital|chamada\s+publica|inscri(?:cao|coes)|'
+    r'candidat(?:o|a|os|as|ura|uras)|submiss(?:ao|oes)|'
+    r'processo\s+seletivo|selecao\s+de\s+bolsistas|'
     r'prazo\s+para\s+propostas|vagas?\s+(?:abertas?|disponiveis))\b'
 )
 NON_APPLICATION_NEWS = re.compile(

@@ -559,6 +559,75 @@ class EvidenceTests(unittest.TestCase):
             'https://www.facepe.br/wp-content/uploads/edital.pdf',
             'https://outro.org.br/wp-content/uploads/edital.pdf'))
 
+    def test_errata_com_prazo_divergente_nao_escolhe_a_maior_data(self):
+        from unittest.mock import Mock
+        from types import SimpleNamespace
+        audit = DeadlineAuditService(logging.getLogger('errata'))
+        page = ('<main>Inscricoes ate 01/12/2026'
+                '<a href="/errata-prazo.pdf">Errata 01</a></main>')
+        html = Mock(status_code=200, headers={'content-type':'text/html'},
+                    content=page.encode(), text=page)
+        pdf = Mock(status_code=200, headers={'content-type':'application/pdf'},
+                   content=b'pdf')
+        pdf.raise_for_status.return_value = None
+        html.raise_for_status.return_value = None
+        page_text = SimpleNamespace(
+            extract_text=lambda: 'Prazo de inscricoes ate 15/12/2026')
+        with patch('src.services.deadline_audit_service.requests.get',
+                   side_effect=[html, pdf]) as get, patch(
+            'src.services.deadline_audit_service.PdfReader',
+            return_value=SimpleNamespace(pages=[page_text])
+        ):
+            raw, url, error = audit._fetch_text('https://fap.org.br/edital')
+        self.assertEqual(error, '')
+        self.assertEqual(url, 'https://fap.org.br/errata-prazo.pdf')
+        self.assertEqual(get.call_count, 2)
+        assessed = assess_deadline(item('errata'), raw,
+            '2026-11-29T10:00:00-03:00', url)
+        self.assertEqual(assessed['classificacao'], 'multiplos_prazos_revisao')
+        self.assertFalse(assessed['publicacao_autorizada_pela_auditoria'])
+
+    def test_errata_inacessivel_nao_corroborra_prazo_antigo(self):
+        from unittest.mock import Mock
+        import requests
+        audit = DeadlineAuditService(logging.getLogger('errata-hold'))
+        page = ('<article>Inscricoes ate 01/12/2026'
+                '<a href="/errata-01.pdf">Errata oficial</a></article>')
+        html = Mock(status_code=200, headers={'content-type':'text/html'},
+                    content=page.encode(), text=page)
+        html.raise_for_status.return_value = None
+        error_response = Mock(status_code=403, headers={}, content=b'')
+        error_response.raise_for_status.side_effect = requests.HTTPError(
+            '403', response=error_response)
+        with patch('src.services.deadline_audit_service.requests.get',
+                   side_effect=[html, error_response]) as get:
+            raw, url, error = audit._fetch_text('https://fap.org.br/edital')
+        self.assertEqual(error, 'errata_pendente_de_revisao')
+        self.assertEqual(raw, '')
+        self.assertEqual(get.call_count, 2)
+
+    def test_erratas_multiplas_nao_escolhe_documento_arbitrario(self):
+        from bs4 import BeautifulSoup
+        audit = DeadlineAuditService(logging.getLogger('errata-multiple'))
+        markup = ''.join('<a href="/errata-%d.pdf">Errata %d</a>' % (i,i)
+                         for i in range(1,4))
+        self.assertEqual(len(audit._official_errata_pdfs(
+            BeautifulSoup(markup, 'html.parser'), 'https://fap.org.br/edital'
+        )),3)
+
+    def test_titulo_reune_mas_contem_submissao_ou_candidaturas_nao_excluido(self):
+        from src.services.source_triage import is_clear_non_application_news
+        self.assertFalse(is_clear_non_application_news({
+            'titulo':'FAPERN reúne pesquisadores para submissão de propostas',
+        }))
+        self.assertFalse(is_clear_non_application_news({
+            'titulo':'FAPERN reúne bolsistas para candidaturas até dezembro',
+        }))
+        self.assertTrue(is_clear_non_application_news({
+            'titulo':'FAPERN reúne pesquisadores em evento comemorativo',
+        }))
+
+
 
 if __name__ == '__main__':
     unittest.main()
