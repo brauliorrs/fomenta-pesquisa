@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-11-28T17:19:12.729165-03:00",
+  "gerado_em": "2026-11-29T12:22:26.787615-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
   "catalogo_total": 242,
@@ -15,10 +15,12 @@
   },
   "novos_links_visitados_nesta_execucao": 0,
   "ids_primeira_visita": [],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
-  "ids_acesso_recuperado": [],
-  "erros_de_acesso_ou_formato_atuais": 71,
-  "fontes_sem_prazo_extraivel_atuais": 69,
+  "falhas_de_acesso_recuperadas_nesta_execucao": 1,
+  "ids_acesso_recuperado": [
+    "coordenacao_de_aperfeicoamento_de_pessoa_9d6331af"
+  ],
+  "erros_de_acesso_ou_formato_atuais": 70,
+  "fontes_sem_prazo_extraivel_atuais": 70,
   "fontes": {
     "BNDES": {
       "elegiveis_para_visita": 8,
@@ -28,10 +30,12 @@
       "visitados": 8
     },
     "CAPES": {
+      "acesso_recuperado_na_execucao": 1,
       "elegiveis_para_visita": 4,
       "excluidos_da_auditoria": 3,
-      "falha_de_acesso_ou_formato": 4,
+      "falha_de_acesso_ou_formato": 3,
       "sem_prazo": 7,
+      "sem_prazo_extraivel": 1,
       "visitados": 4
     },
     "CONFAP": {
