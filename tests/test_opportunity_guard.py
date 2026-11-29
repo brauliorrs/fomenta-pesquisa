@@ -291,6 +291,33 @@ class TestOpportunityGuard(unittest.TestCase):
                 self.assertFalse(opportunity_gate(row, NOW)[0])
 
 
+    def test_fapern_publico_generico_herdado_fica_em_hold(self):
+        from src.sources.fapern import FAPERNSource
+        record=edital('Edital FAPERN com inscricoes abertas', '2099-12-31',
+                      fonte='FAPERN',
+                      publico_alvo='Pesquisadores, grupos de pesquisa e instituicoes cientificas do Rio Grande do Norte')
+        self.assertFalse(opportunity_gate(record,NOW)[0])
+        self.assertEqual(FAPERNSource._infer_publico_alvo(None,
+            record['titulo'],record['resumo']),
+            'Público-alvo não confirmado no edital oficial')
+        record['publico_alvo']='Pesquisadores em programa de apoio institucional, conforme edital'
+        self.assertTrue(opportunity_gate(record,NOW)[0])
+
+    def test_game_dev_quest_cadastro_quarentenado_e_historico_preservado(self):
+        import json
+        from pathlib import Path
+        data=json.loads((Path(__file__).resolve().parents[1] /
+                         'data/editais.json').read_text(encoding='utf-8'))
+        row=next(x for x in data if x['id']=='fundacao_de_apoio_a_pesquisa_do_estado_d_3b688abf')
+        self.assertTrue(row['instagram_feed_publicado'])
+        self.assertTrue(row['instagram_feed_media_id'])
+        self.assertFalse(row['pronto_para_postagem'])
+        self.assertTrue(row['revisao_humana_obrigatoria'])
+        self.assertEqual(row['categoria'],'inovacao')
+        self.assertIn('não confirmado',row['publico_alvo'])
+        self.assertFalse(opportunity_gate(row,NOW)[0])
+
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -196,12 +196,9 @@ class FAPERNSource(BaseSource):
         return 'pesquisa'
 
     def _infer_publico_alvo(self, title: str, summary: str) -> str:
-        combined = f'{title} {summary}'.lower()
-        if any(token in combined for token in ('doutor', 'doutorado', 'bolsa', 'pesquisador-bolsista')):
-            return 'Pesquisadores, bolsistas e instituicoes cientificas do Rio Grande do Norte'
-        if any(token in combined for token in ('ti', 'direito', 'assistente administrativo')):
-            return 'Profissionais, pesquisadores e equipes tecnicas vinculadas a projetos da FAPERN'
-        return 'Pesquisadores, grupos de pesquisa e instituicoes cientificas do Rio Grande do Norte'
+        # A notícia pode mencionar edital sem descrever seus requisitos.
+        # Nunca apresentar um público genérico como elegibilidade oficial.
+        return 'Público-alvo não confirmado no edital oficial'
 
     def _first_sentence(self, text: str) -> str:
         parts = [part.strip() for part in text.replace('\n', ' ').split('. ') if part.strip()]

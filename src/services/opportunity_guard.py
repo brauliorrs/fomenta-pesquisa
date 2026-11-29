@@ -106,16 +106,19 @@ def opportunity_gate(
 
     # O coletor FAPESQ usava públicos presumidos e notícias institucionais.
     # Tratar o texto herdado como não confirmado, inclusive em registros antigos.
-    if _fold(edital.get('fonte')).upper() == 'FAPESQ':
+    if _fold(edital.get('fonte')).upper() in {'FAPESQ', 'FAPERN'}:
         audience = _fold(edital.get('publico_alvo')).strip()
         inferred = {
             'publico-alvo nao confirmado no edital oficial',
             'pesquisadores, grupos de pesquisa e instituicoes cientificas da paraiba',
             'empresas, empreendedores, pesquisadores e icts da paraiba',
             'estudantes, bolsistas e pesquisadores vinculados a instituicoes da paraiba',
+            'pesquisadores, bolsistas e instituicoes cientificas do rio grande do norte',
+            'profissionais, pesquisadores e equipes tecnicas vinculadas a projetos da fapern',
+            'pesquisadores, grupos de pesquisa e instituicoes cientificas do rio grande do norte',
         }
         if audience in inferred or not audience:
-            return False, 'Publico-alvo FAPESQ precisa de comprovacao no edital.', False
+            return False, 'Publico-alvo precisa de comprovacao no edital oficial.', False
 
     # Recuperar uma data não autoriza postagem: pendência persiste entre coletas.
     if edital.get('bloqueio_recuperacao_prazo') is True:
