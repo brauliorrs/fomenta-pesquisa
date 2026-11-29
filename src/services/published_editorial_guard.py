@@ -26,10 +26,21 @@ def read_published_decisions() -> dict[str, dict[str, Any]]:
 
 
 def published_repost_block_reason(edital: dict[str, Any]) -> str:
+    """Primeira publicação e repostagem são decisões distintas.
+
+    Um item já publicado precisa de liberação INDIVIDUAL registrada;
+    a ausência no catálogo histórico de decisões nunca é autorização.
+    """
     row = read_published_decisions().get(str(edital.get('id') or ''), {})
-    if row and not row.get('liberar_repostagem', False):
-        return (
-            'Repostagem suspensa pela auditoria editorial da etapa 1: '
-            + str(row.get('estado') or 'HOLD')
-        )
-    return ''
+    already_published = bool(
+        edital.get('instagram_feed_publicado')
+        or str(edital.get('instagram_feed_media_id') or '').strip()
+    )
+    if not already_published and not row:
+        return ''
+    if not row:
+        return 'Repostagem suspensa: sem decisao editorial individual para o ID.'
+    if row.get('liberar_repostagem') is True:
+        return ''
+    return ('Repostagem suspensa pela auditoria editorial: '
+            + str(row.get('estado') or 'HOLD'))
