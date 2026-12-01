@@ -7,7 +7,7 @@ import unicodedata
 import warnings
 from datetime import datetime, timedelta
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
@@ -215,11 +215,12 @@ class ScraperService:
         if not link:
             return item
 
+        source = self.normalize_service.clean_text(item.get('fonte')).upper()
+        if source == 'FACEPE' and 'facepe_documento_prazo' in item:
+            return self._enrich_facepe(item)
         response = self._request(link)
         if response is None:
             return item
-
-        source = self.normalize_service.clean_text(item.get('fonte')).upper()
         base_dt = self._parse_collected_at(collected_at)
         soup, extraction_text, extraction_line_text, description = self._response_to_content(response)
 
@@ -259,6 +260,51 @@ class ScraperService:
             # Varios prazos em fases diferentes exigem verificacao humana.
             # Nao usar a ultima data generica da pagina nem prazos de
             # fases 2/3 de um contador Centelha como prazo de candidatura.
+        return item
+
+    def _enrich_facepe(self, item: dict[str, Any]) -> dict[str, Any]:
+        # Reutiliza a leitura segura ja existente (PDF, timeout e espelho oficial).
+        # Nao usa heuristica geral de intervalo nem prazo do edital substituido.
+        from src.services.deadline_audit_service import DeadlineAuditService
+        document = item.get('facepe_documento_prazo')
+        if not document:
+            return item
+        raw, retrieved, error = DeadlineAuditService(self.logger)._fetch_text(document)
+        if (error or not raw or urlsplit(retrieved).scheme != 'https'
+                or urlsplit(retrieved).hostname not in {'facepe.br', 'www.facepe.br', 'www2.facepe.br'}):
+            return item
+        evidence = extract_registration_deadlines(raw)
+        from src.services.deadline_evidence import fold
+        def phase(row):
+            text = fold(row.get('trecho') or '')
+            if re.search(r'\b(?:1\s*[aª]?|primeira)\s*fase\b', text):
+                return 1
+            if re.search(r'\b(?:[23]\s*[aª]?|segunda|terceira)\s*fase\b', text):
+                return 2
+            return 0
+        first = {row['data'] for row in evidence if phase(row) == 1}
+        other = {row['data'] for row in evidence if phase(row) == 0}
+        dates = {row['data'] for row in evidence}
+        # Uma fase posterior sozinha nunca equivale a novas candidaturas.
+        if len(first) == 1 and not (other - first):
+            chosen = next(iter(first))
+        elif len(dates) == 1 and all(phase(row) == 0 for row in evidence):
+            chosen = next(iter(dates))
+        else:
+            return item
+        # Hora somente quando expressa na mesma evidencia do encerramento.
+        times = set()
+        for row in evidence:
+            if row['data'] != chosen:
+                continue
+            for hour, minute in re.findall(r'\b([01]?\d|2[0-3])\s*(?:h|:)\s*([0-5]\d)\b',
+                                            fold(row.get('trecho') or '')):
+                times.add(f'{int(hour):02d}:{minute}')
+        item['data_expiracao'] = (
+            f'{chosen}T{next(iter(times))}:00-03:00' if len(times) == 1 else chosen
+        )
+        item['prazo_fonte_documental'] = retrieved
+        item['prazo_fase_recuperada'] = 'submissao_primeira_fase' if first else 'submissao_de_propostas'
         return item
 
     def _request(self, url: str) -> requests.Response | None:
@@ -664,9 +710,14 @@ class ScraperService:
             'resumo': self.normalize_service.clean_text(item.get('resumo')),
             'publico_alvo': self.normalize_service.clean_text(item.get('publico_alvo')),
             'data_abertura': self.normalize_service.normalize_date(item.get('data_abertura')),
-            'data_expiracao': self.normalize_service.normalize_date(item.get('data_expiracao')),
+            'data_expiracao': (item.get('data_expiracao')
+                               if item.get('fonte') == 'FACEPE' and item.get('prazo_fonte_documental')
+                               else self.normalize_service.normalize_date(item.get('data_expiracao'))),
             'data_ultima_coleta': collected_at,
             'status': 'novo',
+            'bloqueio_recuperacao_prazo': bool(item.get('bloqueio_recuperacao_prazo')),
+            'prazo_fonte_documental': str(item.get('prazo_fonte_documental') or ''),
+            'prazo_fase_recuperada': str(item.get('prazo_fase_recuperada') or ''),
             'pronto_para_postagem': False,
             'motivo_bloqueio_postagem': '',
             'instagram_feed_publicado': False,

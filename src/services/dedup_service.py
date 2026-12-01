@@ -26,6 +26,22 @@ class DedupService:
         for edital in incoming:
             previous = by_id.get(edital.id)
             matched_by_alias = False
+            facepe_number = self._facepe_number(edital)
+            if facepe_number:
+                candidates = [row for row in by_id.values()
+                              if self._facepe_number(row) == facepe_number]
+                # Em versões históricas do mesmo edital, preferir a única
+                # versão com prazo documentado. Não duplicar por troca de PDF.
+                dated = [row for row in candidates if row.get('data_expiracao')
+                         and row.get('status') != 'encerrado']
+                if len(dated) == 1:
+                    previous = dated[0]
+                elif len(candidates) == 1:
+                    previous = candidates[0]
+                elif len(candidates) > 1:
+                    # Identidade ambígua: preservar todos para revisão.
+                    continue
+                matched_by_alias = previous is not None and previous['id'] != edital.id
 
             if previous is None:
                 for key in self._build_keys(edital):
@@ -47,6 +63,32 @@ class DedupService:
 
             if matched_by_alias and updated.id != edital.id:
                 counters['deduplicados_por_chave'] += 1
+
+            if facepe_number:
+                if previous['id'] in seen_ids and any(row.id == previous['id'] for row in merged):
+                    continue
+                # A URL do documento vigente fica na proveniência. A URL
+                # cadastral e os dados editoriais já revisados são estáveis.
+                edital.link = updated.link
+                edital.titulo = updated.titulo
+                edital.resumo = updated.resumo
+                edital.publico_alvo = updated.publico_alvo
+                edital.data_abertura = updated.data_abertura
+                edital.instagram_caption = updated.instagram_caption
+                old_date = updated.data_expiracao
+                new_date = edital.data_expiracao
+                if (old_date and new_date and str(old_date)[:10] == str(new_date)[:10]
+                        and len(str(old_date)) > len(str(new_date))):
+                    edital.data_expiracao = old_date
+                if new_date and (not old_date or old_date != edital.data_expiracao):
+                    updated.bloqueio_recuperacao_prazo = True
+                    updated.prazo_fonte_documental = edital.prazo_fonte_documental
+                    updated.prazo_fase_recuperada = edital.prazo_fase_recuperada
+                    updated.revisao_humana_obrigatoria = True
+                    updated.pronto_para_postagem = False
+                elif not new_date or updated.bloqueio_recuperacao_prazo:
+                    updated.bloqueio_recuperacao_prazo = True
+                    edital.pronto_para_postagem = False
 
             for field_name in (
                 'titulo',
@@ -78,6 +120,10 @@ class DedupService:
                 if current_value != new_value:
                     setattr(updated, field_name, new_value)
                     changed = True
+
+            if facepe_number and updated.bloqueio_recuperacao_prazo:
+                updated.pronto_para_postagem = False
+                updated.revisao_humana_obrigatoria = True
 
             previous_expiration = previous.get('data_expiracao')
             effective_expiration = updated.data_expiracao
@@ -176,6 +222,14 @@ class DedupService:
             if not current_is_confap and incoming_is_confap:
                 return current_value
         return incoming_value
+
+    def _facepe_number(self, item: Edital | dict) -> str | None:
+        if self._value(item, 'fonte').upper() != 'FACEPE':
+            return None
+        title = self._value(item, 'titulo')
+        match = re.match(r'^\s*(?:edital\s*(?:n[º°o.]?\s*)?)?(\d{1,3}/\d{4})\b',
+                         title, re.I)
+        return match.group(1) if match else None
 
     def _build_keys(self, item: Edital | dict) -> list[str]:
         source = self._normalize_text(self._value(item, 'fonte'))

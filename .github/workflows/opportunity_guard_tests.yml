@@ -35,3 +35,63 @@ jobs:
           python -m unittest discover -s tests -p 'test_deadline_evidence.py' -v
           python -m unittest discover -s tests -p 'test_stage2_inventory.py' -v
           python -m unittest discover -s tests -p 'test_published_editorial_guard.py' -v
+
+      - name: FACEPE — verificacao real dos quatro editais (sem publicacao)
+        if: ${{ always() && github.head_ref == 'fix/facepe-coleta-automatica' }}
+        timeout-minutes: 5
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          import logging
+          import os
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
+          from src.models import SourceConfig
+          from src.sources.facepe import FACEPESource
+          from src.services.scraper_service import ScraperService
+          from src.services.normalize_service import NormalizeService
+          from src.services.opportunity_guard import opportunity_gate
+          logging.basicConfig(level=logging.INFO)
+          cfg = SourceConfig(nome='FACEPE', sigla='FACEPE', uf='PE',
+                             site_oficial='https://www.facepe.br',
+                             pagina_editais='https://www2.facepe.br/editais/todos/',
+                             tipo_coleta='html')
+          expected = {'31/2026':'2026-12-14','32/2026':'2026-12-14',
+                      '33/2026':'2026-12-21','36/2026':'2026-12-20'}
+          paths = [Path('data/editais.json'), Path('data/prazos_recuperados_etapa2.json')]
+          before = [hashlib.sha256(p.read_bytes()).hexdigest() for p in paths]
+          source = FACEPESource(cfg, timeout=12)
+          rows = {}
+          failure = ''
+          try:
+              html = source.fetch()
+              for row in source.parse(html):
+                  number = row['titulo'].split(' - ')[0].strip()
+                  if number in expected:
+                      rows[number] = row
+              service = ScraperService(logging.getLogger('facepe-live'), NormalizeService(), None)
+              with ThreadPoolExecutor(max_workers=2) as pool:
+                  list(pool.map(service._enrich_facepe, rows.values()))
+          except Exception as exc:
+              failure = f'{type(exc).__name__}: {exc}'
+          results = []
+          for number, date in expected.items():
+              row = rows.get(number, {})
+              recovered = row.get('data_expiracao')
+              allowed = opportunity_gate(row)[0] if row else False
+              ok = bool(recovered and str(recovered)[:10] == date
+                        and row.get('prazo_fonte_documental')
+                        and row.get('bloqueio_recuperacao_prazo') and not allowed)
+              results.append({'edital':number,'esperado':date,'encontrado':bool(row),
+                              'prazo':recovered,'documento':row.get('prazo_fonte_documental'),
+                              'documento_selecionado':row.get('facepe_documento_prazo'),
+                              'publicacao_autorizada':allowed,'aprovado':ok})
+          unchanged = before == [hashlib.sha256(p.read_bytes()).hexdigest() for p in paths]
+          report = {'origem':cfg.pagina_editais,'erro':failure,'recuperados':sum(x['aprovado'] for x in results),
+                    'catalogo_e_ledger_inalterados':unchanged,'resultados':results}
+          print(json.dumps(report,ensure_ascii=False,indent=2),flush=True)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out:
+              out.write('## FACEPE — coleta real, independente do catálogo\n\n' + '\x60\x60\x60json\n' + json.dumps(report,ensure_ascii=False,indent=2) + '\n\x60\x60\x60\n')
+          assert unchanged and not failure and all(x['aprovado'] for x in results), 'Recuperacao real 4/4 nao comprovada'
+          PY

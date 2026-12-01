@@ -695,5 +695,97 @@ class EvidenceTests(unittest.TestCase):
         self.assertFalse(row['publicacao_autorizada_pela_auditoria'])
 
 
+
+    def test_facepe_quatro_editais_listagem_e_prazos_sem_publicacao(self):
+        from src.sources.facepe import FACEPESource
+        from src.models import SourceConfig
+        from src.services.dedup_service import DedupService
+        from src.main import normalize_payload_ids
+        from unittest.mock import Mock
+        cfg = SourceConfig(nome='FACEPE', sigla='FACEPE', uf='PE',
+                           site_oficial='https://www.facepe.br',
+                           pagina_editais='https://www2.facepe.br/editais/todos/',
+                           tipo_coleta='html')
+        # Reconstituicao da estrutura textual indexada do portal oficial,
+        # nao uma captura HTML nem uma solicitacao HTTP real.
+        markup = ''
+        for number, title in [(36, 'CT&I nos Museus'), (33, 'Pró-Startups'),
+                              (32, 'Desafios.GOV'), (31, 'Cientista Arretado')]:
+            markup += f'<h4>{number}/2026 - {title}</h4><p>Publicado em: 13 de novembro de 2026</p>'
+            markup += f'<a href="/wp-content/uploads/base-{number}.pdf">Baixar</a>'
+            if number != 36:
+                markup += (f'<p>Prorrogação de submissão do Edital {number}/2026 (23 de novembro de 2026) '
+                           f'<a href="/wp-content/uploads/novo-{number}.pdf">Baixar</a></p>'
+                           f'<p>Errata nº 01 (22 de outubro de 2026) '
+                           f'<a href="/wp-content/uploads/errata-{number}.pdf">Baixar</a></p>')
+        markup += '<h4>30/2026 - Resultado Final PDPG</h4><a href="/resultado.pdf">Baixar</a>'
+        source = FACEPESource(cfg)
+        rows = source.parse(markup)
+        self.assertEqual(len(rows), 4)
+        expected = {31:'2026-12-14',32:'2026-12-14',33:'2026-12-21',36:'2026-12-20'}
+        service = ScraperService(logging.getLogger('facepe'), NormalizeService(), Mock())
+        def read(url):
+            number = int(url.rsplit('-', 1)[1].split('.')[0])
+            text = 'Limite para submissão da 1ª Fase | ' + expected[number]
+            if number in (31,33):
+                text += '\nLimite para submissão da 2ª Fase | 25/01/2027'
+            text += '\nResultado final | 29/01/2027'
+            return text, url, ''
+        with patch.object(DeadlineAuditService, '_fetch_text', side_effect=read) as fetch:
+            for row in rows:
+                number = int(row['titulo'].split('/')[0])
+                expected_file = ('base-' if number == 36 else 'novo-') + str(number) + '.pdf'
+                self.assertTrue(row['facepe_documento_prazo'].endswith(expected_file))
+                service._enrich_facepe(row)
+                self.assertEqual(row['data_expiracao'], expected[number])
+                self.assertTrue(row['bloqueio_recuperacao_prazo'])
+            self.assertEqual(fetch.call_count, 4)
+        row = rows[-1]
+        service.render_service.build_caption.return_value = ''
+        incoming = service._to_edital(row, '2026-12-01T12:00:00-03:00')
+        old = incoming.to_dict()
+        old.update(id='historico-31', titulo='31/2026 -', link='https://www.facepe.br/wp-content/uploads/antigo.pdf',
+                   data_expiracao=None)
+        current = incoming.to_dict()
+        current.update(id='documentado-31', titulo='Edital nº 31/2026 — Cientista Arretado',
+                       link='https://www2.facepe.br/comunicado/', data_expiracao='2026-12-14T23:59:00-03:00',
+                       publico_alvo='Pesquisadores seniores de ICTs')
+        dedup = DedupService()
+        merged, counters = dedup.merge(dedup.index_existing([old,current]), [incoming])
+        payload = [x.to_dict() for x in merged]
+        normalize_payload_ids(payload, NormalizeService())
+        self.assertEqual({x['id'] for x in payload}, {'historico-31','documentado-31'})
+        canonical = next(x for x in payload if x['id']=='documentado-31')
+        self.assertEqual(canonical['data_expiracao'], current['data_expiracao'])
+        self.assertEqual(canonical['publico_alvo'], current['publico_alvo'])
+        self.assertFalse(canonical['pronto_para_postagem'])
+        self.assertTrue(canonical['bloqueio_recuperacao_prazo'])
+        self.assertEqual(counters['novos'], 0)
+
+    def test_facepe_nao_reutiliza_prazo_antigo_quando_errata_posterior(self):
+        from src.sources.facepe import FACEPESource
+        from src.models import SourceConfig
+        cfg = SourceConfig(nome='FACEPE', sigla='FACEPE', uf='PE',
+                           site_oficial='https://www.facepe.br',
+                           pagina_editais='https://www2.facepe.br/editais/todos/',
+                           tipo_coleta='html')
+        rows = FACEPESource(cfg).parse(
+            '<h4>31/2026 - Cientista Arretado</h4><a href="/base.pdf">Baixar</a>'
+            '<p>Prorrogação de inscrições (23 de novembro de 2026) <a href="/novo.pdf">Baixar</a></p>'
+            '<p>Errata (24 de novembro de 2026) <a href="/errata.pdf">Baixar</a></p>')
+        self.assertEqual(len(rows), 1)
+        self.assertIsNone(rows[0]['facepe_documento_prazo'])
+
+    def test_facepe_nao_adota_segunda_fase_isolada(self):
+        from unittest.mock import Mock
+        service = ScraperService(logging.getLogger('facepe'), NormalizeService(), Mock())
+        item = {'facepe_documento_prazo':'https://www2.facepe.br/cronograma.pdf',
+                'data_expiracao':None}
+        with patch.object(DeadlineAuditService, '_fetch_text', return_value=(
+                'Limite para submissão da 2ª Fase | 25/01/2027',
+                item['facepe_documento_prazo'], '')):
+            self.assertIsNone(service._enrich_facepe(item)['data_expiracao'])
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-01",
   "policy": "Registrar dados de inscrição conforme evidência oficial sem autorização automática de publicações. A fase e as restrições devem constar no catálogo.",
   "registros": {
     "fundacao_de_amparo_a_pesquisa_do_estado__70bb5a90": {
@@ -34,8 +34,8 @@
       "revisado_em": "2026-11-27",
       "nota": "Cronograma: 18/11/2026 a 08/01/2027 são pré-propostas das Unidades EMBRAPII. Hora final não confirmada. Não usar fase de proposta final nem resultados."
     },
-    "fundacao_de_amparo_a_ciencia_e_tecnologi_33097a1b": {
-      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_33097a1b",
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_0bc4ab19": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_0bc4ab19",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/10/2026.10.22-Cientista-Arretado-Atualizado.pdf",
       "fase": "submissao_primeira_fase_22a_rodada_adendo_01",
       "inicio_inscricao": "2026-10-05",
@@ -45,7 +45,7 @@
       "houve_prorrogacao": true,
       "decisao": "DOCUMENTADO_PENDENTE_LIBERACAO",
       "revisado_em": "2026-11-29",
-      "nota": "Comunicado institucional de 23/11 confirma segunda prorrogação da primeira fase da 22ª rodada (AgilFAP). Data de abertura 05/10 consta do adendo oficial de 03/11: https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.03-Adendo-01-Prorrogacao.pdf. Notícia e listagem oficial indexadas; acesso direto à segunda prorrogação retornou timeout; PDF mais recente não recuperado. Não atribuir prazo de 2ª fase, não promover versão antiga ffdd70ba nem autorizar publicação."
+      "nota": "Comunicado institucional de 23/11 confirma segunda prorrogação da primeira fase da 22ª rodada (AgilFAP). Data de abertura 05/10 consta do adendo oficial de 03/11: https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.03-Adendo-01-Prorrogacao.pdf. Notícia e listagem oficial indexadas; acesso direto à segunda prorrogação retornou timeout; PDF mais recente não recuperado. Não atribuir prazo de 2ª fase, não promover versão antiga ffdd70ba nem autorizar publicação. ID reconciliado com o catálogo vigente após normalização anterior; vínculo de URL e data preservado."
     }
   }
 }
