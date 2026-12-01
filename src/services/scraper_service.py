@@ -226,9 +226,12 @@ class ScraperService:
         if source == 'CONFAP' and soup is not None:
             official_link = self._extract_official_link(soup, item.get('titulo') or '')
             if official_link:
-                item['link'] = official_link
                 official_response = self._request(official_link)
+                if official_response is None:
+                    # Notícia antiga não substitui documento vigente inacessível.
+                    return item
                 if official_response is not None:
+                    item['link'] = official_link
                     official_soup, extraction_text, extraction_line_text, official_description = self._response_to_content(official_response)
                     if official_description:
                         description = official_description
@@ -241,6 +244,11 @@ class ScraperService:
 
         if description and (not item.get('resumo') or item.get('resumo') == item.get('titulo')):
             item['resumo'] = description
+
+        if source == 'CONFAP' and 'apoio complementar' in self._normalize_match_text(item.get('titulo') or ''):
+            # O prazo internacional não comprova a inscrição nas FAPs brasileiras.
+            # Exigir conciliação das diretrizes locais antes de cadastrar uma data.
+            return item
 
         # Datas de resultados, eventos, contratacao ou cronograma geral nao
         # devem virar prazos de INSCRICAO. Restringir a periodos explicitos
