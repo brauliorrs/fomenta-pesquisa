@@ -77,15 +77,17 @@ class DedupService:
                 edital.instagram_caption = updated.instagram_caption
                 old_date = updated.data_expiracao
                 new_date = edital.data_expiracao
-                if old_date and new_date and str(old_date)[:10] == str(new_date)[:10]:
+                if (old_date and new_date and str(old_date)[:10] == str(new_date)[:10]
+                        and len(str(old_date)) > len(str(new_date))):
                     edital.data_expiracao = old_date
-                if new_date and (not old_date or str(old_date)[:10] != str(new_date)[:10]):
+                if new_date and (not old_date or old_date != edital.data_expiracao):
                     updated.bloqueio_recuperacao_prazo = True
                     updated.prazo_fonte_documental = edital.prazo_fonte_documental
                     updated.prazo_fase_recuperada = edital.prazo_fase_recuperada
                     updated.revisao_humana_obrigatoria = True
                     updated.pronto_para_postagem = False
-                elif updated.bloqueio_recuperacao_prazo:
+                elif not new_date or updated.bloqueio_recuperacao_prazo:
+                    updated.bloqueio_recuperacao_prazo = True
                     edital.pronto_para_postagem = False
 
             for field_name in (
