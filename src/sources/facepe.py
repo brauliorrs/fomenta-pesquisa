@@ -53,7 +53,7 @@ class FACEPESource(BaseSource):
                 continue
             base_pdf = None
             amendments: list[tuple[str, str]] = []
-            uncertain = False
+            uncertain_dates: list[str | None] = []
             # A listagem atual possui cabecalho h4 e botoes Baixar fora dele.
             # O formato historico h5 com ancora no titulo tambem e aceito.
             nodes = [heading]
@@ -86,15 +86,13 @@ class FACEPESource(BaseSource):
                     if re.search(r'prorrog|retific|errata|adendo|novo\s+cronograma', signal):
                         # Só substituir o cronograma por uma prorrogação
                         # explicitamente identificada como de submissão/inscrição.
-                        if not re.search(r'prorrog', signal) or not re.search(r'inscri|submiss', signal):
-                            uncertain = True
+                        dates = {parse_date_token(m.group()) for m in DATE_TOKEN.finditer(fold(label))}
+                        dates.discard(None)
+                        version = next(iter(dates)) if len(dates) == 1 else None
+                        if not version or not re.search(r'prorrog', signal) or not re.search(r'inscri|submiss', signal):
+                            uncertain_dates.append(version)
                             continue
-                        dates = [parse_date_token(m.group()) for m in DATE_TOKEN.finditer(fold(label))]
-                        dates = [d for d in dates if d]
-                        if len(set(dates)) != 1:
-                            uncertain = True
-                            continue
-                        amendments.append((dates[0], url))
+                        amendments.append((version, url))
                     elif base_pdf is None:
                         base_pdf = url
                     previous_label = label
@@ -107,8 +105,11 @@ class FACEPESource(BaseSource):
             choices = {u for d, u in amendments if d == latest}
             # Erratas anteriores podem coexistir com a prorrogacao posterior.
             # Sem documento inequívoco, o enriquecimento falha fechado.
-            deadline_pdf = next(iter(choices)) if len(choices) == 1 else (
-                base_pdf if not amendments and not uncertain else None
+            unresolved = any(d is None or latest is None or d >= latest for d in uncertain_dates)
+            deadline_pdf = None if unresolved else (
+                next(iter(choices)) if len(choices) == 1 else (
+                    base_pdf if not amendments else None
+                )
             )
             seen.add(number.group(1))
             items.append({
