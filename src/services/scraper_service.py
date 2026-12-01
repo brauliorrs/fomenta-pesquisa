@@ -7,7 +7,7 @@ import unicodedata
 import warnings
 from datetime import datetime, timedelta
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
@@ -270,7 +270,8 @@ class ScraperService:
         if not document:
             return item
         raw, retrieved, error = DeadlineAuditService(self.logger)._fetch_text(document)
-        if error or not raw:
+        if (error or not raw or urlsplit(retrieved).scheme != 'https'
+                or urlsplit(retrieved).hostname not in {'facepe.br', 'www.facepe.br', 'www2.facepe.br'}):
             return item
         evidence = extract_registration_deadlines(raw)
         from src.services.deadline_evidence import fold
@@ -291,7 +292,17 @@ class ScraperService:
             chosen = next(iter(dates))
         else:
             return item
-        item['data_expiracao'] = chosen
+        # Hora somente quando expressa na mesma evidencia do encerramento.
+        times = set()
+        for row in evidence:
+            if row['data'] != chosen:
+                continue
+            for hour, minute in re.findall(r'\b([01]?\d|2[0-3])\s*(?:h|:)\s*([0-5]\d)\b',
+                                            fold(row.get('trecho') or '')):
+                times.add(f'{int(hour):02d}:{minute}')
+        item['data_expiracao'] = (
+            f'{chosen}T{next(iter(times))}:00-03:00' if len(times) == 1 else chosen
+        )
         item['prazo_fonte_documental'] = retrieved
         item['prazo_fase_recuperada'] = 'submissao_primeira_fase' if first else 'submissao_de_propostas'
         return item
@@ -699,7 +710,9 @@ class ScraperService:
             'resumo': self.normalize_service.clean_text(item.get('resumo')),
             'publico_alvo': self.normalize_service.clean_text(item.get('publico_alvo')),
             'data_abertura': self.normalize_service.normalize_date(item.get('data_abertura')),
-            'data_expiracao': self.normalize_service.normalize_date(item.get('data_expiracao')),
+            'data_expiracao': (item.get('data_expiracao')
+                               if item.get('fonte') == 'FACEPE' and item.get('prazo_fonte_documental')
+                               else self.normalize_service.normalize_date(item.get('data_expiracao'))),
             'data_ultima_coleta': collected_at,
             'status': 'novo',
             'bloqueio_recuperacao_prazo': bool(item.get('bloqueio_recuperacao_prazo')),
