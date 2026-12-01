@@ -188,6 +188,10 @@ def normalize_payload_ids(editais: list[dict], normalize_service: NormalizeServi
             edital.get('titulo', ''),
             edital.get('link', ''),
         )
+        # FACEPE: a retificacao ou a melhoria do titulo nao cria uma nova
+        # oportunidade. Preservar o ID ja reconciliado pela deduplicacao.
+        if str(edital.get('fonte') or '').upper() == 'FACEPE' and edital.get('id'):
+            desired_id = edital['id']
         if desired_id in seen_ids:
             desired_id = f'{desired_id}_{normalize_service.content_hash(edital)}'
         edital['id'] = desired_id
