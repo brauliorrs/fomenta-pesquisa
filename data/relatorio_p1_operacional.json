@@ -1,43 +1,40 @@
 {
   "versao": 1,
-  "gerado_em": "2026-11-29T19:46:13.866959-03:00",
+  "gerado_em": "2026-11-30T23:34:58.653600-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
-  "catalogo_total": 246,
-  "sem_prazo": 211,
-  "elegiveis_para_visita": 191,
-  "visitados_elegiveis": 191,
-  "pendentes_de_visita_elegiveis": 0,
-  "ids_pendentes_visita": [],
+  "catalogo_total": 239,
+  "sem_prazo": 205,
+  "elegiveis_para_visita": 185,
+  "visitados_elegiveis": 184,
+  "pendentes_de_visita_elegiveis": 1,
+  "ids_pendentes_visita": [
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_d96f3a3d"
+  ],
   "excluidos_da_visita_por_filtro_editorial": {
     "bloqueio_editorial_a_conferir": 12,
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
-  "novos_links_visitados_nesta_execucao": 3,
-  "ids_primeira_visita": [
-    "agencia_nacional_do_petroleo_gas_natural_e74b0376",
-    "conselho_nacional_das_fundacoes_estaduai_3beeb7ca",
-    "fundacao_de_apoio_a_pesquisa_e_a_inovaca_ea0f0dc3"
-  ],
+  "novos_links_visitados_nesta_execucao": 0,
+  "ids_primeira_visita": [],
   "falhas_de_acesso_recuperadas_nesta_execucao": 0,
   "ids_acesso_recuperado": [],
-  "erros_de_acesso_ou_formato_atuais": 68,
-  "fontes_sem_prazo_extraivel_atuais": 72,
+  "erros_de_acesso_ou_formato_atuais": 61,
+  "fontes_sem_prazo_extraivel_atuais": 73,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
       "falha_de_acesso_ou_formato": 1,
-      "primeira_visita_nesta_execucao": 1,
       "sem_prazo": 1,
       "visitados": 1
     },
     "BNDES": {
-      "elegiveis_para_visita": 8,
-      "falha_de_acesso_ou_formato": 7,
+      "elegiveis_para_visita": 2,
       "prazo_encerrado": 1,
-      "sem_prazo": 8,
-      "visitados": 8
+      "sem_prazo": 2,
+      "sem_prazo_extraivel": 1,
+      "visitados": 2
     },
     "CAPES": {
       "elegiveis_para_visita": 4,
@@ -51,18 +48,17 @@
       "excluidos_da_auditoria": 5,
       "falha_de_acesso_ou_formato": 3,
       "prazo_encerrado": 3,
-      "primeira_visita_nesta_execucao": 1,
       "sem_prazo": 27,
       "sem_prazo_extraivel": 16,
       "visitados": 22
     },
     "FACEPE": {
+      "ainda_nao_visitados": 1,
       "elegiveis_para_visita": 18,
       "excluidos_da_auditoria": 1,
       "falha_de_acesso_ou_formato": 17,
-      "outra_classificacao": 1,
       "sem_prazo": 19,
-      "visitados": 18
+      "visitados": 17
     },
     "FAPAC": {
       "elegiveis_para_visita": 28,
@@ -133,7 +129,6 @@
     "FAPITEC": {
       "elegiveis_para_visita": 1,
       "falha_de_acesso_ou_formato": 1,
-      "primeira_visita_nesta_execucao": 1,
       "sem_prazo": 1,
       "visitados": 1
     },
@@ -166,5 +161,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "3d2f47d9715fafef0f26f1660a4e0084846d26ea36bcea4d70435724e4cbca5b"
+  "catalogo_sha256": "d533933ca600759568edfbe268f0426578d486a1a86cf4ae724fc95045775d4c"
 }

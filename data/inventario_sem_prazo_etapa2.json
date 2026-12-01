@@ -1,20 +1,20 @@
 {
-  "gerado_em": "2026-11-29T19:46:13.866959-03:00",
+  "gerado_em": "2026-11-30T23:34:58.653600-03:00",
   "etapa": 2,
   "status_etapa": "EM_ANDAMENTO",
   "metodo": "inventario_todos_sem_prazo_com_diagnostico_sem_promocao_automatica",
   "sumario": {
-    "total_catalogo": 246,
-    "sem_prazo_atuais": 211,
+    "total_catalogo": 239,
+    "sem_prazo_atuais": 205,
     "linha_de_base_historica": 168,
-    "com_auditoria_de_link": 191,
-    "nao_visitados_automaticamente": 20,
+    "com_auditoria_de_link": 184,
+    "nao_visitados_automaticamente": 21,
     "status_por_categoria": {
       "bloqueio_editorial_a_conferir": 12,
-      "falha_de_acesso_ou_formato": 68,
+      "falha_de_acesso_ou_formato": 61,
       "inscricoes_encerradas_confirmadas_por_errata": 1,
       "inscricoes_encerradas_confirmadas_por_resultado_final": 1,
-      "nao_extraido_do_link": 72,
+      "nao_extraido_do_link": 73,
       "noticia_institucional_sem_inscricoes": 7,
       "pagina_agregadora_nao_e_edital": 1,
       "prazo_de_inscricao_encerrado": 49
@@ -39,49 +39,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
-      "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "banco_nacional_de_desenvolvimento_econom_0631e519",
-      "titulo": "BNDES FEP Fomento nº 01/2022",
-      "fonte": "BNDES",
-      "link_catalogado": "https://www.bndes.gov.br/wps/portal/site/home/conhecimento/pesquisaedados/estudos/bndes-fep/fep-fomento-01-2022-formacao-bioeconomia-amazonia/!ut/p/z0/lY67bsMwDEV_JR00CmIEI21Hw0OLIhq8OVoC2qZjtrVoR3L6-Pqq_oAC3XjBi3OP8aYxPuCNL5hYAr7nfPKH8339VD2Xxf4Izj1ADUXtyuIRisqaF-P_LmSCvbrKXYyfMY2awyCmGWjWg0wUkmjYawvW5nydsEPRLQt1EmRi1DjhtwTGXw6_Losvjc-_RJ_JNG3oKZ45xMRp7TZjBWPGKsidkTreFhTMFJeVI-5o12MvUQHFtG7HxtDZR8H_peY33359lHc_D1M_vQ!!/",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": null,
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
-      "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "banco_nacional_de_desenvolvimento_econom_28772726",
-      "titulo": "BNDES FEP Fomento nº 01/2026",
-      "fonte": "BNDES",
-      "link_catalogado": "https://www.bndes.gov.br/wps/portal/site/home/conhecimento/pesquisaedados/estudos/bndes-fep/fep-fomento-01-2026-certificacao-credito-de-carbono/!ut/p/z0/nY67TsQwEEV_ZSlcWjMbRQuUUYpFCBfpgpuVY082w8OTxA6Pv8fkAyjo5mquzj1goQcb3QdfXWaJ7q3kZ3u63Hbn9qGpj09ozB12WHemqe-xbit4BPt3oRCq1bTmCnZ2edIcR4F-pFmP8k4xi8ajrrA6aU9r5pG98060XylweQbS3q2DRPkl8cuy2Aasl5jpK0M_xEDpwjFlzpvfnRVOBaywdCbyvG8onCktGyd3oENwQZJCSnnbj52hi5HC_2jNr3b4_mxufgAbgqdI/",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": null,
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -114,96 +72,12 @@
       "publicacao_autorizada": false
     },
     {
-      "id": "banco_nacional_de_desenvolvimento_econom_5cbc9fce",
-      "titulo": "BNDES FEP Fomento nº 02/2022",
-      "fonte": "BNDES",
-      "link_catalogado": "https://www.bndes.gov.br/wps/portal/site/home/conhecimento/pesquisaedados/estudos/bndes-fep/iniciativa-producao-de-carne-e-leite-bovinos-de-baixo-carbono-selecao-publica-bndes-fep-fomento-2-2022/!ut/p/z0/vY-7ToVAEIZf5VhQTnYlxEtJKDRGCjrc5mR3GQ6jOLOwCx7fXqCwtLSbyX_58iujWmXYrnSxiYTtuP1v5u583zxVz2Vx-6rr-kE3umjqsnjURZWrF2X-NmwN-VxX9UWZYNMAxL2olpg8bZDVQpilW7wV6BC8nRkBYURKCE5WYom74CxdZZedsEDEEfdEWNxI3oLjDiP0GKCXT-QkkEOu8wNO79NkSmW8cMJrUu1hPhPHRGnxx8xMD1su05tnQE9HRaYDxmmhaE946mwnMdMY03Icv8BM_9OS8GHc91d58wNi4_Cp/",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": null,
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
-      "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "banco_nacional_de_desenvolvimento_econom_61c224e9",
-      "titulo": "Estudo Nacional de Mobilidade Urbana",
-      "fonte": "BNDES",
-      "link_catalogado": "https://www.bndes.gov.br/wps/portal/site/home/conhecimento/pesquisaedados/estudos/bndes-fep/estudo-de-mobilidade-urbana/!ut/p/z0/fY47D4JAEIT_ChaUZE9CfJSEQmO8gg6vIQessAp3wB0-_r0nxs7YzUxmv1kQkIFQ8ka1tKSVbJ0_iVW-TnfJPo6WR8b5hqUsSnkcbVmUhHAA8b_gCOHIE16D6KVtAlJnDRkaO1U6qDDodEEtVdLJaSykku8LugyDiEGUWll8WMgKVaHJSRlLdirn33zW6A595joNltShstpnPZphIiM99BxTG599ppyYGcEZ-2_2e76_iuJ5jxcvrQDW2Q!!/",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": null,
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
-      "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "banco_nacional_de_desenvolvimento_econom_73d0ecc6",
-      "titulo": "BNDES FEP Fomento nº 01/2024",
-      "fonte": "BNDES",
-      "link_catalogado": "https://www.bndes.gov.br/wps/portal/site/home/conhecimento/pesquisaedados/estudos/bndes-fep/fep-fomento-01-2024-projeto-piloto-do-planejamento-espacial-marinho-pem-norte/!ut/p/z0/rU-7boQwEPyVS-HS8h6yLkmJKBJF54KOuDntwXIsAdtgk8ffxyF9qlQ7ox3NQ1nVKOvwnW-Y2DucMn-1p8t9_VQ9l_p4BmMeoAZdm1I_gq4K9aLs34LsUKymMjdlA6ZBsuu9anoKsvczueQlHGUBhZZh9SNlHnjy-XQZTehoxF8ZxYAt4yRnXNkN-UuzdH5N9JPB47LYUtnWu0SfSTVX11G8sIuJ09buawQMOVJA1gzU8m4rIFBcNo54oEOHnY8CKKZtB7uHzF0F_G_h8GavXx_l3TeX-jq3/",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": null,
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
-      "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "banco_nacional_de_desenvolvimento_econom_c1bb1db8",
-      "titulo": "BNDES FEP Fomento nº 01/2025",
-      "fonte": "BNDES",
-      "link_catalogado": "https://www.bndes.gov.br/wps/portal/site/home/conhecimento/pesquisaedados/estudos/bndes-fep/fep-fomento-01-2025-fep-naval/!ut/p/z0/fY65DoMwEER_hRQurV0QuUpEkSiKCzriBhkw4Bw2xCbH38eQnm5nNXpvgEMOXIuXaoVTRou7zxe-KbbZIT0mcXhGxnaYYZyxJN5jnEZwAr5c8IToyVLWAu-F66jSjYG8kT1tzENqZyiGNMJoTaefl_-t6joMPAFeGe3kx0Fe6lraQmnrlBureR3BziMI-k4nKzXTCPbSDqOyIpBBLWpjCUrrxvmYGZOH4PKA_sbL7ztZ_QCRCaEh/",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": null,
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
-      "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "banco_nacional_de_desenvolvimento_econom_f8859e31",
+      "id": "banco_nacional_de_desenvolvimento_econom_d1c58d8e",
       "titulo": "BNDES FEP Fomento nº 03/2022",
       "fonte": "BNDES",
-      "link_catalogado": "https://www.bndes.gov.br/wps/portal/site/home/conhecimento/pesquisaedados/estudos/bndes-fep/fep-fomento-03-2022-projeto-piloto-do-planejamento-espacial-marinho-pem/!ut/p/z0/rY87c4QwDIT_yqVw6bHiMHmUDEUymbigI25udCAOEbANNnn8-_ORPlUq7Y52Pq2UVY2yDj_5jIm9wyn7d3t_fKifq5eyuH0DYx6hhqI2ZfEERaXVq7J_BzJBr6YyZ2UDpkGy671qegqy9zO55CXcSQ1ay7D6kbIPPPk8uqwmdDTib4xiwJZxkjOu7Ia8pflK53FZbKls612i76Sak-soHtnFxGlr9z8EDPmYgJwZqOUdKCBQXDaOeKBDh52PAiimbRc7Q-aWAv6raviwp5-v8uYC1JPlSQ!!/",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "link_catalogado": "https://www.bndes.gov.br?1dmy&urile=wcm%3apath%3a%2Fbndes_institucional%2Fhome%2Fconhecimento%2Fpesquisa%2Be%2Bdados%2Festudos%2Fbndes-fep%2Ffep-fomento-03-2022-projeto-piloto-do-planejamento-espacial-marinho-pem",
+      "status": "nao_extraido_do_link",
+      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -212,7 +86,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-27T16:23:25.069264-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -582,7 +456,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -981,7 +855,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1003,7 +877,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1046,7 +920,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1068,7 +942,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1090,7 +964,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1112,7 +986,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1178,7 +1052,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1200,7 +1074,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1222,7 +1096,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1243,7 +1117,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1264,7 +1138,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1284,9 +1158,12 @@
       "data_candidata": null,
       "fase": "resultado_final",
       "pendencias_editoriais_de_origem": [
-        "Resultado final divulgado em 25/11/2026; não há nova submissão."
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Edital encerrado.",
+        "Prazo final nao identificado."
       ],
-      "auditoria_automatica_executada": true,
+      "auditoria_automatica_executada": false,
       "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": true,
@@ -1309,7 +1186,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1331,7 +1208,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1353,7 +1230,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1371,10 +1248,13 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Versao anterior do edital 31/2026; nao publicar como oportunidade independente."
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2061,7 +1941,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2082,7 +1962,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2103,7 +1983,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2124,7 +2004,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2145,7 +2025,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2272,7 +2152,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2294,7 +2174,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2338,7 +2218,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2360,7 +2240,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2382,7 +2262,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2470,7 +2350,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2492,7 +2372,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2514,7 +2394,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2581,7 +2461,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2625,7 +2505,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2647,7 +2527,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2669,7 +2549,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2691,7 +2571,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2713,7 +2593,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2780,7 +2660,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2802,7 +2682,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2825,7 +2705,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2847,7 +2727,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2936,7 +2816,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2982,7 +2862,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3026,7 +2906,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3048,7 +2928,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3070,7 +2950,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3092,7 +2972,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:25:09.438544-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3710,7 +3590,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3753,7 +3633,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-29T19:46:13.866959-03:00",
+      "ultima_verificacao_automatica": "2026-11-30T23:34:58.653600-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -4948,5 +4828,5 @@
       "publicacao_autorizada": false
     }
   ],
-  "catalogo_sha256": "3d2f47d9715fafef0f26f1660a4e0084846d26ea36bcea4d70435724e4cbca5b"
+  "catalogo_sha256": "d533933ca600759568edfbe268f0426578d486a1a86cf4ae724fc95045775d4c"
 }
