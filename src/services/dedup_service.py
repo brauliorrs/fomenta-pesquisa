@@ -81,6 +81,18 @@ class DedupService:
 
             previous_expiration = previous.get('data_expiracao')
             effective_expiration = updated.data_expiracao
+            if (updated.fonte.upper() == 'CONFAP' and effective_expiration
+                    and not previous_expiration):
+                # Recuperacao de registro historico exige revisao editorial,
+                # mesmo que a mudanca de URL gere outro ID na normalizacao.
+                updated.bloqueio_recuperacao_prazo = True
+                updated.revisao_humana_obrigatoria = True
+                updated.pronto_para_postagem = False
+                updated.prazo_fonte_documental = updated.link
+                updated.motivo_bloqueio_postagem = 'Prazo recuperado: revisao editorial de fase e publico pendente.'
+                updated.pendencias_editoriais = list(dict.fromkeys(
+                    [*updated.pendencias_editoriais, updated.motivo_bloqueio_postagem]
+                ))
             if effective_expiration and previous_expiration and effective_expiration != previous_expiration:
                 # Mudança de data não comprova prorrogação: pode antecipar
                 # o prazo ou refletir outra fase. Exigir reconciliação oficial.
