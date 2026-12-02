@@ -1,14 +1,18 @@
 from __future__ import annotations
 
 import json
+import logging
 import re
+from datetime import date
 from typing import Any
-from urllib.parse import unquote, urljoin, urlsplit
+from urllib.parse import parse_qs, unquote, urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
 
-from src.services.deadline_evidence import extract_registration_deadlines
+from src.services.deadline_evidence import extract_registration_deadlines, fold, parse_date_token
+from src.services.deadline_audit_service import DeadlineAuditService
+from src.services.source_triage import is_clear_non_application_news
 
 from src.sources.base_source import BaseSource
 
@@ -37,6 +41,26 @@ class FAPERNSource(BaseSource):
     }
 
     def collect(self) -> list[dict[str, Any]]:
+        # Priorizar o diretório oficial, não o feed de matérias.
+        try:
+            folders = self._fetch_notice_folders(date.today().year)
+        except (requests.RequestException, ValueError) as exc:
+            logging.getLogger(__name__).warning('Diretorio FAPERN indisponivel: %s', exc)
+            folders = []
+        if folders:
+            items = []
+            for title, url in folders:
+                try:
+                    row = self._read_notice_folder(title, url)
+                except (requests.RequestException, ValueError) as exc:
+                    logging.getLogger(__name__).warning('Pasta FAPERN indisponivel %s: %s', url, exc)
+                    continue
+                if row:
+                    items.append(row)
+            return items
+        return self._collect_news()
+
+    def _collect_news(self) -> list[dict[str, Any]]:
         items: list[dict[str, Any]] = []
         seen: set[str] = set()
         empty_pages = 0
@@ -68,6 +92,98 @@ class FAPERNSource(BaseSource):
                 empty_pages = 0
 
         return items
+
+    @staticmethod
+    def _official_url(href: str, base: str) -> str | None:
+        url = urljoin(base, href)
+        parts = urlsplit(url)
+        if (parts.scheme != 'https' or parts.hostname not in
+                {'www.fapern.rn.gov.br', 'fapern.rn.gov.br'}
+                or parts.username or parts.password):
+            return None
+        return url
+
+    def _notice_folders(self, markup: str, base: str, year: int) -> list[tuple[str, str]]:
+        folders = {}
+        root = f'/documentos/Editais/Editais {year}/'
+        for anchor in self.soup(markup).select('a[href]'):
+            url = self._official_url(anchor.get('href', ''), base)
+            if not url:
+                continue
+            path = unquote(urlsplit(url).path)
+            if not path.startswith(root):
+                continue
+            name = path[len(root):].strip('/')
+            if '/' in name or not re.match(rf'^Edital\s+\d{{1,3}}[-/]{year}\b', name, re.I):
+                continue
+            if 'convocacao' in fold(name):
+                continue
+            folders[url] = name
+        return [(title, url) for url, title in folders.items()]
+
+    def _fetch_notice_folders(self, year: int) -> list[tuple[str, str]]:
+        url = f'https://www.fapern.rn.gov.br/documentos/Editais/Editais%20{year}/'
+        response = self.request('GET', url, timeout=(5, 12), allow_insecure=False)
+        return self._notice_folders(response.text, response.url, year)
+
+    def _folder_documents(self, markup: str, folder_url: str) -> tuple[str | None, bool]:
+        opening = set()
+        has_amendment = False
+        for anchor in self.soup(markup).select('a[href]'):
+            url = self._official_url(anchor.get('href', ''), folder_url)
+            if not url:
+                continue
+            parts = urlsplit(url)
+            # Nextcloud publica o PDF na query filePath, não no path HTTP.
+            file_path = parse_qs(parts.query).get('filePath', [''])[0]
+            file_path = unquote(file_path)
+            if not file_path.lower().endswith('.pdf'):
+                continue
+            folder = unquote(urlsplit(folder_url).path).rstrip('/').split('/')[-1]
+            if fold(folder) not in fold(file_path):
+                continue
+            name = fold(file_path.rsplit('/', 1)[-1] + ' ' + anchor.get_text(' ', strip=True))
+            if re.search(r'errata|retific|prorrog|adendo|novo\s+cronograma', name):
+                has_amendment = True
+            elif re.search(r'\bedital\s+de\s+abertura\b', name):
+                opening.add(url)
+        return (next(iter(opening)) if len(opening) == 1 else None, has_amendment)
+
+    @staticmethod
+    def _restricted_document(raw: str) -> bool:
+        lead = fold(re.sub(r'\s+', ' ', raw[:6500]))
+        return bool(re.search(
+            r'edital\s+de\s+convocacao.{0,100}prorrogacao|'
+            r'pesquisadores[\s-]+bolsistas\s+que\s+ainda\s+estao\s+em\s+vigencia|'
+            r'exclusiv[ao](?:mente)?\s+(?:aos|para os)\s+bolsistas\s+(?:atuais|em vigencia)',
+            lead
+        ))
+
+    def _read_notice_folder(self, title: str, folder_url: str) -> dict[str, Any] | None:
+        response = self.request('GET', folder_url, timeout=(5, 12), allow_insecure=False)
+        document, has_amendment = self._folder_documents(response.text, folder_url)
+        if not document:
+            return None
+        raw, retrieved, error = DeadlineAuditService(logging.getLogger(__name__))._fetch_text(document, follow_pdf=False)
+        if error or not raw:
+            logging.getLogger(__name__).warning('FAPERN documento nao recuperado: %s (%s)', document, error)
+            return None
+        # Prorrogação de bolsas em execução não é chamada aberta a novos candidatos.
+        if self._restricted_document(raw):
+            logging.getLogger(__name__).info('FAPERN chamada restrita excluida: %s', title)
+            return None
+        # Não inferir que a abertura original prevalece sobre uma retificação.
+        dates = {e['data'] for e in extract_registration_deadlines(raw)}
+        expiration = next(iter(dates)) if len(dates) == 1 and not has_amendment else None
+        return {'titulo': title, 'orgao': self.config.nome, 'fonte': self.config.sigla,
+                'uf': self.config.uf, 'categoria': self._infer_categoria(title, ''),
+                'link': retrieved, 'resumo': title,
+                'publico_alvo': 'Público-alvo não confirmado no edital oficial',
+                'data_abertura': None, 'data_expiracao': expiration,
+                'fapern_documento_lido': True,
+                'bloqueio_recuperacao_prazo': True,
+                'prazo_fonte_documental': retrieved if expiration else '',
+                'status': 'aberto'}
 
     def fetch(self) -> str:
         payload = self._fetch_page(1) or []
@@ -124,11 +240,17 @@ class FAPERNSource(BaseSource):
         content_html = self._clean_text(acf.get('materia'))
         content_text = self._html_to_text(content_html)
         combined = f'{title} {summary} {content_text}'.lower()
+        if is_clear_non_application_news({'titulo': title}):
+            return None
+        # O corpo da notícia pode mencionar bolsas de seleções antigas.
+        # Exigir indicação de abertura/inscrição no próprio título.
+        if not re.search(r'\b(?:abre|abertas?|aberto|lanca|prorroga|seguem abertas|inscricoes|submissao|processo seletivo)\b', fold(title)):
+            return None
         if not any(hint in combined for hint in self.INCLUDE_HINTS):
             return None
 
         official_link = self._extract_notice_link(content_html, link) or link
-        opening_date = self._clean_text(entry.get('date')).split('T', 1)[0] or None
+        opening_date = None  # data da notícia não comprova abertura das inscrições
         expiration_date = self._extract_deadline(summary, content_text, opening_date)
         final_summary = summary or self._first_sentence(content_text) or f'{title}.'
 
