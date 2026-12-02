@@ -7,7 +7,7 @@ import unicodedata
 import warnings
 from datetime import datetime, timedelta
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit, unquote
 
 import requests
 from bs4 import BeautifulSoup
@@ -224,16 +224,19 @@ class ScraperService:
         soup, extraction_text, extraction_line_text, description = self._response_to_content(response)
 
         if source == 'CONFAP' and soup is not None:
-            official_link = self._extract_official_link(soup)
+            official_link = self._extract_official_link(soup, item.get('titulo') or '')
             if official_link:
-                item['link'] = official_link
                 official_response = self._request(official_link)
+                if official_response is None:
+                    # Notícia antiga não substitui documento vigente inacessível.
+                    return item
                 if official_response is not None:
+                    item['link'] = official_link
                     official_soup, extraction_text, extraction_line_text, official_description = self._response_to_content(official_response)
                     if official_description:
                         description = official_description
                     pdf_link = self._extract_embedded_pdf_link(official_soup, official_response.url) if official_soup is not None else None
-                    if pdf_link:
+                    if pdf_link and not extract_registration_deadlines(extraction_line_text):
                         pdf_response = self._request(pdf_link)
                         if pdf_response is not None:
                             item['link'] = pdf_link
@@ -241,6 +244,11 @@ class ScraperService:
 
         if description and (not item.get('resumo') or item.get('resumo') == item.get('titulo')):
             item['resumo'] = description
+
+        if source == 'CONFAP' and 'apoio complementar' in self._normalize_match_text(item.get('titulo') or ''):
+            # O prazo internacional não comprova a inscrição nas FAPs brasileiras.
+            # Exigir conciliação das diretrizes locais antes de cadastrar uma data.
+            return item
 
         # Datas de resultados, eventos, contratacao ou cronograma geral nao
         # devem virar prazos de INSCRICAO. Restringir a periodos explicitos
@@ -306,6 +314,9 @@ class ScraperService:
             return None, pdf_text, pdf_text, None
 
         soup = BeautifulSoup(response.text, 'html.parser')
+        # Retificações HTML: texto riscado não é cronograma vigente.
+        for obsolete in soup.select('del, s, strike'):
+            obsolete.decompose()
         text = soup.get_text(' ', strip=True)
         line_text = soup.get_text('\n', strip=True)
         description = self._extract_meta_description(soup)
@@ -343,94 +354,70 @@ class ScraperService:
         return None
 
 
+    @staticmethod
+    def _confap_auxiliary_link(label: str, url: str) -> bool:
+        signal = unicodedata.normalize('NFKD', label + ' ' + unquote(urlsplit(url).path))
+        signal = signal.encode('ascii', 'ignore').decode().lower()
+        return bool(re.search(
+            r'\b(?:anexos?|annex(?:es)?|manual|formulario|template|modelo|faq|peer[\s_-]*review|co[\s_-]*branding|logo|webinar|resultado|errata|retificacao)\b',
+            re.sub(r'[_/.-]+', ' ', signal)
+        ))
+
     def _extract_embedded_pdf_link(self, soup: BeautifulSoup | None, base_url: str) -> str | None:
         if soup is None:
             return None
-        candidates: list[tuple[str, int]] = []
+        candidates = set()
         for anchor in soup.select('a[href]'):
-            href = self.normalize_service.clean_url(anchor.get('href'))
-            label = self.normalize_service.clean_text(anchor.get_text(' ', strip=True)).lower()
-            if not href:
+            href = urljoin(base_url, anchor.get('href') or '')
+            label = self.normalize_service.clean_text(anchor.get_text(' ', strip=True))
+            parts = urlsplit(href)
+            if (parts.scheme != 'https' or parts.hostname != urlsplit(base_url).hostname
+                    or not parts.path.lower().endswith('.pdf')
+                    or self._confap_auxiliary_link(label, href)):
                 continue
-            full_href = urljoin(base_url, href)
-            lower_href = full_href.lower()
-            if not lower_href.endswith('.pdf'):
-                continue
-            if 'errata' in label or 'errata' in lower_href:
-                continue
+            signal = self._normalize_match_text(label + ' ' + unquote(parts.path))
+            if re.search(r'\b(?:edital|chamada|call announcement|call for proposals)\b', signal):
+                candidates.add(href)
+        return next(iter(candidates)) if len(candidates) == 1 else None
 
-            score = 0
-            if any(token in label for token in ('edital', 'chamada')):
-                score += 3
-            if 'edital' in lower_href or 'chamada' in lower_href:
-                score += 2
-            if 'formulario' in label or 'manual' in label:
-                score -= 2
-            if 'edital' in label and '2026' in label:
-                score += 2
-
-            candidates.append((full_href, score))
-
-        if not candidates:
-            return None
-        candidates.sort(key=lambda item: (-item[1], len(item[0])))
-        return candidates[0][0]
-
-    def _extract_official_link(self, soup: BeautifulSoup) -> str | None:
-        candidates: list[tuple[str, str]] = []
-        selectors = (
-            'article a[href]',
-            '.entry-content a[href]',
-            '.td-post-content a[href]',
-            '.post-content a[href]',
-            'main a[href]',
-        )
-
-        anchors = []
-        for selector in selectors:
-            anchors.extend(soup.select(selector))
+    def _extract_official_link(self, soup: BeautifulSoup, title: str = '') -> str | None:
+        candidates: dict[str, int] = {}
+        anchors = soup.select('article a[href], .entry-content a[href], .td-post-content a[href], .post-content a[href], main a[href]')
         if not anchors:
             anchors = soup.select('a[href]')
-
-        seen: set[str] = set()
+        complementary = 'apoio complementar' in self._normalize_match_text(title)
         for anchor in anchors:
-            href = self.normalize_service.clean_url(anchor.get('href'))
-            if not href:
+            href = self.normalize_service.clean_url(anchor.get('href')).rstrip('.,);]')
+            parts = urlsplit(href)
+            host = (parts.hostname or '').lower()
+            if parts.scheme != 'https' or not host or parts.username or parts.password:
                 continue
-            href = href.split()[0].rstrip('.,);]')
-            href = re.sub(r'/\.[A-ZÀ-Ú][^/]*$', '/', href)
-            text = self.normalize_service.clean_text(anchor.get_text(' ', strip=True))
-            if not href or href in seen or not href.startswith(('http://', 'https://')):
+            if any(host == token or host.endswith('.' + token)
+                   for token in self.OFFICIAL_LINK_EXCLUDE if token != 'confap.org.br'):
                 continue
-            seen.add(href)
-
-            lower_href = href.lower()
-            lower_text = text.lower()
-            if any(token in lower_href for token in self.OFFICIAL_LINK_EXCLUDE):
+            own_call = host in {'confap.org.br','www.confap.org.br'} and bool(re.match(r'/pt/editais/\d+/', parts.path))
+            if host in {'confap.org.br','www.confap.org.br'} and not own_call:
                 continue
-
-            signal = f'{lower_text} {lower_href}'
-            has_strong_signal = any(token in signal for token in ('edital', 'chamada', 'inscri', 'bolsa', 'programa', 'premio', 'prêmio', '.pdf'))
-            path_part = lower_href.split('://', 1)[-1].split('/', 1)
-            is_root = len(path_part) == 1 or not path_part[1].strip('/')
-            if is_root and not has_strong_signal:
+            if complementary and not own_call:
                 continue
-
-            candidates.append((href, text))
-
-        if not candidates:
-            return None
-
-        preferred = sorted(
-            candidates,
-            key=lambda item: (
-                0 if item[0].lower().endswith('.pdf') else 1,
-                0 if any(token in f'{item[1].lower()} {item[0].lower()}' for token in ('edital', 'chamada', 'inscri', 'bolsa', 'programa', 'premio', 'prêmio')) else 1,
-                0 if len(item[0].split('://', 1)[-1].split('/', 1)) > 1 and item[0].split('://', 1)[-1].split('/', 1)[1].strip('/') else 1,
-                len(item[0]),
-            ),
-        )
-        return preferred[0][0]
+            if parts.path.rstrip('/').lower() in ('', '/sage', '/home/login', '/login'):
+                continue
+            label = self.normalize_service.clean_text(anchor.get_text(' ', strip=True))
+            if self._confap_auxiliary_link(label, href):
+                continue
+            text = self._normalize_match_text(label)
+            path = self._normalize_match_text(unquote(parts.path))
+            strong_label = bool(re.search(r'\b(?:edital|chamada|call for proposals)\b', text))
+            strong_path = bool(re.search(r'(?:edital|chamada|funding-opportunity|call-for-proposals)', path))
+            if not (strong_label or strong_path or own_call):
+                continue
+            score = (10 if own_call else 0) + (4 if strong_label else 0) + (2 if strong_path else 0)
+            if re.search(r'\b(?:integra|texto completo|full call)\b', text):
+                score += 4
+            candidates[href] = max(candidates.get(href, 0), score)
+        best = max(candidates.values(), default=-1)
+        selected = [href for href, score in candidates.items() if score == best]
+        return selected[0] if len(selected) == 1 else None
 
 
     def _normalize_match_text(self, value: str) -> str:

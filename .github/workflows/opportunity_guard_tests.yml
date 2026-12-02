@@ -35,3 +35,22 @@ jobs:
           python -m unittest discover -s tests -p 'test_deadline_evidence.py' -v
           python -m unittest discover -s tests -p 'test_stage2_inventory.py' -v
           python -m unittest discover -s tests -p 'test_published_editorial_guard.py' -v
+
+      - name: CONFAP — verificacao real FAPESP (sem escrita ou publicacao)
+        if: ${{ github.head_ref == 'fix/confap-links-e-retificacoes' }}
+        timeout-minutes: 3
+        run: |
+          python - <<'PY'
+          import json
+          import logging
+          from src.services.scraper_service import ScraperService
+          from src.services.normalize_service import NormalizeService
+          from src.services.render_service import RenderService
+          service = ScraperService(logging.getLogger('confap-live'), NormalizeService(), RenderService())
+          item = {'fonte':'CONFAP','titulo':'FAPESP lança chamada para jovens pesquisadores internacionais',
+                  'link':'https://news.confap.org.br/fapesp-lanca-chamada-para-jovens-pesquisadores-internacionais/'}
+          result = service._enrich_item(item,'2026-12-01T12:00:00-03:00')
+          print(json.dumps(result,ensure_ascii=False),flush=True)
+          assert result.get('link','').startswith('https://fapesp.br/18389'), 'Documento primario nao localizado'
+          assert result.get('data_expiracao') == '2026-12-03', 'Prazo retificado nao recuperado'
+          PY

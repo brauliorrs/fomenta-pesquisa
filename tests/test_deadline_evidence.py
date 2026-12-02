@@ -695,5 +695,89 @@ class EvidenceTests(unittest.TestCase):
         self.assertFalse(row['publicacao_autorizada_pela_auditoria'])
 
 
+
+    def test_confap_reconhece_edital_e_prazo_retificado_fapesp(self):
+        service = ScraperService(logging.getLogger('confap'), NormalizeService(), RenderService())
+        news_url = 'https://news.confap.org.br/fapesp-lanca-chamada-para-jovens-pesquisadores-internacionais/'
+        call_url = 'https://fapesp.br/18389'
+        news = SimpleNamespace(url=news_url, headers={'content-type':'text/html'},
+            text='<article><a href="https://fapesp.br/pdf/peer_review.pdf">Peer review</a>'
+                 '<a href="https://fapesp.br/18389">chamada de propostas</a>'
+                 '<p>Prazo de submissão até 19/11/2026</p></article>')
+        call = SimpleNamespace(url=call_url, headers={'content-type':'text/html'},
+            text='<main><p>Deadline for submission of full proposals: '
+                 '<s>November 19, 2026</s> December 3, 2026</p>'
+                 '<a href="/pdf/peer_review.pdf">Peer review</a>'
+                 '<p>Final result announcement: July 2027</p></main>')
+        with patch.object(service,'_request',side_effect=[news,call]) as fetch:
+            row=service._enrich_item({'fonte':'CONFAP','link':news_url,'titulo':'FAPESP lança chamada'},
+                                     '2026-12-01T12:00:00-03:00')
+        self.assertEqual(row['link'],call_url)
+        self.assertEqual(row['data_expiracao'],'2026-12-03')
+        self.assertEqual(fetch.call_count,2)
+
+    def test_confap_nao_prioriza_anexo_ou_portal_generico(self):
+        from bs4 import BeautifulSoup
+        service = ScraperService(logging.getLogger('confap'), NormalizeService(), RenderService())
+        url = 'https://www.bluepartnership.eu/funding-opportunity/sustainable-blue-economy-partnerships-fourth-joint-transnational-call'
+        html = ('<article><a href="https://www.bluepartnership.eu/annex_g_co-branding_vf.pdf">Anexo</a>'
+                '<a href="https://fapesp.br/sage">Inscrições</a>'
+                '<a href="'+url+'">Acesse aqui a íntegra da 4ª chamada</a></article>')
+        self.assertEqual(service._extract_official_link(BeautifulSoup(html,'html.parser')),url)
+
+    def test_confap_apoio_complementar_nao_usa_prazo_europeu(self):
+        service = ScraperService(logging.getLogger('confap'), NormalizeService(), RenderService())
+        news_url = 'https://news.confap.org.br/chamada-msca/'
+        local_url = 'https://confap.org.br/pt/editais/120/chamada-apoio-complementar'
+        eu_url = 'https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-doctoral-networks-2026'
+        news = SimpleNamespace(url=news_url,headers={'content-type':'text/html'},
+            text=f'<article><a href="{eu_url}">Chamada europeia</a><a href="{local_url}">Íntegra da chamada complementar</a></article>')
+        local=SimpleNamespace(url=local_url,headers={'content-type':'text/html'},
+            text='<main>Prazo de submissão das propostas na plataforma da União Europeia: 24 de novembro de 2026.'
+                 '<p>Prazo de submissão às FAPs: datas a informar posteriormente.</p></main>')
+        with patch.object(service,'_request',side_effect=[news,local]) as fetch:
+            row=service._enrich_item({'fonte':'CONFAP','link':news_url,'titulo':'CONFAP lança chamada de apoio complementar MSCA'},
+                                     '2026-12-01T12:00:00-03:00')
+        self.assertEqual(row['link'],local_url)
+        self.assertIsNone(row.get('data_expiracao'))
+        self.assertEqual(fetch.call_count,2)
+
+    def test_confap_nao_adota_data_antiga_se_edital_indisponivel(self):
+        service = ScraperService(logging.getLogger('confap'), NormalizeService(), RenderService())
+        news_url = 'https://news.confap.org.br/chamada/'
+        news=SimpleNamespace(url=news_url,headers={'content-type':'text/html'},
+            text='<article>Inscrições até 19/11/2026 <a href="https://fapesp.br/18389">chamada de propostas</a></article>')
+        with patch.object(service,'_request',side_effect=[news,None]):
+            row=service._enrich_item({'fonte':'CONFAP','link':news_url,'titulo':'Chamada'},
+                                     '2026-12-01T12:00:00-03:00')
+        self.assertEqual(row['link'],news_url)
+        self.assertIsNone(row.get('data_expiracao'))
+
+
+
+    def test_confap_prazo_recuperado_conserva_hold_apos_troca_de_url(self):
+        from src.models import Edital
+        from src.services.dedup_service import DedupService
+        from src.main import normalize_payload_ids
+        from src.services.opportunity_guard import opportunity_gate
+        base = dict(titulo='FAPESP lança chamada para jovens pesquisadores internacionais',
+                    orgao='CONFAP',fonte='CONFAP',uf='BR',categoria='pesquisa',
+                    resumo='Chamada internacional',publico_alvo='Pesquisadores',
+                    data_abertura=None,data_ultima_coleta='2026-12-01T12:00:00-03:00')
+        old = Edital(id='anterior',link='https://fapesp.br/pdf/peer_review.pdf',
+                     data_expiracao=None,**base)
+        incoming = Edital(id='novo',link='https://fapesp.br/18389',
+                          data_expiracao='2026-12-03',pronto_para_postagem=True,**base)
+        dedup = DedupService()
+        result, counters = dedup.merge(dedup.index_existing([old.to_dict()]), [incoming])
+        payload = [row.to_dict() for row in result]
+        normalize_payload_ids(payload, NormalizeService())
+        self.assertEqual(len(payload),1)
+        self.assertEqual(payload[0]['data_expiracao'],'2026-12-03')
+        self.assertTrue(payload[0]['bloqueio_recuperacao_prazo'])
+        self.assertFalse(payload[0]['pronto_para_postagem'])
+        self.assertFalse(opportunity_gate(payload[0])[0])
+
+
 if __name__ == '__main__':
     unittest.main()
