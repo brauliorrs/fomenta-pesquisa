@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-01T16:46:32.777012-03:00",
+  "generated_at": "2026-12-02T10:08:28.761177-03:00",
   "sumario": {
     "fontes_ativas_auditadas": 40,
     "candidatas_avaliadas": 4,
-    "fontes_ativas_atualizadas": 2,
-    "candidatas_viaveis": 1,
+    "fontes_ativas_atualizadas": 0,
+    "candidatas_viaveis": 0,
     "candidatas_auto_ativadas": 0
   },
   "fontes_ativas": [
@@ -20,7 +20,7 @@
       "motivo": "",
       "atualizada": false,
       "keyword_hits": 51,
-      "preview_anchor_hits": 1050
+      "preview_anchor_hits": 1060
     },
     {
       "sigla": "CNPQ",
@@ -57,12 +57,12 @@
       "site_oficial_detectado": "https://confap.org.br",
       "pagina_editais_anterior": "https://news.confap.org.br/tag/editais/",
       "pagina_editais_detectada": "https://news.confap.org.br/tag/editais/",
-      "score": 91,
+      "score": 95,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 80,
-      "preview_anchor_hits": 78
+      "keyword_hits": 84,
+      "preview_anchor_hits": 77
     },
     {
       "sigla": "IPEA",
@@ -71,12 +71,12 @@
       "site_oficial_detectado": "https://www.ipea.gov.br/portal",
       "pagina_editais_anterior": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa",
       "pagina_editais_detectada": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa",
-      "score": 108,
+      "score": 101,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 100,
-      "preview_anchor_hits": 342
+      "keyword_hits": 93,
+      "preview_anchor_hits": 345
     },
     {
       "sigla": "FIOCRUZ",
@@ -113,12 +113,12 @@
       "site_oficial_detectado": "https://embrapii.org.br",
       "pagina_editais_anterior": "https://embrapii.org.br/chamadas-publicas/chamada-publica-para-capacitacao-em-maturidade-para-grupos-de-pesquisa-em-icts-da-regiao-norte-n01-2026/",
       "pagina_editais_detectada": "https://embrapii.org.br/chamadas-publicas/chamada-publica-para-capacitacao-em-maturidade-para-grupos-de-pesquisa-em-icts-da-regiao-norte-n01-2026/",
-      "score": 58,
+      "score": 60,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 47,
-      "preview_anchor_hits": 94
+      "keyword_hits": 49,
+      "preview_anchor_hits": 96
     },
     {
       "sigla": "FUNDECI",
@@ -132,7 +132,7 @@
       "motivo": "",
       "atualizada": false,
       "keyword_hits": 30,
-      "preview_anchor_hits": 161
+      "preview_anchor_hits": 167
     },
     {
       "sigla": "BASA",
@@ -160,7 +160,7 @@
       "motivo": "",
       "atualizada": false,
       "keyword_hits": 28,
-      "preview_anchor_hits": 100
+      "preview_anchor_hits": 102
     },
     {
       "sigla": "FINEP",
@@ -181,14 +181,14 @@
       "nome": "Departamento de Ciencia e Tecnologia do Ministerio da Saude",
       "status": "ok",
       "site_oficial_detectado": "https://www.gov.br/saude",
-      "pagina_editais_anterior": "https://www.gov.br/saude/pt-br/assuntos/noticias-ms",
+      "pagina_editais_anterior": "https://www.gov.br/saude/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//www.gov.br/saude/pt-br/assuntos/noticias-ms",
       "pagina_editais_detectada": "https://www.gov.br/saude/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//www.gov.br/saude/pt-br/assuntos/noticias-ms",
       "score": 13,
       "status_code": 200,
       "motivo": "",
-      "atualizada": true,
+      "atualizada": false,
       "keyword_hits": 3,
-      "preview_anchor_hits": 401
+      "preview_anchor_hits": 403
     },
     {
       "sigla": "FAPESP",
@@ -197,12 +197,12 @@
       "site_oficial_detectado": "https://fapesp.br",
       "pagina_editais_anterior": "https://fapesp.br/chamadas/",
       "pagina_editais_detectada": "https://fapesp.br/chamadas/",
-      "score": 286,
+      "score": 261,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 275,
-      "preview_anchor_hits": 336
+      "keyword_hits": 250,
+      "preview_anchor_hits": 329
     },
     {
       "sigla": "FAPERJ",
@@ -211,26 +211,26 @@
       "site_oficial_detectado": "https://www.faperj.br",
       "pagina_editais_anterior": "https://www.faperj.br/?id=28.5.7",
       "pagina_editais_detectada": "https://www.faperj.br/?id=28.5.7",
-      "score": 329,
+      "score": 344,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 321,
-      "preview_anchor_hits": 319
+      "keyword_hits": 336,
+      "preview_anchor_hits": 335
     },
     {
       "sigla": "FACEPE",
       "nome": "Fundacao de Amparo a Ciencia e Tecnologia do Estado de Pernambuco",
-      "status": "ok",
+      "status": "atencao",
       "site_oficial_detectado": "https://www.facepe.br",
-      "pagina_editais_anterior": "https://www.facepe.br/editais/todos/",
+      "pagina_editais_anterior": "https://www2.facepe.br/editais/todos/",
       "pagina_editais_detectada": "https://www2.facepe.br/editais/todos/",
-      "score": 219,
-      "status_code": 200,
-      "motivo": "",
-      "atualizada": true,
-      "keyword_hits": 208,
-      "preview_anchor_hits": 668
+      "score": 0,
+      "status_code": null,
+      "motivo": "Falha HTTP: HTTPSConnectionPool(host='www2.facepe.br', port=443): Max retries exceeded with url: /editais/todos/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www2.facepe.br', port=443) at 0x7688c49c1f50>, 'Connection to www2.facepe.br timed out. (connect timeout=30)'))",
+      "atualizada": false,
+      "keyword_hits": 0,
+      "preview_anchor_hits": 0
     },
     {
       "sigla": "FAPAC",
@@ -253,11 +253,11 @@
       "site_oficial_detectado": "https://www.fapeal.br",
       "pagina_editais_anterior": "https://www.fapeal.br/pesquisador/editais/",
       "pagina_editais_detectada": "https://www.fapeal.br/pesquisador/editais/",
-      "score": 78,
+      "score": 80,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 67,
+      "keyword_hits": 69,
       "preview_anchor_hits": 215
     },
     {
@@ -267,12 +267,12 @@
       "site_oficial_detectado": "https://www.fapepi.pi.gov.br",
       "pagina_editais_anterior": "https://www.fapepi.pi.gov.br/editais-abertos/",
       "pagina_editais_detectada": "https://www.fapepi.pi.gov.br/editais-abertos/",
-      "score": 41,
+      "score": 27,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 28,
-      "preview_anchor_hits": 70
+      "keyword_hits": 14,
+      "preview_anchor_hits": 49
     },
     {
       "sigla": "FAPES",
@@ -281,12 +281,12 @@
       "site_oficial_detectado": "https://fapes.es.gov.br",
       "pagina_editais_anterior": "https://fapes.es.gov.br/Editais/Resultados",
       "pagina_editais_detectada": "https://fapes.es.gov.br/Editais/Resultados",
-      "score": 1881,
+      "score": 1913,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 1870,
-      "preview_anchor_hits": 2945
+      "keyword_hits": 1902,
+      "preview_anchor_hits": 3002
     },
     {
       "sigla": "FAPEG",
@@ -300,7 +300,7 @@
       "motivo": "",
       "atualizada": false,
       "keyword_hits": 21,
-      "preview_anchor_hits": 201
+      "preview_anchor_hits": 202
     },
     {
       "sigla": "FAPEMA",
@@ -309,11 +309,11 @@
       "site_oficial_detectado": "https://www.fapema.br",
       "pagina_editais_anterior": "https://www.fapema.br/category/editais-em-aberto/",
       "pagina_editais_detectada": "https://www.fapema.br/category/editais-em-aberto/",
-      "score": 50,
+      "score": 48,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 39,
+      "keyword_hits": 37,
       "preview_anchor_hits": 148
     },
     {
@@ -342,7 +342,7 @@
       "motivo": "",
       "atualizada": false,
       "keyword_hits": 7,
-      "preview_anchor_hits": 43
+      "preview_anchor_hits": 44
     },
     {
       "sigla": "FAPESPA",
@@ -356,7 +356,7 @@
       "motivo": "",
       "atualizada": false,
       "keyword_hits": 51,
-      "preview_anchor_hits": 193
+      "preview_anchor_hits": 195
     },
     {
       "sigla": "FAPESQ",
@@ -367,7 +367,7 @@
       "pagina_editais_detectada": "https://fapesq.rpp.br/noticias/@@electoral_period_blocked",
       "score": 0,
       "status_code": null,
-      "motivo": "Falha HTTP: HTTPSConnectionPool(host='fapesq.rpp.br', port=443): Max retries exceeded with url: /noticias/@@electoral_period_blocked (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapesq.rpp.br', port=443) at 0x7f41c058e810>, 'Connection to fapesq.rpp.br timed out. (connect timeout=30)'))",
+      "motivo": "Falha HTTP: HTTPSConnectionPool(host='fapesq.rpp.br', port=443): Max retries exceeded with url: /noticias/@@electoral_period_blocked (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapesq.rpp.br', port=443) at 0x7688c3fb37d0>, 'Connection to fapesq.rpp.br timed out. (connect timeout=30)'))",
       "atualizada": false,
       "keyword_hits": 0,
       "preview_anchor_hits": 0
@@ -375,16 +375,16 @@
     {
       "sigla": "FAPESB",
       "nome": "Fundacao de Amparo a Pesquisa do Estado da Bahia",
-      "status": "ok",
+      "status": "atencao",
       "site_oficial_detectado": "https://www.fapesb.ba.gov.br",
       "pagina_editais_anterior": "https://www.fapesb.ba.gov.br/category/edital/aberto/",
       "pagina_editais_detectada": "https://www.fapesb.ba.gov.br/category/edital/aberto/",
-      "score": 136,
-      "status_code": 200,
-      "motivo": "",
+      "score": 0,
+      "status_code": null,
+      "motivo": "Falha HTTP: 404 Client Error: Not Found for url: https://www.ba.gov.br/fapesb/category/edital/aberto/",
       "atualizada": false,
-      "keyword_hits": 125,
-      "preview_anchor_hits": 201
+      "keyword_hits": 0,
+      "preview_anchor_hits": 0
     },
     {
       "sigla": "FUNCAP",
@@ -398,7 +398,7 @@
       "motivo": "",
       "atualizada": false,
       "keyword_hits": 13,
-      "preview_anchor_hits": 74
+      "preview_anchor_hits": 76
     },
     {
       "sigla": "FAPEAM",
@@ -409,7 +409,7 @@
       "pagina_editais_detectada": "https://www.fapeam.am.gov.br/editais/?aba=editais-abertos",
       "score": 0,
       "status_code": null,
-      "motivo": "Falha HTTP: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "motivo": "Falha HTTP: HTTPSConnectionPool(host='www.fapeam.am.gov.br', port=443): Max retries exceeded with url: /editais/?aba=editais-abertos (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fapeam.am.gov.br', port=443) at 0x7688c43efd90>, 'Connection to www.fapeam.am.gov.br timed out. (connect timeout=30)'))",
       "atualizada": false,
       "keyword_hits": 0,
       "preview_anchor_hits": 0
@@ -423,7 +423,7 @@
       "pagina_editais_detectada": "https://fapeap.portal.ap.gov.br/",
       "score": 0,
       "status_code": null,
-      "motivo": "Falha SSL/HTTP: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "motivo": "Falha HTTP: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "atualizada": false,
       "keyword_hits": 0,
       "preview_anchor_hits": 0
@@ -463,12 +463,12 @@
       "site_oficial_detectado": "https://www.fappr.pr.gov.br",
       "pagina_editais_anterior": "https://www.fappr.pr.gov.br/Programas-Abertos",
       "pagina_editais_detectada": "https://www.fappr.pr.gov.br/Programas-Abertos",
-      "score": 130,
+      "score": 95,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 122,
-      "preview_anchor_hits": 288
+      "keyword_hits": 87,
+      "preview_anchor_hits": 269
     },
     {
       "sigla": "FAPERGS",
@@ -477,12 +477,12 @@
       "site_oficial_detectado": "https://fapergs.rs.gov.br",
       "pagina_editais_anterior": "https://fapergs.rs.gov.br/abertos",
       "pagina_editais_detectada": "https://fapergs.rs.gov.br/abertos",
-      "score": 38,
+      "score": 37,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 30,
-      "preview_anchor_hits": 159
+      "keyword_hits": 29,
+      "preview_anchor_hits": 156
     },
     {
       "sigla": "FAPERN",
@@ -505,12 +505,12 @@
       "site_oficial_detectado": "https://rondonia.ro.gov.br/fapero",
       "pagina_editais_anterior": "https://rondonia.ro.gov.br/fapero/publicacoes/2026-2/",
       "pagina_editais_detectada": "https://rondonia.ro.gov.br/fapero/publicacoes/2026-2/",
-      "score": 90,
+      "score": 94,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 82,
-      "preview_anchor_hits": 570
+      "keyword_hits": 86,
+      "preview_anchor_hits": 573
     },
     {
       "sigla": "FAPITEC",
@@ -521,7 +521,7 @@
       "pagina_editais_detectada": "https://fapitec.se.gov.br/editais-abertos/",
       "score": 0,
       "status_code": null,
-      "motivo": "Falha HTTP: HTTPSConnectionPool(host='fapitec.se.gov.br', port=443): Max retries exceeded with url: /editais-abertos/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapitec.se.gov.br', port=443) at 0x7f41c060a850>, 'Connection to fapitec.se.gov.br timed out. (connect timeout=30)'))",
+      "motivo": "Falha HTTP: HTTPSConnectionPool(host='fapitec.se.gov.br', port=443): Max retries exceeded with url: /editais-abertos/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapitec.se.gov.br', port=443) at 0x7688c451a250>, 'Connection to fapitec.se.gov.br timed out. (connect timeout=30)'))",
       "atualizada": false,
       "keyword_hits": 0,
       "preview_anchor_hits": 0
@@ -535,7 +535,7 @@
       "pagina_editais_detectada": "https://www.to.gov.br/fapt/01-editais-abertos/5sy36y0lf49g",
       "score": 0,
       "status_code": null,
-      "motivo": "Falha HTTP: HTTPSConnectionPool(host='www.to.gov.br', port=443): Max retries exceeded with url: /fapt/01-editais-abertos/5sy36y0lf49g (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.to.gov.br', port=443) at 0x7f41c05f1650>, 'Connection to www.to.gov.br timed out. (connect timeout=30)'))",
+      "motivo": "Falha HTTP: HTTPSConnectionPool(host='www.to.gov.br', port=443): Max retries exceeded with url: /fapt/01-editais-abertos/5sy36y0lf49g (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.to.gov.br', port=443) at 0x7688c45bb4d0>, 'Connection to www.to.gov.br timed out. (connect timeout=30)'))",
       "atualizada": false,
       "keyword_hits": 0,
       "preview_anchor_hits": 0
@@ -547,12 +547,12 @@
       "site_oficial_detectado": "https://fapesc.sc.gov.br",
       "pagina_editais_anterior": "https://fapesc.sc.gov.br/chamadas-abertas/",
       "pagina_editais_detectada": "https://fapesc.sc.gov.br/chamadas-abertas/",
-      "score": 71,
+      "score": 56,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 60,
-      "preview_anchor_hits": 100
+      "keyword_hits": 45,
+      "preview_anchor_hits": 94
     },
     {
       "sigla": "SERRAPILHEIRA",
@@ -561,11 +561,11 @@
       "site_oficial_detectado": "https://serrapilheira.org",
       "pagina_editais_anterior": "https://serrapilheira.org/todas-as-chamadas/",
       "pagina_editais_detectada": "https://serrapilheira.org/todas-as-chamadas/",
-      "score": 38,
+      "score": 39,
       "status_code": 200,
       "motivo": "",
       "atualizada": false,
-      "keyword_hits": 25,
+      "keyword_hits": 26,
       "preview_anchor_hits": 142
     }
   ],
@@ -574,21 +574,16 @@
       "sigla": "ABDI",
       "nome": "Agencia Brasileira de Desenvolvimento Industrial",
       "segmento": "federais",
-      "status": "viavel",
-      "viavel_monitoramento": true,
+      "status": "pendente",
+      "viavel_monitoramento": false,
       "auto_activated": false,
       "site_oficial_detectado": "https://www.abdi.com.br",
       "pagina_editais_detectada": "https://www.abdi.com.br/noticias/",
-      "score": 103,
-      "preview_count": 4,
-      "preview_titulos": [
-        "ABDI e CBA lançam edital para acelerar cooperativas da bioeconomia amazônica",
-        "Ler Mais",
-        "Ler mais",
-        "Leia Mais"
-      ],
-      "motivo": "Pagina oficial com sinais de edital aberto e parse generico viavel.",
-      "checked_at": "2026-11-01T16:46:32.777012-03:00"
+      "score": 88,
+      "preview_count": 0,
+      "preview_titulos": [],
+      "motivo": "Nao foi possivel validar uma pagina oficial viavel para monitoramento automatico.",
+      "checked_at": "2026-12-02T10:08:28.761177-03:00"
     },
     {
       "sigla": "ANEEL",
@@ -603,7 +598,7 @@
       "preview_count": 0,
       "preview_titulos": [],
       "motivo": "Nao foi possivel validar uma pagina oficial viavel para monitoramento automatico.",
-      "checked_at": "2026-11-01T16:46:32.777012-03:00"
+      "checked_at": "2026-12-02T10:08:28.761177-03:00"
     },
     {
       "sigla": "FUNBIO",
@@ -614,11 +609,11 @@
       "auto_activated": false,
       "site_oficial_detectado": "https://www.funbio.org.br",
       "pagina_editais_detectada": "https://www.funbio.org.br/",
-      "score": 67,
+      "score": 56,
       "preview_count": 0,
       "preview_titulos": [],
       "motivo": "Nao foi possivel validar uma pagina oficial viavel para monitoramento automatico.",
-      "checked_at": "2026-11-01T16:46:32.777012-03:00"
+      "checked_at": "2026-12-02T10:08:28.761177-03:00"
     },
     {
       "sigla": "FGB",
@@ -633,7 +628,7 @@
       "preview_count": 0,
       "preview_titulos": [],
       "motivo": "Nao foi possivel validar uma pagina oficial viavel para monitoramento automatico.",
-      "checked_at": "2026-11-01T16:46:32.777012-03:00"
+      "checked_at": "2026-12-02T10:08:28.761177-03:00"
     }
   ]
 }
