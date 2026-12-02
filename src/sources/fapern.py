@@ -10,7 +10,7 @@ from urllib.parse import parse_qs, unquote, urljoin, urlsplit
 import requests
 from bs4 import BeautifulSoup
 
-from src.services.deadline_evidence import extract_registration_deadlines, fold, parse_date_token
+from src.services.deadline_evidence import extract_registration_deadlines, fold
 from src.services.deadline_audit_service import DeadlineAuditService
 from src.services.source_triage import is_clear_non_application_news
 
@@ -49,7 +49,8 @@ class FAPERNSource(BaseSource):
             folders = []
         if folders:
             items = []
-            for title, url in folders:
+            # Limite de trabalho por ciclo: não paralisar as demais fontes.
+            for title, url in folders[:24]:
                 try:
                     row = self._read_notice_folder(title, url)
                 except (requests.RequestException, ValueError) as exc:
@@ -135,12 +136,14 @@ class FAPERNSource(BaseSource):
                 continue
             parts = urlsplit(url)
             # Nextcloud publica o PDF na query filePath, não no path HTTP.
+            if parts.path.rstrip('/') != '/wp-json/nextcloud/v1/download':
+                continue
             file_path = parse_qs(parts.query).get('filePath', [''])[0]
             file_path = unquote(file_path)
             if not file_path.lower().endswith('.pdf'):
                 continue
             folder = unquote(urlsplit(folder_url).path).rstrip('/').split('/')[-1]
-            if fold(folder) not in fold(file_path):
+            if fold(folder) != fold(file_path.rsplit('/', 2)[-2] if '/' in file_path else ''):
                 continue
             name = fold(file_path.rsplit('/', 1)[-1] + ' ' + anchor.get_text(' ', strip=True))
             if re.search(r'errata|retific|prorrog|adendo|novo\s+cronograma', name):
@@ -163,6 +166,7 @@ class FAPERNSource(BaseSource):
         response = self.request('GET', folder_url, timeout=(5, 12), allow_insecure=False)
         document, has_amendment = self._folder_documents(response.text, folder_url)
         if not document:
+            logging.getLogger(__name__).info('FAPERN sem PDF de abertura inequivoco: %s', title)
             return None
         raw, retrieved, error = DeadlineAuditService(logging.getLogger(__name__))._fetch_text(document, follow_pdf=False)
         if error or not raw:
