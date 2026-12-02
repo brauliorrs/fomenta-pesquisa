@@ -211,6 +211,8 @@ class ScraperService:
         return False
 
     def _enrich_item(self, item: dict[str, Any], collected_at: str) -> dict[str, Any]:
+        if item.get('fonte') == 'FAPDF' and 'fapdf_retificacao_pendente' in item:
+            return self._enrich_fapdf(item)
         link = self.normalize_service.clean_url(item.get('link'))
         if not link:
             return item
@@ -267,6 +269,23 @@ class ScraperService:
             # Varios prazos em fases diferentes exigem verificacao humana.
             # Nao usar a ultima data generica da pagina nem prazos de
             # fases 2/3 de um contador Centelha como prazo de candidatura.
+        return item
+
+    def _enrich_fapdf(self, item: dict[str, Any]) -> dict[str, Any]:
+        from src.services.deadline_audit_service import DeadlineAuditService
+        if item.get('data_expiracao') and not item.get('fapdf_retificacao_pendente'):
+            return item
+        document = (item.get('fapdf_documento_prazo') if item.get('fapdf_retificacao_pendente')
+                    else item.get('link'))
+        if not document:
+            return item
+        raw, retrieved, error = DeadlineAuditService(self.logger)._fetch_text(document, follow_pdf=False)
+        if error or not raw or urlsplit(retrieved).hostname not in {'www.fap.df.gov.br', 'fap.df.gov.br'}:
+            return item
+        dates = {e['data'] for e in extract_registration_deadlines(raw)}
+        if len(dates) == 1:
+            item['data_expiracao'] = next(iter(dates))
+            item['prazo_fonte_documental'] = retrieved
         return item
 
     def _request(self, url: str) -> requests.Response | None:
@@ -654,6 +673,8 @@ class ScraperService:
             'data_expiracao': self.normalize_service.normalize_date(item.get('data_expiracao')),
             'data_ultima_coleta': collected_at,
             'status': 'novo',
+            'bloqueio_recuperacao_prazo': bool(item.get('bloqueio_recuperacao_prazo')),
+            'prazo_fonte_documental': str(item.get('prazo_fonte_documental') or ''),
             'pronto_para_postagem': False,
             'motivo_bloqueio_postagem': '',
             'instagram_feed_publicado': False,
