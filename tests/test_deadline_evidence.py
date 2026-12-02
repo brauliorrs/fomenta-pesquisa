@@ -754,5 +754,30 @@ class EvidenceTests(unittest.TestCase):
         self.assertIsNone(row.get('data_expiracao'))
 
 
+
+    def test_confap_prazo_recuperado_conserva_hold_apos_troca_de_url(self):
+        from src.models import Edital
+        from src.services.dedup_service import DedupService
+        from src.main import normalize_payload_ids
+        from src.services.opportunity_guard import opportunity_gate
+        base = dict(titulo='FAPESP lança chamada para jovens pesquisadores internacionais',
+                    orgao='CONFAP',fonte='CONFAP',uf='BR',categoria='pesquisa',
+                    resumo='Chamada internacional',publico_alvo='Pesquisadores',
+                    data_abertura=None,data_ultima_coleta='2026-12-01T12:00:00-03:00')
+        old = Edital(id='anterior',link='https://fapesp.br/pdf/peer_review.pdf',
+                     data_expiracao=None,**base)
+        incoming = Edital(id='novo',link='https://fapesp.br/18389',
+                          data_expiracao='2026-12-03',pronto_para_postagem=True,**base)
+        dedup = DedupService()
+        result, counters = dedup.merge(dedup.index_existing([old.to_dict()]), [incoming])
+        payload = [row.to_dict() for row in result]
+        normalize_payload_ids(payload, NormalizeService())
+        self.assertEqual(len(payload),1)
+        self.assertEqual(payload[0]['data_expiracao'],'2026-12-03')
+        self.assertTrue(payload[0]['bloqueio_recuperacao_prazo'])
+        self.assertFalse(payload[0]['pronto_para_postagem'])
+        self.assertFalse(opportunity_gate(payload[0])[0])
+
+
 if __name__ == '__main__':
     unittest.main()
