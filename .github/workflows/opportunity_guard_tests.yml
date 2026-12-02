@@ -54,3 +54,38 @@ jobs:
           assert result.get('link','').startswith('https://fapesp.br/18389'), 'Documento primario nao localizado'
           assert result.get('data_expiracao') == '2026-12-03', 'Prazo retificado nao recuperado'
           PY
+
+      - name: FAPERN — verificacao real dos documentos recentes (sem publicacao)
+        if: ${{ github.head_ref == 'fix/fapern-diretorio-oficial' }}
+        timeout-minutes: 5
+        run: |
+          python - <<'PY'
+          import json
+          import logging
+          import re
+          from src.models import SourceConfig
+          from src.sources.fapern import FAPERNSource
+          from src.services.deadline_audit_service import DeadlineAuditService
+          from src.services.deadline_evidence import extract_registration_deadlines
+          logging.basicConfig(level=logging.INFO)
+          cfg = SourceConfig(nome='FAPERN',sigla='FAPERN',uf='RN',
+                             site_oficial='https://www.fapern.rn.gov.br',
+                             pagina_editais='https://www.fapern.rn.gov.br/',tipo_coleta='api')
+          src = FAPERNSource(cfg)
+          targets = {'19','20','21'}
+          results = {}
+          try:
+              folders = src._fetch_notice_folders(2026)
+              for title, url in folders:
+                  m = re.match(r'Edital\s+(\d+)-2026',title,re.I)
+                  if not m or m.group(1) not in targets:
+                      continue
+                  response = src.request('GET',url,timeout=(5,12),allow_insecure=False)
+                  doc, amended = src._folder_documents(response.text,url)
+                  raw, retrieved, error = DeadlineAuditService(logging.getLogger('live'))._fetch_text(doc,follow_pdf=False) if doc else ('','','pdf_nao_localizado')
+                  results[m.group(1)] = {'documento':retrieved,'erro':error,'restrito':bool(raw and src._restricted_document(raw)),
+                     'prazos_identificados':[x['data'] for x in extract_registration_deadlines(raw)],'retificacao':amended}
+          finally:
+              print(json.dumps(results,ensure_ascii=False,indent=2),flush=True)
+          assert set(results)==targets and all(r['restrito'] and not r['erro'] for r in results.values()), 'Deteccao real 3/3 de convocacoes restritas nao comprovada'
+          PY
