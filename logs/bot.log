@@ -35559,3 +35559,63 @@ requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://rond
 2026-12-01 06:07:17,210 [INFO] Tentativas de publicacao apos sync: 0
 2026-12-01 06:07:17,210 [INFO] Publicacoes concluidas apos sync: 0
 2026-12-01 06:07:17,210 [INFO] Novos editais publicados no feed hoje: 0/10.
+2026-12-02 12:51:34,785 [INFO] Inicio da execucao
+2026-12-02 12:51:40,867 [INFO] Fonte ANP retornou 1 itens
+2026-12-02 12:51:47,473 [INFO] Fonte CNPQ retornou 0 itens
+2026-12-02 12:51:48,635 [INFO] Fonte CAPES retornou 0 itens
+2026-12-02 12:51:51,398 [INFO] Fonte CONFAP retornou 8 itens
+2026-12-02 12:52:27,436 [WARNING] Falha ao enriquecer item https://fapesq.rpp.br/editais/2026/edital-no-42-2026-concessao-de-bolsas-de-pos-doutorado: HTTPSConnectionPool(host='fapesq.rpp.br', port=443): Max retries exceeded with url: /editais/2026/edital-no-42-2026-concessao-de-bolsas-de-pos-doutorado (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapesq.rpp.br', port=443) at 0x7e9c4c326e50>, 'Connection to fapesq.rpp.br timed out. (connect timeout=30)'))
+2026-12-02 12:52:32,248 [WARNING] Falha ao ler PDF de edital: Stream has ended unexpectedly
+2026-12-02 12:53:11,600 [WARNING] Falha ao enriquecer item https://www.britishcouncil.org.br/atividades/educacao/alumni-awards-2027: HTTPSConnectionPool(host='www.britishcouncil.org.br', port=443): Read timed out. (read timeout=30)
+2026-12-02 12:53:30,342 [INFO] Fonte IPEA retornou 10 itens
+2026-12-02 12:54:11,379 [WARNING] Falha ao enriquecer item https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027: HTTPSConnectionPool(host='www.ipea.gov.br', port=443): Max retries exceeded with url: /portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ipea.gov.br', port=443) at 0x7e9c4bf4ec50>, 'Connection to www.ipea.gov.br timed out. (connect timeout=30)'))
+2026-12-02 12:54:13,368 [INFO] Fonte FIOCRUZ retornou 7 itens
+2026-12-02 12:56:04,052 [INFO] Fonte EMBRAPA retornou 0 itens
+2026-12-02 12:56:13,320 [INFO] Fonte EMBRAPII retornou 10 itens
+2026-12-02 12:56:17,772 [INFO] Fonte FUNDECI retornou 0 itens
+2026-12-02 12:56:19,301 [INFO] Fonte BASA retornou 0 itens
+2026-12-02 12:56:21,169 [INFO] Fonte BNDES retornou 8 itens
+2026-12-02 12:56:35,704 [INFO] Fonte FINEP retornou 0 itens
+2026-12-02 12:56:36,710 [INFO] Fonte DECIT retornou 0 itens
+2026-12-02 12:56:38,031 [INFO] Fonte FAPESP retornou 13 itens
+2026-12-02 12:57:09,666 [INFO] Fonte FAPERJ retornou 30 itens
+2026-12-02 12:58:48,677 [INFO] Fonte FACEPE retornou 0 itens
+2026-12-02 12:58:50,925 [INFO] Fonte FAPAC retornou 28 itens
+2026-12-02 13:00:47,071 [INFO] Fonte FAPEAL retornou 15 itens
+2026-12-02 13:01:12,164 [INFO] Fonte FAPEPI retornou 0 itens
+2026-12-02 13:01:19,224 [INFO] Fonte FAPES retornou 0 itens
+2026-12-02 13:01:22,935 [INFO] Fonte FAPEG retornou 1 itens
+2026-12-02 13:01:35,454 [INFO] Fonte FAPEMA retornou 0 itens
+2026-12-02 13:02:10,384 [INFO] Fonte FAPEMAT retornou 0 itens
+2026-12-02 13:02:17,965 [INFO] Fonte FUNDECT retornou 1 itens
+2026-12-02 13:07:55,090 [INFO] Fonte FAPESPA retornou 21 itens
+2026-12-02 13:14:35,974 [INFO] Fonte FAPESQ retornou 0 itens
+2026-12-02 13:14:42,699 [INFO] Fonte FAPESB retornou 0 itens
+2026-12-02 13:14:44,553 [INFO] Fonte FUNCAP retornou 0 itens
+2026-12-02 13:16:21,622 [INFO] Fonte FAPEAM retornou 0 itens
+2026-12-02 13:16:29,282 [INFO] Fonte FAPEAP retornou 0 itens
+2026-12-02 13:16:33,638 [INFO] Fonte FAPDF retornou 17 itens
+2026-12-02 13:17:03,877 [WARNING] Falha ao enriquecer item https://www.fap.df.gov.br/documents/d/fap/edital-n-02-2026-fapdf-participa-pdf: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-02 13:17:34,680 [WARNING] Falha ao enriquecer item https://www.fap.df.gov.br/documents/d/fap/edital-n-03-2026-fapdf-movimenta-pdf: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-02 13:18:05,094 [WARNING] Falha ao enriquecer item https://www.fap.df.gov.br/documents/d/fap/edital-de-chamamento-publico-de-servidores-n-01-2026-pdf: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-02 13:18:35,528 [WARNING] Falha ao enriquecer item https://www.fap.df.gov.br/documents/d/fap/sei_gdf-207047077-edital-n-11-2026-programa-fapdf-start-bsb-3-ciclo-pdf: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-02 13:19:05,966 [WARNING] Falha ao enriquecer item https://www.fap.df.gov.br/documents/d/fap/chamada-publica-fapdf-n-12-2026-selecao-de-bolsistas-para-atuacao-no-apoio-e-desenvolvimento-do-tecnova-iii-pdf: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-02 13:19:36,390 [WARNING] Falha ao enriquecer item https://www.fap.df.gov.br/documents/d/fap/sei_212973162_chamada_publica_63-pdf: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-02 13:19:41,269 [INFO] Fonte FAPEMIG retornou 0 itens
+2026-12-02 13:19:43,260 [INFO] Fonte FAPPR retornou 3 itens
+2026-12-02 13:19:54,390 [INFO] Fonte FAPERGS retornou 0 itens
+2026-12-02 13:23:01,411 [INFO] Fonte FAPERN retornou 0 itens
+2026-12-02 13:23:03,724 [INFO] Fonte FAPERO retornou 0 itens
+2026-12-02 13:24:37,911 [INFO] Fonte FAPITEC retornou 0 itens
+2026-12-02 13:29:13,912 [INFO] Fonte FAPT retornou 0 itens
+2026-12-02 13:29:17,587 [INFO] Fonte FAPESC retornou 3 itens
+2026-12-02 13:29:29,769 [INFO] Fonte SERRAPILHEIRA retornou 16 itens
+2026-12-02 13:29:44,754 [INFO] Prazos recuperados documentalmente (sob HOLD): {'documentados': 3, 'aplicados': 2, 'links_divergentes': 0, 'invalidos': 0}
+2026-12-02 13:30:08,251 [INFO] Publicacao adiada para etapa posterior ao sync dos assets publicos.
+2026-12-02 13:30:08,272 [INFO] Total coletado: 110
+2026-12-02 13:30:08,272 [INFO] Novos: 0 | Prorrogados: 0 | Atualizados: 110 | Mantidos: 0 | Deduplicados por chave: 40
+2026-12-02 13:30:08,272 [INFO] Repostados/Publicados: 0
+2026-12-02 13:30:08,273 [INFO] Bloqueados para postagem: 0
+2026-12-02 13:30:08,273 [INFO] Expirados removidos da base: 0
+2026-12-02 13:30:08,273 [INFO] Erros por fonte: 0
+2026-12-02 13:30:08,273 [INFO] Fim da execucao
