@@ -45,7 +45,9 @@ class FAPDFSource(BaseSource):
                 obsolete.decompose()
             body_text = body.get_text('\n', strip=True)
             opening_date, expiration_date = self._extract_submission_period(body_text)
-            amended = any(re.search(r'\b(?:retifica\w*|republica\w*|prorroga\w*|errata)\b', fold(a.get_text(' ', strip=True) + ' ' + unquote(a.get('href', '')))) for a in body.select('a[href]'))
+            amended, revised_link, revision = self._amendment(body)
+            if revised_link:
+                primary_link = revised_link
             if amended:
                 opening_date, expiration_date = None, None
             summary = self._build_summary(title, body)
@@ -63,6 +65,9 @@ class FAPDFSource(BaseSource):
                     'data_abertura': opening_date,
                     'data_expiracao': expiration_date,
                     'fapdf_retificacao_pendente': amended,
+                    'fapdf_revisao_documental': revision,
+                    'fapdf_prazo_portal': bool(expiration_date),
+                    'fapdf_fora_escopo': bool(re.search(r'\bchamamento publico de servidores\b', fold(title))),
                     'bloqueio_recuperacao_prazo': True,
                     'status': 'aberto',
                 }
@@ -92,16 +97,63 @@ class FAPDFSource(BaseSource):
         selected = [url for url, score in candidates.items() if score == best]
         return selected[0] if len(selected) == 1 else None
 
+    def _amendment(self, body: BeautifulSoup) -> tuple[bool, str | None, int]:
+        revisions = {}
+        pending = False
+        for a in body.select('a[href]'):
+            label = fold(a.get_text(' ', strip=True))
+            signal = re.sub(r'[_/.-]+', ' ', label + ' ' + fold(unquote(a.get('href', ''))))
+            if not re.search(r'\b(?:retifica\w*|republica\w*|prorroga\w*|errata)\b', signal):
+                continue
+            # Retificação de resultado não altera a fase de inscrição.
+            if re.search(r'\b(?:resultado\w*|homologa\w*|recursal|recursos?)\b', signal):
+                continue
+            if re.search(r'\bextrato\b', signal):
+                continue
+            pending = True
+            m = re.search(r'(\d+)\s*[ªºa°]?\s*retificacao', label)
+            url = urljoin(self.config.site_oficial, a.get('href', ''))
+            parts = urlsplit(url)
+            if (m and re.search(r'\b(?:edital|chamada)\b', label)
+                    and parts.scheme == 'https' and parts.hostname in {'www.fap.df.gov.br','fap.df.gov.br'}
+                    and not parts.username and not parts.password
+                    and (parts.path.startswith('/documents/d/fap/') or parts.path.endswith('.pdf'))):
+                revisions.setdefault(int(m.group(1)), set()).add(url)
+            else:
+                # Uma alteração sem número não pode ser ordenada com segurança.
+                return True, None, 0
+        if revisions:
+            last = max(revisions)
+            if len(revisions[last]) == 1:
+                return True, next(iter(revisions[last])), last
+        return pending, None, 0
+
     def _extract_submission_period(self, text: str) -> tuple[str | None, str | None]:
-        matches = set()
+        # Isolar o bloco de submissões, antes de resultados e formulários.
+        normalized = fold(text)
+        section = re.search(r'\bperiodos?\s+de\s+(?:submissoes|submissao|inscricoes|inscricao)\s*:?', normalized)
+        if not section:
+            return None, None
+        tail = normalized[section.end():]
+        tail = re.split(r'\b(?:resultados?|formularios?|chamada de suplentes|contratacao|homologacao)\s*:?', tail, maxsplit=1)[0]
+        ranges = set()
         for m in re.finditer(
-            r'periodo\s+de\s+(?:submissao|inscricoes|inscricao)\s*:?\s*(\d{1,2}/\d{1,2}/\d{4})\s*(?:a|ate|-|–)\s*(\d{1,2}/\d{1,2}/\d{4})',
-            fold(text)
+            r'(?<!\d)(\d{1,2})[º°]?(?:/(\d{1,2})/(\d{4}))?\s*(?:a|ate|–)\s*(\d{1,2})/(\d{1,2})/(\d{4})',
+            tail
         ):
-            start, end = map(parse_date_token, m.groups())
+            d1, m1, y1, d2, m2, y2 = m.groups()
+            start = parse_date_token(f'{d1}/{m1 or m2}/{y1 or y2}')
+            end = parse_date_token(f'{d2}/{m2}/{y2}')
             if start and end and start <= end:
-                matches.add(m.groups())
-        return next(iter(matches)) if len(matches) == 1 else (None, None)
+                ranges.add((start,end))
+        if not ranges:
+            return None, None
+        # Um registro anual representa a última janela de submissão;
+        # não confundir mês de realização do evento com inscrição.
+        last = max(ranges, key=lambda pair: pair[1])
+        if sum(pair[1] == last[1] for pair in ranges) != 1:
+            return None, None
+        return tuple('/'.join(reversed(day.split('-'))) for day in last)
 
     def _build_summary(self, title: str, body: BeautifulSoup) -> str:
         for paragraph in body.select('p'):
