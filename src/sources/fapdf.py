@@ -2,11 +2,12 @@ from __future__ import annotations
 
 import re
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit, unquote
 
 from bs4 import BeautifulSoup
 
 from src.sources.base_source import BaseSource
+from src.services.deadline_evidence import fold, parse_date_token
 
 
 class FAPDFSource(BaseSource):
@@ -40,8 +41,12 @@ class FAPDFSource(BaseSource):
                 continue
 
             seen.add(primary_link)
-            body_text = self._clean_text(body.get_text(' ', strip=True))
+            for obsolete in body.select('s, del, strike'):
+                obsolete.decompose()
+            body_text = body.get_text('\n', strip=True)
             opening_date, expiration_date = self._extract_submission_period(body_text)
+            if any(re.search(r'\b(?:retifica\w*|republica\w*|prorroga\w*|errata)\b', fold(a.get_text(' ', strip=True) + ' ' + unquote(a.get('href', '')))) for a in body.select('a[href]')):
+                opening_date, expiration_date = None, None
             summary = self._build_summary(title, body)
 
             items.append(
@@ -63,47 +68,37 @@ class FAPDFSource(BaseSource):
         return items
 
     def _extract_primary_link(self, body: BeautifulSoup) -> str | None:
-        best_score = -1
-        best_href: str | None = None
-
+        candidates = {}
         for anchor in body.select('a[href]'):
-            href = self._clean_text(anchor.get('href'))
-            label = self._clean_text(anchor.get_text(' ', strip=True)).lower()
-            if not href:
+            full_href = urljoin(self.config.site_oficial, anchor.get('href', ''))
+            parts = urlsplit(full_href)
+            if (parts.scheme != 'https' or parts.hostname not in
+                    {'www.fap.df.gov.br', 'fap.df.gov.br'} or parts.username or parts.password):
                 continue
-
-            full_href = urljoin(self.config.site_oficial, href)
-            lower_href = full_href.lower()
-            score = 0
-            if lower_href.endswith('.pdf') or '.pdf' in lower_href:
-                score += 3
-            if any(token in label for token in ('edital', 'chamada')):
-                score += 4
-            if any(token in label for token in self.LINK_EXCLUDE_HINTS):
-                score -= 6
-            if any(token in lower_href for token in ('retificacao', 'retifica', 'extrato', 'resultado')):
-                score -= 5
-
-            if score > best_score:
-                best_score = score
-                best_href = full_href
-
-        return best_href
+            label = fold(anchor.get_text(' ', strip=True))
+            path = fold(unquote(parts.path))
+            signal = re.sub(r'[_/.-]+', ' ', label + ' ' + path)
+            if re.search(r'\b(?:anexos?|retifica\w*|extrato|contrapartidas?|resultado\w*|formulario\w*|republica\w*|prorroga\w*|errata|manual|modelo|homologa\w*)\b', signal):
+                continue
+            if not re.search(r'\b(?:edital|chamada)\b', signal):
+                continue
+            if not (parts.path.lower().endswith('.pdf') or parts.path.startswith('/documents/d/fap/')):
+                continue
+            candidates[full_href] = 2 if re.search(r'\b(?:edital|chamada)\b', label) else 1
+        best = max(candidates.values(), default=0)
+        selected = [url for url, score in candidates.items() if score == best]
+        return selected[0] if len(selected) == 1 else None
 
     def _extract_submission_period(self, text: str) -> tuple[str | None, str | None]:
-        match = re.search(
-            r'PER[ÍI]ODO DE SUBMISS[ÃA]O\s*:?\s*(\d{1,2}/\d{1,2}/\d{4})\s*[AaÀà]\s*(\d{1,2}/\d{1,2}/\d{4})',
-            text,
-            flags=re.I,
-        )
-        if match:
-            return match.group(1), match.group(2)
-
-        single_match = re.search(r'(\d{1,2}/\d{1,2}/\d{4})', text)
-        if single_match:
-            return single_match.group(1), None
-
-        return None, None
+        matches = set()
+        for m in re.finditer(
+            r'periodo\s+de\s+(?:submissao|inscricoes|inscricao)\s*:?\s*(\d{1,2}/\d{1,2}/\d{4})\s*(?:a|ate|-|–)\s*(\d{1,2}/\d{1,2}/\d{4})',
+            fold(text)
+        ):
+            start, end = map(parse_date_token, m.groups())
+            if start and end and start <= end:
+                matches.add(m.groups())
+        return next(iter(matches)) if len(matches) == 1 else (None, None)
 
     def _build_summary(self, title: str, body: BeautifulSoup) -> str:
         for paragraph in body.select('p'):
@@ -118,7 +113,7 @@ class FAPDFSource(BaseSource):
             if len(text) >= 70:
                 return text
 
-        return f'{title} com inscricoes abertas na FAPDF.'
+        return title
 
     def _infer_categoria(self, title: str, summary: str) -> str:
         combined = f'{title} {summary}'.lower()
