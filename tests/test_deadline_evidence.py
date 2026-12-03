@@ -779,5 +779,31 @@ class EvidenceTests(unittest.TestCase):
         self.assertFalse(opportunity_gate(payload[0])[0])
 
 
+
+    def test_fapdf_documento_principal_e_periodo_explicito(self):
+        from src.sources.fapdf import FAPDFSource
+        from src.models import SourceConfig
+        cfg = SourceConfig(nome='FAPDF',sigla='FAPDF',uf='DF',
+                           site_oficial='https://www.fap.df.gov.br',
+                           pagina_editais='https://www.fap.df.gov.br/',tipo_coleta='html')
+        source = FAPDFSource(cfg)
+        url = cfg.site_oficial+'/documents/d/fap/edital-n-02-2026-fapdf-participa-pdf'
+        markup = f'<button class="panel-header"><span class="panel-title">EDITAL 02/2026</span></button><div class="panel-body"><a href="{url}">Edital</a><a href="/documents/d/fap/anexo-edital-pdf">Anexo edital</a><a href="https://example.org/edital.pdf">Edital externo</a><p>Resultado 20/12/2026</p></div>'
+        row = source.parse(markup)[0]
+        self.assertEqual(row['link'],url)
+        self.assertIsNone(row['data_abertura'])
+        self.assertIsNone(row['data_expiracao'])
+        self.assertEqual(source._extract_submission_period('Período de submissão: 01/12/2026 a 20/12/2026'),('01/12/2026','20/12/2026'))
+        self.assertEqual(source._extract_submission_period('Período de submissão: 31/02/2026 a 20/12/2026'),(None,None))
+        amended = markup.replace('</div>','<a href="/documents/d/fap/retificacao-pdf">Retificação</a></div>')
+        row = source.parse(amended)[0]
+        self.assertTrue(row['fapdf_retificacao_pendente'])
+        service = ScraperService(logging.getLogger('fapdf'),NormalizeService(),RenderService())
+        with patch.object(service,'_request') as fetch:
+            self.assertIsNone(service._enrich_item(row,'2026-12-03T12:00:00-03:00')['data_expiracao'])
+            fetch.assert_not_called()
+        self.assertTrue(service._to_edital(row,'2026-12-03T12:00:00-03:00').bloqueio_recuperacao_prazo)
+
+
 if __name__ == '__main__':
     unittest.main()
