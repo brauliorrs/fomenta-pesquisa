@@ -45,7 +45,8 @@ class FAPDFSource(BaseSource):
                 obsolete.decompose()
             body_text = body.get_text('\n', strip=True)
             opening_date, expiration_date = self._extract_submission_period(body_text)
-            if any(re.search(r'\b(?:retifica\w*|republica\w*|prorroga\w*|errata)\b', fold(a.get_text(' ', strip=True) + ' ' + unquote(a.get('href', '')))) for a in body.select('a[href]')):
+            amended = any(re.search(r'\b(?:retifica\w*|republica\w*|prorroga\w*|errata)\b', fold(a.get_text(' ', strip=True) + ' ' + unquote(a.get('href', '')))) for a in body.select('a[href]'))
+            if amended:
                 opening_date, expiration_date = None, None
             summary = self._build_summary(title, body)
 
@@ -58,9 +59,11 @@ class FAPDFSource(BaseSource):
                     'categoria': self._infer_categoria(title, summary),
                     'link': primary_link,
                     'resumo': summary,
-                    'publico_alvo': self._infer_publico_alvo(title, summary),
+                    'publico_alvo': 'Público-alvo não confirmado no documento oficial',
                     'data_abertura': opening_date,
                     'data_expiracao': expiration_date,
+                    'fapdf_retificacao_pendente': amended,
+                    'bloqueio_recuperacao_prazo': True,
                     'status': 'aberto',
                 }
             )
