@@ -79,6 +79,21 @@ class DedupService:
                     setattr(updated, field_name, new_value)
                     changed = True
 
+            if edital.fonte.upper() == 'FAPDF' and edital.bloqueio_recuperacao_prazo:
+                # Reavaliar recuperação ou divergência; não revogar uma
+                # autorização editorial de documento e prazo inalterados.
+                if (not previous.get('data_expiracao')
+                        or previous.get('data_expiracao') != edital.data_expiracao
+                        or previous.get('link') != edital.link
+                        or edital.bloqueio_editorial_definitivo):
+                    updated.bloqueio_recuperacao_prazo = True
+                    updated.revisao_humana_obrigatoria = True
+                    updated.pronto_para_postagem = False
+                if edital.bloqueio_editorial_definitivo:
+                    updated.bloqueio_editorial_definitivo = True
+                if edital.prazo_fonte_documental:
+                    updated.prazo_fonte_documental = edital.prazo_fonte_documental
+
             previous_expiration = previous.get('data_expiracao')
             effective_expiration = updated.data_expiracao
             if (updated.fonte.upper() == 'CONFAP' and effective_expiration
