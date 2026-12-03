@@ -805,5 +805,53 @@ class EvidenceTests(unittest.TestCase):
         self.assertTrue(service._to_edital(row,'2026-12-03T12:00:00-03:00').bloqueio_recuperacao_prazo)
 
 
+
+    def test_fapdf_multiplas_janelas_e_retificacao_de_resultado(self):
+        from src.sources.fapdf import FAPDFSource
+        from src.models import SourceConfig
+        cfg=SourceConfig(nome='FAPDF',sigla='FAPDF',uf='DF',site_oficial='https://www.fap.df.gov.br',
+                         pagina_editais='https://www.fap.df.gov.br/editais-fapdf-20261',tipo_coleta='html')
+        src=FAPDFSource(cfg)
+        self.assertEqual(src._extract_submission_period(
+            'PERÍODOS DE SUBMISSÕES:\nABRIL e MAIO/2026 - 02 a 06/02/2026\n'
+            'DEZEMBRO 2026, JANEIRO/2027 - 10 a 14/08/2026\n'
+            'FEVEREIRO e MARÇO/2027 - 14/09/2026 a 18/09/2026\nRESULTADOS:\n20/12/2026 a 31/12/2026'),
+            ('14/09/2026','18/09/2026'))
+        self.assertEqual(src._extract_submission_period(
+            'PERÍODOS DE SUBMISSÕES:\nEventos em MARÇO/ABRIL - De 1º/02/2026 a 18/02/2026\n'
+            'Eventos em NOVEMBRO/DEZEMBRO - De 06/04/2026 a 20/04/2026'),
+            ('06/04/2026','20/04/2026'))
+        body=src.soup('<a href="/documents/d/fap/resultado-pdf">Retificação do Resultado Final</a>')
+        self.assertEqual(src._amendment(body),(False,None,0))
+
+    def test_fapdf_ultima_retificacao_e_fase_administrativa(self):
+        from src.sources.fapdf import FAPDFSource
+        from src.models import SourceConfig
+        cfg=SourceConfig(nome='FAPDF',sigla='FAPDF',uf='DF',site_oficial='https://www.fap.df.gov.br',
+                         pagina_editais='https://www.fap.df.gov.br/editais-fapdf-20261',tipo_coleta='html')
+        src=FAPDFSource(cfg)
+        original=cfg.site_oficial+'/documents/d/fap/chamada-original-pdf'
+        revised=cfg.site_oficial+'/documents/d/fap/sei-chamada-publica-pdf'
+        markup=f'<button class="panel-header"><span class="panel-title">CHAMADA 13/2026 PROFIX</span></button><div class="panel-body"><a href="{original}">Chamada 13/2026</a><a href="/documents/d/fap/segunda-pdf">2ª Retificação da Chamada 13/2026</a><a href="{revised}">3ª Retificação da Chamada 13/2026</a></div>'
+        row=src.parse(markup)[0]
+        self.assertEqual(row['link'],revised)
+        self.assertEqual(row['fapdf_revisao_documental'],3)
+        service=ScraperService(logging.getLogger('fapdf'),NormalizeService(),RenderService())
+        with patch.object(DeadlineAuditService,'_fetch_text',return_value=(
+                '3ª RETIFICAÇÃO\nData limite para submissão das propostas 23/11/2026\nResultado final 27/01/2027',
+                revised,'')):
+            result=service._enrich_item(row,'2026-12-03T12:00:00-03:00')
+        self.assertEqual(result['data_expiracao'],'2026-11-23')
+        self.assertTrue(service._to_edital(result,'2026-12-03T12:00:00-03:00').bloqueio_recuperacao_prazo)
+        row={'fonte':'FAPDF','titulo':'Chamamento público de servidores','link':revised,
+             'orgao':'FAPDF','fapdf_revisao_documental':1,'fapdf_retificacao_pendente':True,'fapdf_fora_escopo':True}
+        with patch.object(DeadlineAuditService,'_fetch_text',return_value=(
+                '1ª RETIFICAÇÃO\nOs servidores interessados poderão se inscrever no período de 22 de junho de 2026 a 31 de dezembro\nde 2026',
+                revised,'')):
+            result=service._enrich_item(row,'2026-12-03T12:00:00-03:00')
+        self.assertEqual(result['data_expiracao'],'2026-12-31')
+        self.assertTrue(service._to_edital(result,'2026-12-03T12:00:00-03:00').bloqueio_editorial_definitivo)
+
+
 if __name__ == '__main__':
     unittest.main()
