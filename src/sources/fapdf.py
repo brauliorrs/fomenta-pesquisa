@@ -86,7 +86,7 @@ class FAPDFSource(BaseSource):
             label = fold(anchor.get_text(' ', strip=True))
             path = fold(unquote(parts.path))
             signal = re.sub(r'[_/.-]+', ' ', label + ' ' + path)
-            if re.search(r'\b(?:anexos?|retifica\w*|extrato|contrapartidas?|resultado\w*|formulario\w*|republica\w*|prorroga\w*|errata|manual|modelo|homologa\w*)\b', signal):
+            if re.search(r'\b(?:anexos?|retifica\w*|extrato|contrapartidas?|resultado\w*|formulario\w*|republica\w*|prorroga\w*|errata|manual|modelo|homologa\w*|suplentes?|comissao|acordo|termo)\b', signal):
                 continue
             if not re.search(r'\b(?:edital|chamada)\b', signal):
                 continue
