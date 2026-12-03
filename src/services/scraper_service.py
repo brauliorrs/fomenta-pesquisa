@@ -16,7 +16,8 @@ from requests.exceptions import SSLError
 from src.models import Edital, SourceConfig
 from src.services.normalize_service import NormalizeService
 from src.services.opportunity_guard import is_listing_page
-from src.services.deadline_evidence import extract_registration_deadlines
+from src.services.deadline_evidence import extract_registration_deadlines, fold, parse_date_token
+from src.services.deadline_audit_service import DeadlineAuditService
 from src.services.render_service import RenderService
 from src.sources.anp import ANPSource
 from src.sources.basa import BASASource
@@ -211,8 +212,8 @@ class ScraperService:
         return False
 
     def _enrich_item(self, item: dict[str, Any], collected_at: str) -> dict[str, Any]:
-        if item.get('fonte') == 'FAPDF' and item.get('fapdf_retificacao_pendente'):
-            return item
+        if item.get('fonte') == 'FAPDF':
+            return self._enrich_fapdf(item)
         link = self.normalize_service.clean_url(item.get('link'))
         if not link:
             return item
@@ -269,6 +270,43 @@ class ScraperService:
             # Varios prazos em fases diferentes exigem verificacao humana.
             # Nao usar a ultima data generica da pagina nem prazos de
             # fases 2/3 de um contador Centelha como prazo de candidatura.
+        return item
+
+    def _enrich_fapdf(self, item: dict[str, Any]) -> dict[str, Any]:
+        item['bloqueio_recuperacao_prazo'] = True
+        link = item.get('link') or ''
+        if item.get('fapdf_retificacao_pendente') and not item.get('fapdf_revisao_documental'):
+            return item
+        raw, retrieved, error = DeadlineAuditService(self.logger)._fetch_text(link, follow_pdf=False)
+        if error or not raw:
+            item['fapdf_erro_documental'] = error or 'sem_texto'
+            item['data_expiracao'] = None
+            item['data_abertura'] = None
+            return item
+        item['fapdf_documento_lido'] = True
+        item['link'] = retrieved
+        if item.get('fapdf_prazo_portal') and not item.get('fapdf_retificacao_pendente'):
+            item['prazo_fonte_documental'] = retrieved
+            return item
+        # Só aceitar a retificação numerada se o próprio documento confirmar
+        # a edição selecionada. Não usar datas de resultados ou indicações.
+        revision = item.get('fapdf_revisao_documental')
+        if revision and not re.search(rf'\b{revision}\s*[ªºa°]?\s*retificacao\b', fold(raw[:3000])):
+            item['fapdf_erro_documental'] = 'revisao_nao_confirmada_no_documento'
+            return item
+        dates = {e['data'] for e in extract_registration_deadlines(raw)}
+        # A seleção administrativa usa "se inscrever no período de ...".
+        # Capturar apenas o intervalo textual explícito, inclusive quebra de linha.
+        for m in re.finditer(
+            r'\b(?:se\s+inscrever|inscricoes)\s+(?:no\s+)?periodo\s+de\s+(\d{1,2}\s+de\s+[a-z]+\s+de\s+\d{4})\s+a\s+(\d{1,2}\s+de\s+[a-z]+\s+de\s+\d{4})',
+            re.sub(r'\s+', ' ', fold(raw))
+        ):
+            start, end = map(parse_date_token, m.groups())
+            if start and end and start <= end:
+                dates.add(end)
+        if len(dates) == 1:
+            item['data_expiracao'] = next(iter(dates))
+            item['prazo_fonte_documental'] = retrieved
         return item
 
     def _request(self, url: str) -> requests.Response | None:
@@ -657,6 +695,9 @@ class ScraperService:
             'data_ultima_coleta': collected_at,
             'status': 'novo',
             'bloqueio_recuperacao_prazo': bool(item.get('bloqueio_recuperacao_prazo')),
+            'prazo_fonte_documental': str(item.get('prazo_fonte_documental') or ''),
+            'bloqueio_editorial_definitivo': bool(item.get('fapdf_fora_escopo')),
+            'revisao_humana_obrigatoria': bool(item.get('bloqueio_recuperacao_prazo')),
             'pronto_para_postagem': False,
             'motivo_bloqueio_postagem': '',
             'instagram_feed_publicado': False,
