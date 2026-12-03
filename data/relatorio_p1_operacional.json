@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-02T07:59:21.765829-03:00",
+  "gerado_em": "2026-12-03T12:08:34.182346-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
   "catalogo_total": 238,
@@ -18,16 +18,12 @@
   },
   "novos_links_visitados_nesta_execucao": 0,
   "ids_primeira_visita": [],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 2,
-  "ids_acesso_recuperado": [
-    "agencia_nacional_do_petroleo_gas_natural_e74b0376",
-    "fundacao_de_apoio_a_pesquisa_e_a_inovaca_ea0f0dc3"
-  ],
+  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
+  "ids_acesso_recuperado": [],
   "erros_de_acesso_ou_formato_atuais": 59,
   "fontes_sem_prazo_extraivel_atuais": 75,
   "fontes": {
     "ANP": {
-      "acesso_recuperado_na_execucao": 1,
       "elegiveis_para_visita": 1,
       "sem_prazo": 1,
       "sem_prazo_extraivel": 1,
@@ -131,7 +127,6 @@
       "visitados": 15
     },
     "FAPITEC": {
-      "acesso_recuperado_na_execucao": 1,
       "elegiveis_para_visita": 1,
       "sem_prazo": 1,
       "sem_prazo_extraivel": 1,
@@ -166,5 +161,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "9852ad07170dde453674278a9dd67efba09ecbe5e5af3c3ab0ffe42cdd357602"
+  "catalogo_sha256": "9e45a408d69f881c7fde83c400776720d1390b76b98166071152b46462715cbc"
 }
