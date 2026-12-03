@@ -1,42 +1,55 @@
 {
-  "generated_at": "2026-12-02T10:30:13.580670-03:00",
+  "generated_at": "2026-12-03T14:00:48.562215-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
-  "total_elegiveis_automaticamente": 0,
+  "total_elegiveis_automaticamente": 2,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-02T10:30:13.636947-03:00",
+    "gerado_em": "2026-12-03T14:33:45.427695-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
     "publicacoes_feed_hoje": 0,
     "carrossel_ja_publicado_hoje": false,
     "capacidade_restante_hoje": 10,
-    "total_ineditos": 0,
-    "previstos_no_horizonte": 0,
+    "total_ineditos": 2,
+    "previstos_no_horizonte": 2,
     "em_risco_antes_do_vencimento": 0,
     "itens_em_risco": [],
     "fora_do_horizonte": 0,
     "ids_fora_do_horizonte": [],
-    "previsoes": [],
+    "previsoes": [
+      {
+        "id": "fundacao_carlos_chagas_filho_de_amparo_a_b3d841c5",
+        "data_prevista": "2026-12-03",
+        "prazo": "2026-12-10",
+        "horario_publicacao_confirmado": false
+      },
+      {
+        "id": "instituto_serrapilheira_1a_chamada_publi_1eaac62c",
+        "data_prevista": "2026-12-03",
+        "prazo": "2027-01-08",
+        "horario_publicacao_confirmado": false
+      }
+    ],
     "alerta_gargalo": false,
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
   },
-  "total_registros_catalogo_distintos": 238,
+  "total_registros_catalogo_distintos": 239,
   "total_bloqueados_ou_sem_prazo": 209,
   "total_encerrados_monitorados": 5,
   "tipo_fila": "fila_2_ja_publicados",
-  "total_ja_publicados": 29,
-  "total_ineditos": 0,
+  "total_ja_publicados": 28,
+  "total_ineditos": 2,
   "itens": [
     {
       "posicao_fila": 1,
-      "id": "conselho_nacional_das_fundacoes_estaduai_f1f378cb",
-      "titulo": "Parceria Europeia FOREST lança sua primeira Chamada Transnacional Conjunta",
-      "fonte": "CONFAP",
-      "orgao": "Conselho Nacional das Fundações Estaduais de Amparo à Pesquisa",
-      "prazo": "2026-12-02",
+      "id": "fundacao_de_amparo_a_pesquisa_do_estado__89490f8a",
+      "titulo": "Auxílio à Pesquisa Jovens Pesquisadores para Pesquisadores Internacionais",
+      "fonte": "FAPESP",
+      "orgao": "Fundação de Amparo à Pesquisa do Estado de Sao Paulo",
+      "prazo": "2026-12-03",
       "status": "atualizado",
-      "score_editorial": 65,
-      "ultima_postagem": "2026-10-04T06:47:42.345764-03:00",
+      "score_editorial": 55,
+      "ultima_postagem": "2026-09-17T05:47:15.882668-03:00",
       "quantidade_postagens": 1,
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
@@ -44,43 +57,17 @@
       "urgencia_dias": 0,
       "risco_vencimento": "vence_hoje_horario_desconhecido",
       "prazo_com_horario": false,
-      "link": "https://forest-partnership.eu/wp-content/uploads/2026/10/FOREST_JC2026_National_Webinars.pdf",
-      "caption": "Oportunidade no radar: Parceria Europeia FOREST lança sua primeira Chamada Transnacional Conjunta\nÚltimo dia de inscrição.\n\nA oportunidade está aberta para pesquisadores e instituições de pesquisa na categoria pesquisa, com abertura registrada em 15/09/2026 e prazo final em 02/12/2026.\n\nInstituição: Conselho Nacional das Fundações Estaduais de Amparo à Pesquisa\nPúblico-alvo: Pesquisadores e instituições de pesquisa\nTipo: Pesquisa\nAbertura das inscrições: 15/09/2026\nPrazo final: 02/12/2026\n\nLink oficial do edital:\nhttps://forest-partnership.eu/wp-content/uploads/2026/10/FOREST_JC2026_National_Webinars.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Confap #Projetosdepesquisa #Chamadapublica #Pesquisadores #Instituicoesdepesquisa",
-      "card_header": "EDITAL CONFAP",
-      "card_title": "Parceria Europeia FOREST lança sua primeira Transnacional Conjunta",
-      "card_deadline": "ÚLTIMO DIA",
-      "card_summary": "Voltado a pesquisadores e instituições de pesquisa. Prazo final em 02/12/2026. Confira os critérios no edital.",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    },
-    {
-      "posicao_fila": 2,
-      "id": "fundacao_de_amparo_a_pesquisa_do_estado__89490f8a",
-      "titulo": "Auxílio à Pesquisa Jovens Pesquisadores para Pesquisadores Internacionais",
-      "fonte": "FAPESP",
-      "orgao": "Fundação de Amparo à Pesquisa do Estado de Sao Paulo",
-      "prazo": "2026-12-03",
-      "status": "atualizado",
-      "score_editorial": 90,
-      "ultima_postagem": "2026-09-17T05:47:15.882668-03:00",
-      "quantidade_postagens": 1,
-      "instagram_feed_publicado": true,
-      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
-      "repostagem_bloqueada": true,
-      "urgencia_dias": 1,
-      "risco_vencimento": "vence_amanha",
-      "prazo_com_horario": false,
       "link": "https://fapesp.br/18389",
-      "caption": "Oportunidade no radar: Auxílio à Pesquisa Jovens Pesquisadores para Pesquisadores Internacionais\nPrazo encerra amanhã.\n\nÁreas: consultar chamada.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Empresas inovadoras, startups e pesquisadores\nTipo: Inovacao\nAbertura das inscrições: 01/04/2025\nPrazo final: 03/12/2026\n\nLink oficial do edital:\nhttps://fapesp.br/18389\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Chamadapublica #Inovacao #Empreendedorismo",
+      "caption": "Oportunidade no radar: Auxílio à Pesquisa Jovens Pesquisadores para Pesquisadores Internacionais\nÚltimo dia de inscrição.\n\nÁreas: consultar chamada.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Empresas inovadoras, startups e pesquisadores\nTipo: Inovacao\nAbertura das inscrições: 01/04/2025\nPrazo final: 03/12/2026\n\nLink oficial do edital:\nhttps://fapesp.br/18389\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Chamadapublica #Inovacao #Empreendedorismo",
       "card_header": "EDITAL FAPESP",
       "card_title": "Auxílio à Pesquisa Jovens Pesquisadores para Pesquisadores Internacionais",
-      "card_deadline": "PRAZO: AMANHÃ",
+      "card_deadline": "ÚLTIMO DIA",
       "card_summary": "Áreas: consultar chamada.",
       "card_handle": "@editais.pesquisa",
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 3,
+      "posicao_fila": 2,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__09bd0d35",
       "titulo": "Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação",
       "fonte": "FAPESP",
@@ -93,20 +80,20 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 2,
-      "risco_vencimento": "prazo_futuro_sem_horario",
+      "urgencia_dias": 1,
+      "risco_vencimento": "vence_amanha",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18456",
-      "caption": "Oportunidade no radar: Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação\nPrazo encerra em 2 dias.\n\nÁrea: interdisciplinaridade entre Ciências Naturais e Sociais.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Empresas inovadoras, startups e pesquisadores\nTipo: Inovacao\nAbertura das inscrições: 26/10/2026\nPrazo final: 04/12/2026\n\nLink oficial do edital:\nhttps://fapesp.br/18456\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Chamadapublica #Inovacao #Empreendedorismo",
+      "caption": "Oportunidade no radar: Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação\nPrazo encerra amanhã.\n\nÁrea: interdisciplinaridade entre Ciências Naturais e Sociais.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Empresas inovadoras, startups e pesquisadores\nTipo: Inovacao\nAbertura das inscrições: 26/10/2026\nPrazo final: 04/12/2026\n\nLink oficial do edital:\nhttps://fapesp.br/18456\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Chamadapublica #Inovacao #Empreendedorismo",
       "card_header": "EDITAL FAPESP",
       "card_title": "Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação",
-      "card_deadline": "PRAZO: 04/12",
+      "card_deadline": "PRAZO: AMANHÃ",
       "card_summary": "Área: interdisciplinaridade entre Ciências Naturais e Sociais.",
       "card_handle": "@editais.pesquisa",
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 4,
+      "posicao_fila": 3,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__feaa58d3",
       "titulo": "Chamada de Propostas – Programa Desafios da Amazônia",
       "fonte": "FAPESP",
@@ -119,11 +106,11 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 6,
+      "urgencia_dias": 5,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18249",
-      "caption": "Oportunidade no radar: Chamada de Propostas – Programa Desafios da Amazônia\nPrazo encerra em 6 dias.\n\nÁrea: Sociobioeconomia.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Pesquisadores, grupos de pesquisa e instituições cientificas\nTipo: Bolsa\nAbertura das inscrições: 21/07/2026\nPrazo final: 08/12/2026\n\nLink oficial do edital:\nhttps://fapesp.br/18249\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Bolsapesquisa #Chamadapublica #Pesquisadores",
+      "caption": "Oportunidade no radar: Chamada de Propostas – Programa Desafios da Amazônia\nPrazo encerra em 5 dias.\n\nÁrea: Sociobioeconomia.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Pesquisadores, grupos de pesquisa e instituições cientificas\nTipo: Bolsa\nAbertura das inscrições: 21/07/2026\nPrazo final: 08/12/2026\n\nLink oficial do edital:\nhttps://fapesp.br/18249\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Bolsapesquisa #Chamadapublica #Pesquisadores",
       "card_header": "EDITAL FAPESP",
       "card_title": "Chamada de Propostas – Programa Desafios da Amazônia",
       "card_deadline": "PRAZO: 08/12",
@@ -132,7 +119,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 5,
+      "posicao_fila": 4,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__9ae53a59",
       "titulo": "PIPE Jornada Tecnológica Indústria do Futuro – Fase 1",
       "fonte": "FAPESP",
@@ -145,11 +132,11 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 7,
+      "urgencia_dias": 6,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18349",
-      "caption": "Oportunidade no radar: PIPE Jornada Tecnológica Indústria do Futuro – Fase 1\nPrazo encerra em 7 dias.\n\nÁrea: inovação.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Empresas inovadoras, startups e pesquisadores\nTipo: Inovacao\nAbertura das inscrições: 08/09/2026\nPrazo final: 09/12/2026\n\nLink oficial do edital:\nhttps://fapesp.br/18349\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Inovacao #Empreendedorismo #Pesquisadores",
+      "caption": "Oportunidade no radar: PIPE Jornada Tecnológica Indústria do Futuro – Fase 1\nPrazo encerra em 6 dias.\n\nÁrea: inovação.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Empresas inovadoras, startups e pesquisadores\nTipo: Inovacao\nAbertura das inscrições: 08/09/2026\nPrazo final: 09/12/2026\n\nLink oficial do edital:\nhttps://fapesp.br/18349\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Inovacao #Empreendedorismo #Pesquisadores",
       "card_header": "EDITAL FAPESP",
       "card_title": "PIPE Jornada Tecnológica Indústria do Futuro – Fase 1",
       "card_deadline": "PRAZO: 09/12",
@@ -158,7 +145,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 6,
+      "posicao_fila": 5,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__9d78ff4b",
       "titulo": "Chamada de Propostas Bolsa Estágio de Pesquisa no Exterior (BEPE) Iniciação Científica",
       "fonte": "FAPESP",
@@ -171,7 +158,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 9,
+      "urgencia_dias": 8,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18416",
@@ -184,7 +171,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 7,
+      "posicao_fila": 6,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__fdfeed1c",
       "titulo": "Chamada de Propostas Bolsa Estágio de Pesquisa no Exterior (BEPE) Mestrado",
       "fonte": "FAPESP",
@@ -197,7 +184,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 9,
+      "urgencia_dias": 8,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18417",
@@ -210,7 +197,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 8,
+      "posicao_fila": 7,
       "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_3b688abf",
       "titulo": "Governo da Paraíba abre inscrições para a 3ª edição do Game Dev Quest",
       "fonte": "FAPESQ",
@@ -223,7 +210,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 16,
+      "urgencia_dias": 15,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesq.rpp.br/noticias/governo-da-paraiba-abre-inscricoes-para-a-3a-edicao-do-game-dev-quest",
@@ -236,7 +223,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 9,
+      "posicao_fila": 8,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__72a7bbef",
       "titulo": "EDITAL Nº 007/2026 – PROGRAMA DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO REGIONAL DO PIAUÍ (PDCTR-PI)",
       "fonte": "FAPEPI",
@@ -249,7 +236,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 19,
+      "urgencia_dias": 18,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.fapepi.pi.gov.br/wp-content/uploads/2026/06/EDITAL-007-2026.pdf",
@@ -262,7 +249,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 10,
+      "posicao_fila": 9,
       "id": "fundacao_carlos_chagas_filho_de_amparo_a_0f43357d",
       "titulo": "Edital FAPERJ Nº 35/2026 – Programa de Atração de Grupos de Pesquisa do Cone Sul",
       "fonte": "FAPERJ",
@@ -275,7 +262,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 19,
+      "urgencia_dias": 18,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul.pdf",
@@ -288,7 +275,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 11,
+      "posicao_fila": 10,
       "id": "fundacao_de_apoio_ao_desenvolvimento_do__9e4e6a8b",
       "titulo": "PROGRAMA CENTELHA MS",
       "fonte": "FUNDECT",
@@ -301,7 +288,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 28,
+      "urgencia_dias": 27,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/03/Programa-Centelha-3-MS.pdf",
@@ -314,7 +301,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 12,
+      "posicao_fila": 11,
       "id": "fundacao_de_amparo_a_pesquisa_do_acre_ed_d2203dce",
       "titulo": "EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025",
       "fonte": "FAPAC",
@@ -327,7 +314,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 29,
+      "urgencia_dias": 28,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapac.ac.gov.br/wp-content/uploads/2025/05/EDITAL.pdf",
@@ -340,7 +327,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 13,
+      "posicao_fila": 12,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__562385ad",
       "titulo": "Portaria FAPEMIG PRE nº 010/2023 - Credenciamento ao Programa de Capacitação de Recursos Humanos (PCRH)",
       "fonte": "FAPEMIG",
@@ -353,7 +340,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 29,
+      "urgencia_dias": 28,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://api.site.fapemig.br/wp-content/uploads/10671_PORTARIA-PRE-N°-0102023.pdf",
@@ -366,7 +353,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 14,
+      "posicao_fila": 13,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__8fa9c825",
       "titulo": "Edital Comunicar Ciência – 2026",
       "fonte": "FAPESP",
@@ -379,7 +366,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 35,
+      "urgencia_dias": 34,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18498",
@@ -392,7 +379,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 15,
+      "posicao_fila": 14,
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_e3276423",
       "titulo": "35/2026 -",
       "fonte": "FACEPE",
@@ -405,7 +392,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 40,
+      "urgencia_dias": 39,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_35_2026_PBPG_2027.1.pdf",
@@ -418,7 +405,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 16,
+      "posicao_fila": 15,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__9a978eb6",
       "titulo": "PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1",
       "fonte": "FAPESP",
@@ -431,7 +418,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 42,
+      "urgencia_dias": 41,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18434",
@@ -444,7 +431,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 17,
+      "posicao_fila": 16,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__87ba0e73",
       "titulo": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
       "fonte": "FAPESP",
@@ -457,7 +444,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 55,
+      "urgencia_dias": 54,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18515",
@@ -470,7 +457,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 18,
+      "posicao_fila": 17,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_4e806dfe",
       "titulo": "Chamada Interna nº 03 para Projetos de Alto Impacto em Descarbonização e Circularidade nos Setores de Aço e Cimento – GIZ/IKI",
       "fonte": "EMBRAPII",
@@ -483,7 +470,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 58,
+      "urgencia_dias": 57,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://embrapii.org.br/chamadas-publicas/chamada-interna-no-03-para-projetos-de-alto-impacto-em-descarbonizacao-do-setor-de-aco-e-cimento-giz/",
@@ -496,7 +483,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 19,
+      "posicao_fila": 18,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__ee23fe8c",
       "titulo": "Chamada Pesquisa e Desenvolvimento de Plataformas Digitais Baseadas em Software Livre e Protocolos Abertos",
       "fonte": "FAPESP",
@@ -509,7 +496,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 82,
+      "urgencia_dias": 81,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18444",
@@ -522,7 +509,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 20,
+      "posicao_fila": 19,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__c286716f",
       "titulo": "SPRINT 2026",
       "fonte": "FAPESP",
@@ -535,7 +522,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 82,
+      "urgencia_dias": 81,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18407",
@@ -548,7 +535,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 21,
+      "posicao_fila": 20,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__89a27b18",
       "titulo": "Edital do Programa FICA-SP (Fixação e Incentivo à Carreira Acadêmica em São Paulo)",
       "fonte": "FAPESP",
@@ -561,7 +548,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 86,
+      "urgencia_dias": 85,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18238",
@@ -574,7 +561,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 22,
+      "posicao_fila": 21,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__aff197c3",
       "titulo": "Chamada de Propostas FAPESP e Instituto Pasteur de Montevideo 2026",
       "fonte": "FAPESP",
@@ -587,7 +574,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 92,
+      "urgencia_dias": 91,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18455",
@@ -600,7 +587,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 23,
+      "posicao_fila": 22,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__0ad58335",
       "titulo": "DIRETRIZES ESPECÍFICAS DA FAPEAM - CHAMADA TRANSNACIONAL CONJUNTA TRAJETÓRIAS PARA AS FLORESTAS: CONSTRUINDO CONHECIMENTO E SOLUÇÕES PARA FLORESTAS RESILIENTES E UM FUTURO SUSTENTÁVEL DE BASE FLORESTAL - “CHAMADA FOREST 2026”",
       "fonte": "FAPEAM",
@@ -613,7 +600,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 182,
+      "urgencia_dias": 181,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.fapeam.am.gov.br/wp-content/uploads/2026/10/Chamada-FOREST-2026-Resolucao-CD-038-2026-Proc.-2780-2026-03.pdf",
@@ -626,7 +613,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 24,
+      "posicao_fila": 23,
       "id": "fundacao_de_amparo_a_pesquisa_e_inovacao_77bc2ae8",
       "titulo": "EDITAL SUPLEMENTAR FAPESC N.º 66/2025 PROGRAMA HORIZONTE EUROPA (2026–2027)",
       "fonte": "FAPESC",
@@ -639,7 +626,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 210,
+      "urgencia_dias": 209,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesc.sc.gov.br/wp-content/uploads/2025/11/documento_do_processo_materializado-3.pdf",
@@ -652,7 +639,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 25,
+      "posicao_fila": 24,
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_77a2b77d",
       "titulo": "10/2026 -",
       "fonte": "FACEPE",
@@ -665,7 +652,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 394,
+      "urgencia_dias": 393,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_Catedras__FACEPE.pdf",
@@ -678,7 +665,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 26,
+      "posicao_fila": 25,
       "id": "fundacao_de_amparo_a_pesquisa_e_inovacao_8e9b374d",
       "titulo": "EDITAL SUPLEMENTAR DE SUBVENÇÃO ECONÔMICA FAPESC N.º 65/2025 PROGRAMA HORIZONTE EUROPA (2026–2027)",
       "fonte": "FAPESC",
@@ -691,7 +678,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 576,
+      "urgencia_dias": 575,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesc.sc.gov.br/wp-content/uploads/2025/11/Edital-65_2025-Horizonte-Europa-assinado.pdf",
@@ -704,7 +691,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 27,
+      "posicao_fila": 26,
       "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_271e831e",
       "titulo": "Fapern lança edital para vaga remanescente com atuação em Mossoró",
       "fonte": "FAPERN",
@@ -717,7 +704,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 699,
+      "urgencia_dias": 698,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.fapern.rn.gov.br/materia/fapern-lanca-edital-para-vaga-remanescente-com-atuacao-em-mossoro/",
@@ -730,7 +717,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 28,
+      "posicao_fila": 27,
       "id": "instituto_de_pesquisa_economica_aplicada_b39f146d",
       "titulo": "Processo Seletivo Simplificado PROCIN 002/2026 -",
       "fonte": "IPEA",
@@ -756,7 +743,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 29,
+      "posicao_fila": 28,
       "id": "instituto_de_pesquisa_economica_aplicada_8f2f8b18",
       "titulo": "Processo Seletivo Simplificado PROCIN 003/2026 -",
       "fonte": "IPEA",
