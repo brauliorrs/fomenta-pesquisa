@@ -211,6 +211,8 @@ class ScraperService:
         return False
 
     def _enrich_item(self, item: dict[str, Any], collected_at: str) -> dict[str, Any]:
+        if item.get('fonte') == 'FAPDF' and item.get('fapdf_retificacao_pendente'):
+            return item
         link = self.normalize_service.clean_url(item.get('link'))
         if not link:
             return item
@@ -654,6 +656,7 @@ class ScraperService:
             'data_expiracao': self.normalize_service.normalize_date(item.get('data_expiracao')),
             'data_ultima_coleta': collected_at,
             'status': 'novo',
+            'bloqueio_recuperacao_prazo': bool(item.get('bloqueio_recuperacao_prazo')),
             'pronto_para_postagem': False,
             'motivo_bloqueio_postagem': '',
             'instagram_feed_publicado': False,
