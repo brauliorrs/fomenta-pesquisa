@@ -38,6 +38,42 @@ EXPECTED = {
 }
 
 
+def diagnose_tecnova(source, html, parsed_rows):
+    """Show only public page evidence; do not change collection rules."""
+    soup = source.soup(html)
+    panels = []
+    for button in soup.select('button.panel-header'):
+        title_node = button.select_one('.panel-title')
+        title = source._clean_text((title_node or button).get_text(' ', strip=True))
+        collapse = button.find_next_sibling('div')
+        body = (collapse.select_one('.panel-body') or collapse) if collapse is not None else None
+        if 'tecnova' not in fold(title) and not (
+            body is not None and 'tecnova' in fold(body.get_text(' ', strip=True))
+        ):
+            continue
+        panels.append({
+            'titulo': title,
+            'corresponde_titulo': 'tecnova iii' in fold(title),
+            'exclusoes_titulo': [hint for hint in source.EXCLUDE_HINTS if hint in title.lower()],
+            'tem_corpo': body is not None,
+            'documento_selecionado': source._extract_primary_link(body) if body is not None else None,
+            'links': [{'rotulo': a.get_text(' ',strip=True)[:250],
+                       'href': a.get('href','')[:500]}
+                      for a in body.select('a[href]')[:35]] if body is not None else [],
+        })
+    matching_links = [
+        {'rotulo': a.get_text(' ',strip=True)[:250], 'href': a.get('href','')[:500]}
+        for a in soup.select('a[href]')
+        if 'tecnova' in fold(a.get_text(' ',strip=True) + ' ' + a.get('href',''))
+    ][:35]
+    return {
+        'tecnova_no_texto_html': 'tecnova' in fold(soup.get_text(' ',strip=True)),
+        'paineis_encontrados': panels,
+        'links_encontrados': matching_links,
+        'titulos_extraidos': [row.get('titulo','') for row in parsed_rows],
+    }
+
+
 def main():
     logging.basicConfig(level=logging.INFO)
     catalog = ROOT / 'data/editais.json'
@@ -77,6 +113,7 @@ def main():
         report['html_sha256'] = hashlib.sha256(response.content).hexdigest()
         rows = source.parse(response.text)
         report['descobertos'] = len(rows)
+        report['diagnostico_tecnova'] = diagnose_tecnova(source, response.text, rows)
         service = ScraperService(logging.getLogger('fapdf-local'),
                                  NormalizeService(), RenderService())
         for key, expected in EXPECTED.items():
