@@ -36,7 +36,7 @@ class FAPDFSource(BaseSource):
                 continue
 
             body = collapse.select_one('.panel-body') or collapse
-            primary_link = self._extract_primary_link(body)
+            primary_link = self._extract_primary_link(body, title)
             if not primary_link or primary_link in seen:
                 continue
 
@@ -75,8 +75,11 @@ class FAPDFSource(BaseSource):
 
         return items
 
-    def _extract_primary_link(self, body: BeautifulSoup) -> str | None:
+    def _extract_primary_link(self, body: BeautifulSoup, title: str = '') -> str | None:
         candidates = {}
+        panel_title = ' '.join(fold(title).split())
+        number_pattern = r'\b(?:edital|chamada)(?:\s+publica)?(?:\s+fapdf)?\s*(?:n[º°o.]?\s*)?(\d{1,3})\s*[/_-]\s*(20\d{2})\b'
+        panel_number = re.search(number_pattern, panel_title)
         for anchor in body.select('a[href]'):
             full_href = urljoin(self.config.site_oficial, anchor.get('href', ''))
             parts = urlsplit(full_href)
@@ -92,7 +95,19 @@ class FAPDFSource(BaseSource):
                 continue
             if not (parts.path.lower().endswith('.pdf') or parts.path.startswith('/documents/d/fap/')):
                 continue
-            candidates[full_href] = 2 if re.search(r'\b(?:edital|chamada)\b', label) else 1
+            # A indicação "1ª chamada" também ocorre em listas posteriores.
+            # Preferir título integral e identificação formal número/ano
+            # antes do sinal genérico "chamada".
+            normalized_label = ' '.join(label.split())
+            document_number = re.search(number_pattern, normalized_label)
+            score = 2 if re.search(r'\b(?:edital|chamada)\b', label) else 1
+            if panel_number and document_number:
+                if (int(panel_number[1]), panel_number[2]) != (int(document_number[1]), document_number[2]):
+                    continue
+                score += 4
+            if panel_title and normalized_label == panel_title:
+                score += 8
+            candidates[full_href] = max(candidates.get(full_href, 0), score)
         best = max(candidates.values(), default=0)
         selected = [url for url, score in candidates.items() if score == best]
         return selected[0] if len(selected) == 1 else None
