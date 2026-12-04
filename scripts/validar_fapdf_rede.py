@@ -56,7 +56,7 @@ def diagnose_tecnova(source, html, parsed_rows):
             'corresponde_titulo': 'tecnova iii' in fold(title),
             'exclusoes_titulo': [hint for hint in source.EXCLUDE_HINTS if hint in title.lower()],
             'tem_corpo': body is not None,
-            'documento_selecionado': source._extract_primary_link(body) if body is not None else None,
+            'documento_selecionado': source._extract_primary_link(body, title) if body is not None else None,
             'links': [{'rotulo': a.get_text(' ',strip=True)[:250],
                        'href': a.get('href','')[:500]}
                       for a in body.select('a[href]')[:35]] if body is not None else [],
