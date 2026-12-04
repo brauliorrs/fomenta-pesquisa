@@ -8,6 +8,10 @@ on:
       - 'tests/test_source_expansion.py'
       - 'tests/test_publication_queue.py'
       - 'tests/test_deadline_evidence.py'
+      - 'tests/test_regional_collection.py'
+      - 'scripts/validar_fapdf_regional.py'
+      - 'api/fapdf.py'
+      - 'vercel.json'
       - 'tests/test_stage2_inventory.py'
       - 'tests/test_published_editorial_guard.py'
       - 'data/decisoes_editoriais_publicados.json'
@@ -33,6 +37,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_source_expansion.py' -v
           python -m unittest discover -s tests -p 'test_publication_queue.py' -v
           python -m unittest discover -s tests -p 'test_deadline_evidence.py' -v
+          python -m unittest discover -s tests -p 'test_regional_collection.py' -v
           python -m unittest discover -s tests -p 'test_stage2_inventory.py' -v
           python -m unittest discover -s tests -p 'test_published_editorial_guard.py' -v
 
@@ -117,3 +122,11 @@ jobs:
               assert hashlib.sha256(catalog.read_bytes()).hexdigest()==before
           assert len(results)==6 and all(x['ok'] for x in results.values()),'Recuperacao real 6/6 nao comprovada'
           PY
+
+      - name: FAPDF — transferencia regional autenticada (somente leitura)
+        if: ${{ github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/infra/coleta-br-fapdf' }}
+        timeout-minutes: 4
+        env:
+          FOMENTA_BR_VERCEL_BYPASS: ${{ secrets.FOMENTA_BR_VERCEL_BYPASS }}
+        run: |
+          python -m scripts.validar_fapdf_regional
