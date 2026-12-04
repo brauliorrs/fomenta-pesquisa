@@ -54,3 +54,66 @@ jobs:
           assert result.get('link','').startswith('https://fapesp.br/18389'), 'Documento primario nao localizado'
           assert result.get('data_expiracao') == '2026-12-03', 'Prazo retificado nao recuperado'
           PY
+
+      - name: FAPDF — recuperacao real dos seis registros (somente leitura)
+        if: ${{ github.head_ref == 'fix/fapdf-documentos-prazos' }}
+        timeout-minutes: 6
+        run: |
+          python - <<'PY'
+          import json, logging, hashlib
+          from pathlib import Path
+          from concurrent.futures import ThreadPoolExecutor
+          from src.models import SourceConfig
+          from src.sources.fapdf import FAPDFSource
+          from src.services.scraper_service import ScraperService
+          from src.services.normalize_service import NormalizeService
+          from src.services.render_service import RenderService
+          from src.services.deadline_evidence import fold
+          from src.services.opportunity_guard import opportunity_gate
+          from src.services.dedup_service import DedupService
+          logging.basicConfig(level=logging.INFO)
+          catalog=Path('data/editais.json')
+          before=hashlib.sha256(catalog.read_bytes()).hexdigest()
+          previous=json.loads(catalog.read_text(encoding='utf-8-sig'))
+          cfg=SourceConfig(**next(x for x in json.loads(Path('data/fontes.json').read_text(encoding='utf-8-sig')) if x['sigla']=='FAPDF'))
+          src=FAPDFSource(cfg,timeout=12)
+          expected={'participa':'2026-09-18','movimenta':'2026-04-20',
+                    'chamamento publico de servidores':'2026-12-31',
+                    'start bsb':'2026-09-03','tecnova iii':'2026-07-10','profix':'2026-11-23'}
+          results={}
+          try:
+              rows=src.parse(src.fetch())
+              print('Registros descobertos no portal:',len(rows),flush=True)
+              service=ScraperService(logging.getLogger('fapdf-live'),NormalizeService(),RenderService())
+              selected=[]
+              for key, expected_date in expected.items():
+                  found=[x for x in rows if key in fold(x['titulo'])]
+                  if len(found)!=1:
+                      results[key]={'encontrados':len(found),'ok':False}
+                  else:
+                      selected.append((key,expected_date,found[0]))
+              def check(entry):
+                  key,expected_date,row=entry
+                  row=service._enrich_item(row,'2026-12-03T12:00:00-03:00')
+                  edital=service._to_edital(row,'2026-12-03T12:00:00-03:00')
+                  old=[x for x in previous if x.get('fonte')=='FAPDF' and key in fold(x.get('titulo',''))]
+                  dedup=DedupService()
+                  merged,_=dedup.merge(dedup.index_existing(old),[edital])
+                  gate=opportunity_gate(edital.to_dict())[0]
+                  ok=(row.get('fapdf_documento_lido') and edital.data_expiracao==expected_date
+                      and edital.bloqueio_recuperacao_prazo and not gate
+                      and len(old)==1 and len(merged)==1 and merged[0].bloqueio_recuperacao_prazo
+                      and (key!='chamamento publico de servidores' or merged[0].bloqueio_editorial_definitivo))
+                  return key,{'documento':edital.link,'prazo':edital.data_expiracao,'esperado':expected_date,
+                              'erro':row.get('fapdf_erro_documental'),'revisao':row.get('fapdf_revisao_documental'),
+                              'hold':edital.bloqueio_recuperacao_prazo,'gate':gate,
+                              'registros_apos_merge':len(merged),'ok':bool(ok)}
+              with ThreadPoolExecutor(max_workers=2) as pool:
+                  for key,result in pool.map(check,selected):
+                      results[key]=result
+          finally:
+              print(json.dumps(results,ensure_ascii=False,indent=2),flush=True)
+              print('Recuperados:',sum(bool(x.get('ok')) for x in results.values()),'/6',flush=True)
+              assert hashlib.sha256(catalog.read_bytes()).hexdigest()==before
+          assert len(results)==6 and all(x['ok'] for x in results.values()),'Recuperacao real 6/6 nao comprovada'
+          PY
