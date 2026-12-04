@@ -35679,3 +35679,53 @@ requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://rond
 2026-12-03 17:35:32,731 [INFO] Tentativas de publicacao apos sync: 2
 2026-12-03 17:35:32,731 [INFO] Publicacoes concluidas apos sync: 2
 2026-12-03 17:35:32,731 [INFO] Novos editais publicados no feed hoje: 2/10.
+2026-12-04 13:45:09,918 [INFO] Inicio da execucao
+2026-12-04 13:45:14,849 [INFO] Fonte ANP retornou 1 itens
+2026-12-04 13:45:21,148 [INFO] Fonte CNPQ retornou 0 itens
+2026-12-04 13:45:22,037 [INFO] Fonte CAPES retornou 0 itens
+2026-12-04 13:45:25,129 [INFO] Fonte CONFAP retornou 8 itens
+2026-12-04 13:46:03,395 [INFO] Fonte IPEA retornou 10 itens
+2026-12-04 13:46:27,449 [INFO] Fonte FIOCRUZ retornou 7 itens
+2026-12-04 13:48:16,593 [INFO] Fonte EMBRAPA retornou 0 itens
+2026-12-04 13:48:26,490 [INFO] Fonte EMBRAPII retornou 11 itens
+2026-12-04 13:48:33,571 [INFO] Fonte FUNDECI retornou 0 itens
+2026-12-04 13:48:35,136 [INFO] Fonte BASA retornou 0 itens
+2026-12-04 13:48:36,451 [INFO] Fonte BNDES retornou 8 itens
+2026-12-04 13:48:52,613 [INFO] Fonte FINEP retornou 0 itens
+2026-12-04 13:48:53,629 [INFO] Fonte DECIT retornou 0 itens
+2026-12-04 13:48:55,279 [INFO] Fonte FAPESP retornou 12 itens
+2026-12-04 13:49:28,018 [INFO] Fonte FAPERJ retornou 31 itens
+2026-12-04 13:49:44,937 [INFO] Fonte FACEPE retornou 0 itens
+2026-12-04 13:49:47,220 [INFO] Fonte FAPAC retornou 28 itens
+2026-12-04 13:51:17,933 [INFO] Fonte FAPEAL retornou 15 itens
+2026-12-04 13:51:40,851 [INFO] Fonte FAPEPI retornou 0 itens
+2026-12-04 13:51:53,182 [INFO] Fonte FAPES retornou 0 itens
+2026-12-04 13:52:56,763 [INFO] Fonte FAPEG retornou 1 itens
+2026-12-04 13:53:02,371 [INFO] Fonte FAPEMA retornou 0 itens
+2026-12-04 13:53:04,856 [INFO] Fonte FAPEMAT retornou 0 itens
+2026-12-04 13:53:13,685 [INFO] Fonte FUNDECT retornou 1 itens
+2026-12-04 13:58:48,371 [INFO] Fonte FAPESPA retornou 21 itens
+2026-12-04 14:05:16,689 [INFO] Fonte FAPESQ retornou 0 itens
+2026-12-04 14:05:31,887 [INFO] Fonte FAPESB retornou 0 itens
+2026-12-04 14:05:33,223 [INFO] Fonte FUNCAP retornou 0 itens
+2026-12-04 14:07:12,132 [INFO] Fonte FAPEAM retornou 0 itens
+2026-12-04 14:07:19,515 [INFO] Fonte FAPEAP retornou 0 itens
+2026-12-04 14:08:55,021 [INFO] Fonte FAPDF retornou 0 itens
+2026-12-04 14:09:00,228 [INFO] Fonte FAPEMIG retornou 0 itens
+2026-12-04 14:09:03,132 [INFO] Fonte FAPPR retornou 3 itens
+2026-12-04 14:09:18,533 [INFO] Fonte FAPERGS retornou 0 itens
+2026-12-04 14:12:27,663 [INFO] Fonte FAPERN retornou 0 itens
+2026-12-04 14:12:29,296 [INFO] Fonte FAPERO retornou 0 itens
+2026-12-04 14:14:04,884 [INFO] Fonte FAPITEC retornou 0 itens
+2026-12-04 14:18:41,818 [INFO] Fonte FAPT retornou 0 itens
+2026-12-04 14:18:45,798 [INFO] Fonte FAPESC retornou 3 itens
+2026-12-04 14:18:57,890 [INFO] Fonte SERRAPILHEIRA retornou 17 itens
+2026-12-04 14:19:19,094 [INFO] Prazos recuperados documentalmente (sob HOLD): {'documentados': 3, 'aplicados': 2, 'links_divergentes': 0, 'invalidos': 0}
+2026-12-04 14:19:40,734 [INFO] Publicacao adiada para etapa posterior ao sync dos assets publicos.
+2026-12-04 14:19:40,752 [INFO] Total coletado: 104
+2026-12-04 14:19:40,752 [INFO] Novos: 2 | Prorrogados: 0 | Atualizados: 102 | Mantidos: 0 | Deduplicados por chave: 42
+2026-12-04 14:19:40,752 [INFO] Repostados/Publicados: 0
+2026-12-04 14:19:40,752 [INFO] Bloqueados para postagem: 0
+2026-12-04 14:19:40,752 [INFO] Expirados removidos da base: 2
+2026-12-04 14:19:40,752 [INFO] Erros por fonte: 0
+2026-12-04 14:19:40,752 [INFO] Fim da execucao

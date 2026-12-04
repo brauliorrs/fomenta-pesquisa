@@ -1,21 +1,28 @@
 {
-  "generated_at": "2026-12-03T14:34:50.961182-03:00",
+  "generated_at": "2026-12-04T10:45:09.918832-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
-  "total_elegiveis_automaticamente": 0,
+  "total_elegiveis_automaticamente": 1,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-03T14:35:32.651235-03:00",
+    "gerado_em": "2026-12-04T11:19:40.690241-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
-    "publicacoes_feed_hoje": 2,
-    "carrossel_ja_publicado_hoje": true,
-    "capacidade_restante_hoje": 0,
-    "total_ineditos": 0,
-    "previstos_no_horizonte": 0,
+    "publicacoes_feed_hoje": 0,
+    "carrossel_ja_publicado_hoje": false,
+    "capacidade_restante_hoje": 10,
+    "total_ineditos": 1,
+    "previstos_no_horizonte": 1,
     "em_risco_antes_do_vencimento": 0,
     "itens_em_risco": [],
     "fora_do_horizonte": 0,
     "ids_fora_do_horizonte": [],
-    "previsoes": [],
+    "previsoes": [
+      {
+        "id": "empresa_brasileira_de_pesquisa_e_inovaca_8e0100f8",
+        "data_prevista": "2026-12-04",
+        "prazo": "2027-01-22",
+        "horario_publicacao_confirmado": false
+      }
+    ],
     "alerta_gargalo": false,
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
@@ -24,8 +31,35 @@
   "total_bloqueados_ou_sem_prazo": 209,
   "total_encerrados_monitorados": 5,
   "tipo_fila": "fila_1_ineditos",
-  "total_prontos": 0,
-  "total_ineditos": 0,
-  "total_ja_publicados": 30,
-  "itens": []
+  "total_prontos": 1,
+  "total_ineditos": 1,
+  "total_ja_publicados": 29,
+  "itens": [
+    {
+      "posicao_fila": 1,
+      "id": "empresa_brasileira_de_pesquisa_e_inovaca_8e0100f8",
+      "titulo": "Chamada Pública de Unidades Embrapii nº 01/2026",
+      "fonte": "EMBRAPII",
+      "orgao": "Empresa Brasileira de Pesquisa e Inovacao Industrial",
+      "prazo": "2027-01-22",
+      "status": "novo",
+      "score_editorial": 100,
+      "ultima_postagem": null,
+      "quantidade_postagens": 0,
+      "instagram_feed_publicado": false,
+      "validacao_inscricoes": "triagem_automatica_sem_homologacao_do_prazo_oficial",
+      "repostagem_bloqueada": false,
+      "urgencia_dias": 49,
+      "risco_vencimento": "prazo_futuro_sem_horario",
+      "prazo_com_horario": false,
+      "link": "https://embrapii.org.br/chamadas-publicas/chamada-publica-de-unidades-embrapii-no-01-2026/",
+      "caption": "Oportunidade no radar: Chamada Pública de Unidades Embrapii nº 01/2026\n\nA Embrapii (Empresa Brasileira de Pesquisa e Inovação Industrial), em parceria com o Ministério da Educação – MEC, torna público o processo de seleção para credenciamento de Unidades EMBRAPII em Institutos Federais de Educação, Ciência e Tecnologia.\n\nInstituição: Empresa Brasileira de Pesquisa e Inovacao Industrial\nPúblico-alvo: Empresas, ICTs e grupos de pesquisa\nTipo: Inovacao\nAbertura das inscrições: 03/12/2026\nPrazo final: 22/01/2027\n\nLink oficial do edital:\nhttps://embrapii.org.br/chamadas-publicas/chamada-publica-de-unidades-embrapii-no-01-2026/\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Embrapii #Projetosdepesquisa #Selecao #Chamadapublica #Inovacao",
+      "card_header": "EDITAL EMBRAPII",
+      "card_title": "Chamada Pública de Unidades Embrapii nº 01/2026",
+      "card_deadline": "PRAZO: 22/01",
+      "card_summary": "Voltado a empresas, ICTs e grupos de pesquisa. Prazo final em 22/01/2027. Confira os critérios no edital.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    }
+  ]
 }
