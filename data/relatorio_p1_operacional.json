@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-03T12:08:34.182346-03:00",
+  "gerado_em": "2026-12-04T17:59:24.766038-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
-  "catalogo_total": 238,
+  "catalogo_total": 239,
   "sem_prazo": 205,
   "elegiveis_para_visita": 185,
   "visitados_elegiveis": 184,
@@ -16,12 +16,17 @@
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
-  "novos_links_visitados_nesta_execucao": 0,
-  "ids_primeira_visita": [],
+  "novos_links_visitados_nesta_execucao": 4,
+  "ids_primeira_visita": [
+    "conselho_nacional_das_fundacoes_estaduai_10593658",
+    "conselho_nacional_das_fundacoes_estaduai_7c332e0e",
+    "conselho_nacional_das_fundacoes_estaduai_8c3b0b92",
+    "conselho_nacional_das_fundacoes_estaduai_db324d9b"
+  ],
   "falhas_de_acesso_recuperadas_nesta_execucao": 0,
   "ids_acesso_recuperado": [],
   "erros_de_acesso_ou_formato_atuais": 59,
-  "fontes_sem_prazo_extraivel_atuais": 75,
+  "fontes_sem_prazo_extraivel_atuais": 73,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -47,9 +52,11 @@
       "elegiveis_para_visita": 22,
       "excluidos_da_auditoria": 5,
       "falha_de_acesso_ou_formato": 3,
-      "prazo_encerrado": 3,
+      "outra_classificacao": 1,
+      "prazo_encerrado": 4,
+      "primeira_visita_nesta_execucao": 4,
       "sem_prazo": 27,
-      "sem_prazo_extraivel": 16,
+      "sem_prazo_extraivel": 14,
       "visitados": 22
     },
     "FACEPE": {
@@ -161,5 +168,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "9e45a408d69f881c7fde83c400776720d1390b76b98166071152b46462715cbc"
+  "catalogo_sha256": "902b43b031eefe88e0980b4a2483fac589d05e912e7ca4dd73cfc93bcceaa796"
 }

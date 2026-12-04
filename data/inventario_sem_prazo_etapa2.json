@@ -1,23 +1,24 @@
 {
-  "gerado_em": "2026-12-03T12:08:34.182346-03:00",
+  "gerado_em": "2026-12-04T17:59:24.766038-03:00",
   "etapa": 2,
   "status_etapa": "EM_ANDAMENTO",
   "metodo": "inventario_todos_sem_prazo_com_diagnostico_sem_promocao_automatica",
   "sumario": {
-    "total_catalogo": 238,
+    "total_catalogo": 239,
     "sem_prazo_atuais": 205,
     "linha_de_base_historica": 168,
     "com_auditoria_de_link": 184,
     "nao_visitados_automaticamente": 21,
     "status_por_categoria": {
       "bloqueio_editorial_a_conferir": 12,
+      "datas_ambiguas": 1,
       "falha_de_acesso_ou_formato": 59,
       "inscricoes_encerradas_confirmadas_por_errata": 1,
       "inscricoes_encerradas_confirmadas_por_resultado_final": 1,
-      "nao_extraido_do_link": 75,
+      "nao_extraido_do_link": 73,
       "noticia_institucional_sem_inscricoes": 7,
       "pagina_agregadora_nao_e_edital": 1,
-      "prazo_de_inscricao_encerrado": 49
+      "prazo_de_inscricao_encerrado": 50
     },
     "confrontos_oficiais_no_catalogo": 2,
     "casos_historicos_fora_do_catalogo": 4,
@@ -286,6 +287,36 @@
       "publicacao_autorizada": false
     },
     {
+      "id": "conselho_nacional_das_fundacoes_estaduai_10593658",
+      "titulo": "Governo de Minas lança edital de R$ 20 milhões para solucionar desafios do setor público",
+      "fonte": "CONFAP",
+      "link_catalogado": "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-sede-018-2026-hubmg-gov-resolucao-de-desafios-publicos-por-meio-de-inovacao-aberta",
+      "status": "datas_ambiguas",
+      "motivo": "Prazos distintos requerem reconciliacao oficial.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2026-12-23",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2026-12-09",
+          "trecho": "Data Final de Submissão de Propostas: 09/12/2026"
+        },
+        {
+          "data": "2026-12-23",
+          "trecho": "Prazo para submissão na Fapemig Data limite para submissão eletrônica das propostas na Fapemig: 23/12/2026"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
       "id": "conselho_nacional_das_fundacoes_estaduai_17aab917",
       "titulo": "Profix-CB: FAPs de 16 estados já lançaram chamadas de fixação de doutores; confira os editais",
       "fonte": "CONFAP",
@@ -408,7 +439,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -456,7 +487,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -485,10 +516,10 @@
       "publicacao_autorizada": false
     },
     {
-      "id": "conselho_nacional_das_fundacoes_estaduai_76e5a10e",
-      "titulo": "Lançada a 4ª Chamada Transnacional Conjunta da Parceria de Economia Azul Sustentável",
+      "id": "conselho_nacional_das_fundacoes_estaduai_7c332e0e",
+      "titulo": "Parceria Europeia FOREST lança sua primeira Chamada Transnacional Conjunta",
       "fonte": "CONFAP",
-      "link_catalogado": "https://www.bluepartnership.eu/sites/bluepartnership.eu/files/documents/2026-09/annex_g_co-branding_vf.pdf",
+      "link_catalogado": "https://forest-partnership.eu/wp-content/uploads/2026/09/260915_FOREST_JC2026_Call_Announcement_FINAL-1.pdf",
       "status": "nao_extraido_do_link",
       "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
       "origem_do_diagnostico": "auditoria_automatica",
@@ -499,49 +530,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T09:31:05.264285-03:00",
-      "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "conselho_nacional_das_fundacoes_estaduai_77b75311",
-      "titulo": "FAPESP lança chamada para jovens pesquisadores internacionais",
-      "fonte": "CONFAP",
-      "link_catalogado": "https://fapesp.br/pdf/peer_review.pdf",
-      "status": "nao_extraido_do_link",
-      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": null,
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T09:31:05.264285-03:00",
-      "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "conselho_nacional_das_fundacoes_estaduai_7d8a7aea",
-      "titulo": "Governo de Minas lança edital de R$ 20 milhões para solucionar desafios do setor público",
-      "fonte": "CONFAP",
-      "link_catalogado": "https://fapemig.br/files/Chamada-HUBMG-GOV-Retificada?title=Chamada+HUBMG+GOV+Retificada&url=https://api.site.fapemig.br/wp-content/uploads/2026-11-27__195__13142__sei_154607592_fapemig___chamada_2__ljePstys.pdf",
-      "status": "nao_extraido_do_link",
-      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": null,
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-28T00:36:47.894868-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -569,10 +558,10 @@
       "publicacao_autorizada": false
     },
     {
-      "id": "conselho_nacional_das_fundacoes_estaduai_8e8d3a6a",
-      "titulo": "CONFAP lança chamada de apoio complementar à MSCA Doctoral Networks 2026, da União Europeia",
+      "id": "conselho_nacional_das_fundacoes_estaduai_8c3b0b92",
+      "titulo": "Lançada a 4ª Chamada Transnacional Conjunta da Parceria de Economia Azul Sustentável",
       "fonte": "CONFAP",
-      "link_catalogado": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-doctoral-networks-2026",
+      "link_catalogado": "https://www.bluepartnership.eu/funding-opportunity/sustainable-blue-economy-partnerships-fourth-joint-transnational-call",
       "status": "nao_extraido_do_link",
       "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
       "origem_do_diagnostico": "auditoria_automatica",
@@ -583,7 +572,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T09:31:05.264285-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -726,6 +715,33 @@
       "publicacao_autorizada": false
     },
     {
+      "id": "conselho_nacional_das_fundacoes_estaduai_db324d9b",
+      "titulo": "CONFAP lança chamada de apoio complementar à MSCA Doctoral Networks 2026, da União Europeia",
+      "fonte": "CONFAP",
+      "link_catalogado": "https://confap.org.br/pt/editais/120/chamada-do-confap-para-apoio-complementar-ao-msca-doctoral-networks-2026",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2026-11-24",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Prazo final nao identificado.",
+        "Resumo curto para postagem automatica."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2026-11-24",
+          "trecho": "Prazo de submissão das propostas na plataforma da União Europeia: 24 de novembro de 2026;"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
       "id": "conselho_nacional_das_fundacoes_estaduai_ec8c7348",
       "titulo": "Prêmio internacional Science, She Says! recebe indicações de pesquisadoras",
       "fonte": "CONFAP",
@@ -845,7 +861,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/04/Edital_FACEPE_01_2026_PIBIC_2026___Resultado_da_Etapa_I__Enquadramento_.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -855,7 +871,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -932,7 +948,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/07/2024.08.20-Tecnova-III-Adendo-01.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -942,7 +958,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -954,7 +970,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/02/Enquadramento_BIA40_2025-1.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -964,7 +980,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -976,7 +992,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/07/Anexo_III.DeclaracaoAmbiental__1_.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -986,7 +1002,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -998,7 +1014,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/11/Resultado_Final_da_2__fase_da_13__Rodada__Adendo_02__do_CIENTISTA_ARRETADO.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -1008,7 +1024,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1020,7 +1036,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/05/2024.05.17-Cientista-Arretado.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -1030,7 +1046,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1042,7 +1058,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/10/ENQUADRAMENTO_Transforma-PE.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -1052,7 +1068,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1064,7 +1080,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/07/Anexo_II.AcoesColetivas__1_.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -1074,7 +1090,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1086,7 +1102,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_04_2026_Conexão-PE-Sichuan-1.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -1096,7 +1112,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1108,7 +1124,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/05/Edital_FACEPE_09_2026_PBPP_Int_2026___Resultado_da_Etapa_I__enquadramento_.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -1117,7 +1133,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1129,7 +1145,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/09/Aviso_de_contratar_Dispensa-Licitação_Centelha-PE-3.docx.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -1138,7 +1154,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1176,7 +1192,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/11/Resultado_Final_da_1__fase_da_14__Rodada__Adendo_03__do_CIENTISTA_ARRETADO-1.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -1186,7 +1202,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1198,7 +1214,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/06/2026.06.19-Espaços-CRIA-Anexo-I-Atualizado.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -1208,7 +1224,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1220,7 +1236,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.27-Transforma-PE-Atualizado-em-2025.06.03.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -1230,7 +1246,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1242,7 +1258,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/10/2026.09.30-Cientista-Arretado.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -1254,7 +1270,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2004,7 +2020,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2025,7 +2041,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2046,7 +2062,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2240,7 +2256,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2262,7 +2278,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2284,7 +2300,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2306,7 +2322,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2350,7 +2366,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2372,7 +2388,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2394,7 +2410,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2461,7 +2477,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2505,7 +2521,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2527,7 +2543,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2549,7 +2565,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2571,7 +2587,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2593,7 +2609,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2660,7 +2676,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2682,7 +2698,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2705,7 +2721,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2727,7 +2743,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2816,7 +2832,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-02T07:59:21.765829-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2862,7 +2878,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-02T07:59:21.765829-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2906,7 +2922,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-02T07:59:21.765829-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2928,7 +2944,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-02T07:59:21.765829-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2950,7 +2966,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2972,7 +2988,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3590,7 +3606,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-03T12:08:34.182346-03:00",
+      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -4828,5 +4844,5 @@
       "publicacao_autorizada": false
     }
   ],
-  "catalogo_sha256": "9e45a408d69f881c7fde83c400776720d1390b76b98166071152b46462715cbc"
+  "catalogo_sha256": "902b43b031eefe88e0980b4a2483fac589d05e912e7ca4dd73cfc93bcceaa796"
 }
