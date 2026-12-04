@@ -853,5 +853,40 @@ class EvidenceTests(unittest.TestCase):
         self.assertTrue(service._to_edital(result,'2026-12-03T12:00:00-03:00').bloqueio_editorial_definitivo)
 
 
+
+    def test_fapdf_tecnova_links_observados_20261204(self):
+        from html import escape
+        from src.sources.fapdf import FAPDFSource
+        from src.models import SourceConfig
+        cfg=SourceConfig(nome='FAPDF',sigla='FAPDF',uf='DF',
+                         site_oficial='https://www.fap.df.gov.br',
+                         pagina_editais='https://www.fap.df.gov.br/editais-fapdf-20261',tipo_coleta='html')
+        src=FAPDFSource(cfg)
+        title='CHAMADA PÚBLICA FAPDF Nº 12/2026 SELEÇÃO DE BOLSISTAS PARA ATUAÇÃO NO APOIO E DESENVOLVIMENTO DO TECNOVA III NO DISTRITO FEDERAL E CADASTRO RESERVA AÇÃO TRANSVERSAL - 1ª CHAMADA'
+        original='/documents/d/fap/chamada-publica-fapdf-n-12-2026-selecao-de-bolsistas-para-atuacao-no-apoio-e-desenvolvimento-do-tecnova-iii-pdf'
+        # Links e rótulos observados no relatório local de 04/12.
+        links=[
+            (title.replace('12/2026 ', '12/2026\u00a0').replace('RESERVA ', 'RESERVA\u00a0'),original),
+            ('Extrato da Chamada Pública FAPDF Nº 12/2026','/documents/d/fap/sei-00193-00000830_2026-28-extrato-da-chamada-publica-12-2026-pdf'),
+            ('Seleção de Bolsistas para atuação no Apoio e Desenvolvimento do Tecnova III','/documents/d/fap/visualizar_pdf-2-pdf'),
+            ('Seleção de Bolsistas para atuação no Apoio e Desenvolvimento do Tecnova lll e Cadastro Reserva Ação Transversal - 1ª Chamada','/documents/d/fap/https_dodf-df-gov-br_dodf_jornal_visualizar_pdf_pasta_2026_07_julho_dodf_20138_2029_07_2026__arquivo_dodf_20138_2029_07_2026_20integra-1-pdf'),
+            ('Seleção de Bolsistas para atuação no Apoio e Desenvolvimento do Tecnova lll e Cadastro Reserva Ação Transversal - 1ª Chamada (Resultado Final)','/documents/d/fap/visualizar_pdf-9-pdf'),
+            ('Resultado Preliminar da Etapa ll: Entrevista Técnica Chamada Pública FAPDF Nº 12/2026','/documents/d/fap/visualizar_pdf-11-pdf'),
+            ('Resultado final da Etapa II: Entrevista Técnica e Resultado Final – Chamada Pública FAPDF nº 12/2026 – Seleção de Bolsistas para Atuação no Apoio e Desenvolvimento do Tecnova III no Distrito Federal e Cadastro Reserva – Ação Transversal – 1ª Chamada','/documents/d/fap/visualizar_pdf-21-pdf')
+        ]
+        def markup(links):
+            anchors=''.join(f'<a href="{escape(url)}">{escape(label)}</a>' for label,url in links)
+            return f'<button class="panel-header"><span class="panel-title">{title}</span></button><div class="panel-body">{anchors}</div>'
+        for ordered in [links,list(reversed(links))]:
+            rows=src.parse(markup(ordered))
+            self.assertEqual(len(rows),1)
+            self.assertEqual(rows[0]['link'],cfg.site_oficial+original)
+            self.assertTrue(rows[0]['bloqueio_recuperacao_prazo'])
+            self.assertIsNone(rows[0]['data_expiracao'])
+        self.assertEqual(src.parse(markup(links+[(title,'/documents/d/fap/outro-pdf')])),[])
+        # O teste de seleção não comprova a extração do prazo real.
+        # Nenhuma data é injetada no parser.
+
+
 if __name__ == '__main__':
     unittest.main()
