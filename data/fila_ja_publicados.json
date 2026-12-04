@@ -1,60 +1,47 @@
 {
-  "generated_at": "2026-12-04T11:20:46.234033-03:00",
+  "generated_at": "2026-12-04T19:19:07.017300-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
-  "total_elegiveis_automaticamente": 0,
+  "total_elegiveis_automaticamente": 2,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-04T11:21:10.584354-03:00",
+    "gerado_em": "2026-12-04T19:50:49.960721-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
     "publicacoes_feed_hoje": 1,
     "carrossel_ja_publicado_hoje": true,
     "capacidade_restante_hoje": 0,
-    "total_ineditos": 0,
-    "previstos_no_horizonte": 0,
+    "total_ineditos": 2,
+    "previstos_no_horizonte": 2,
     "em_risco_antes_do_vencimento": 0,
     "itens_em_risco": [],
     "fora_do_horizonte": 0,
     "ids_fora_do_horizonte": [],
-    "previsoes": [],
+    "previsoes": [
+      {
+        "id": "fundacao_carlos_chagas_filho_de_amparo_a_88f56f2d",
+        "data_prevista": "2026-12-05",
+        "prazo": "2026-12-18",
+        "horario_publicacao_confirmado": false
+      },
+      {
+        "id": "fundacao_carlos_chagas_filho_de_amparo_a_2cfe607e",
+        "data_prevista": "2026-12-05",
+        "prazo": "2027-01-14",
+        "horario_publicacao_confirmado": false
+      }
+    ],
     "alerta_gargalo": false,
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
   },
-  "total_registros_catalogo_distintos": 239,
+  "total_registros_catalogo_distintos": 241,
   "total_bloqueados_ou_sem_prazo": 209,
   "total_encerrados_monitorados": 5,
   "tipo_fila": "fila_2_ja_publicados",
   "total_ja_publicados": 30,
-  "total_ineditos": 0,
+  "total_ineditos": 2,
   "itens": [
     {
       "posicao_fila": 1,
-      "id": "fundacao_de_amparo_a_pesquisa_do_estado__09bd0d35",
-      "titulo": "Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação",
-      "fonte": "FAPESP",
-      "orgao": "Fundação de Amparo à Pesquisa do Estado de Sao Paulo",
-      "prazo": "2026-12-04",
-      "status": "atualizado",
-      "score_editorial": 55,
-      "ultima_postagem": "2026-10-26T17:50:10.991925-03:00",
-      "quantidade_postagens": 1,
-      "instagram_feed_publicado": true,
-      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
-      "repostagem_bloqueada": true,
-      "urgencia_dias": 0,
-      "risco_vencimento": "vence_hoje_horario_desconhecido",
-      "prazo_com_horario": false,
-      "link": "https://fapesp.br/18456",
-      "caption": "Oportunidade no radar: Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação\nÚltimo dia de inscrição.\n\nÁrea: interdisciplinaridade entre Ciências Naturais e Sociais.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Empresas inovadoras, startups e pesquisadores\nTipo: Inovacao\nAbertura das inscrições: 26/10/2026\nPrazo final: 04/12/2026\n\nLink oficial do edital:\nhttps://fapesp.br/18456\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Chamadapublica #Inovacao #Empreendedorismo",
-      "card_header": "EDITAL FAPESP",
-      "card_title": "Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação",
-      "card_deadline": "ÚLTIMO DIA",
-      "card_summary": "Área: interdisciplinaridade entre Ciências Naturais e Sociais.",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    },
-    {
-      "posicao_fila": 2,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__feaa58d3",
       "titulo": "Chamada de Propostas – Programa Desafios da Amazônia",
       "fonte": "FAPESP",
@@ -80,7 +67,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 3,
+      "posicao_fila": 2,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__9ae53a59",
       "titulo": "PIPE Jornada Tecnológica Indústria do Futuro – Fase 1",
       "fonte": "FAPESP",
@@ -106,7 +93,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 4,
+      "posicao_fila": 3,
       "id": "fundacao_carlos_chagas_filho_de_amparo_a_b3d841c5",
       "titulo": "Edital FAPERJ Nº 38/2026 – Apoio à Instituição Estadual de Ensino Superior a Distância e Divulgação Científica – CECIERJ/CEDERJ",
       "fonte": "FAPERJ",
@@ -132,7 +119,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 5,
+      "posicao_fila": 4,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__9d78ff4b",
       "titulo": "Chamada de Propostas Bolsa Estágio de Pesquisa no Exterior (BEPE) Iniciação Científica",
       "fonte": "FAPESP",
@@ -158,7 +145,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 6,
+      "posicao_fila": 5,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__fdfeed1c",
       "titulo": "Chamada de Propostas Bolsa Estágio de Pesquisa no Exterior (BEPE) Mestrado",
       "fonte": "FAPESP",
@@ -184,7 +171,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 7,
+      "posicao_fila": 6,
       "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_3b688abf",
       "titulo": "Governo da Paraíba abre inscrições para a 3ª edição do Game Dev Quest",
       "fonte": "FAPESQ",
@@ -210,7 +197,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 8,
+      "posicao_fila": 7,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__72a7bbef",
       "titulo": "EDITAL Nº 007/2026 – PROGRAMA DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO REGIONAL DO PIAUÍ (PDCTR-PI)",
       "fonte": "FAPEPI",
@@ -236,8 +223,8 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 9,
-      "id": "fundacao_carlos_chagas_filho_de_amparo_a_0f43357d",
+      "posicao_fila": 8,
+      "id": "fundacao_carlos_chagas_filho_de_amparo_a_8a280244",
       "titulo": "Edital FAPERJ Nº 35/2026 – Programa de Atração de Grupos de Pesquisa do Cone Sul",
       "fonte": "FAPERJ",
       "orgao": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro",
@@ -252,8 +239,8 @@
       "urgencia_dias": 17,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
-      "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul.pdf",
-      "caption": "Oportunidade no radar: Edital FAPERJ Nº 35/2026 – Programa de Atração de Grupos de Pesquisa do Cone Sul\n\nA oportunidade está aberta para pesquisadores, bolsistas e programas de pos-graduacao na categoria bolsa, com abertura registrada em 20/02/2017 e prazo final em 21/12/2026.\n\nInstituição: Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro\nPúblico-alvo: Pesquisadores, bolsistas e programas de pos-graduacao\nTipo: Bolsa\nAbertura das inscrições: 20/02/2017\nPrazo final: 21/12/2026\n\nLink oficial do edital:\nhttps://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Faperj #Projetosdepesquisa #Bolsapesquisa #Chamadapublica #Pesquisadores",
+      "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf",
+      "caption": "Oportunidade no radar: Edital FAPERJ Nº 35/2026 – Programa de Atração de Grupos de Pesquisa do Cone Sul\n\nA oportunidade está aberta para pesquisadores, bolsistas e programas de pos-graduacao na categoria bolsa, com abertura registrada em 20/02/2017 e prazo final em 21/12/2026.\n\nInstituição: Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro\nPúblico-alvo: Pesquisadores, bolsistas e programas de pos-graduacao\nTipo: Bolsa\nAbertura das inscrições: 20/02/2017\nPrazo final: 21/12/2026\n\nLink oficial do edital:\nhttps://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Faperj #Projetosdepesquisa #Bolsapesquisa #Chamadapublica #Pesquisadores",
       "card_header": "EDITAL FAPERJ",
       "card_title": "FAPERJ Nº 35/2026 – Atração de Grupos de Pesquisa do Cone Sul",
       "card_deadline": "PRAZO: 21/12",
@@ -262,7 +249,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 10,
+      "posicao_fila": 9,
       "id": "fundacao_de_apoio_ao_desenvolvimento_do__9e4e6a8b",
       "titulo": "PROGRAMA CENTELHA MS",
       "fonte": "FUNDECT",
@@ -288,7 +275,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 11,
+      "posicao_fila": 10,
       "id": "fundacao_de_amparo_a_pesquisa_do_acre_ed_d2203dce",
       "titulo": "EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025",
       "fonte": "FAPAC",
@@ -314,7 +301,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 12,
+      "posicao_fila": 11,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__562385ad",
       "titulo": "Portaria FAPEMIG PRE nº 010/2023 - Credenciamento ao Programa de Capacitação de Recursos Humanos (PCRH)",
       "fonte": "FAPEMIG",
@@ -340,7 +327,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 13,
+      "posicao_fila": 12,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__8fa9c825",
       "titulo": "Edital Comunicar Ciência – 2026",
       "fonte": "FAPESP",
@@ -366,7 +353,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 14,
+      "posicao_fila": 13,
       "id": "instituto_serrapilheira_1a_chamada_publi_1eaac62c",
       "titulo": "1ª chamada pública de colaboração",
       "fonte": "SERRAPILHEIRA",
@@ -392,7 +379,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 15,
+      "posicao_fila": 14,
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_e3276423",
       "titulo": "35/2026 -",
       "fonte": "FACEPE",
@@ -418,7 +405,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 16,
+      "posicao_fila": 15,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__9a978eb6",
       "titulo": "PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1",
       "fonte": "FAPESP",
@@ -444,13 +431,13 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 17,
+      "posicao_fila": 16,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_8e0100f8",
       "titulo": "Chamada Pública de Unidades Embrapii nº 01/2026",
       "fonte": "EMBRAPII",
       "orgao": "Empresa Brasileira de Pesquisa e Inovacao Industrial",
       "prazo": "2027-01-22",
-      "status": "novo",
+      "status": "atualizado",
       "score_editorial": 100,
       "ultima_postagem": "2026-12-04T11:20:46.234033-03:00",
       "quantidade_postagens": 1,
@@ -470,7 +457,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 18,
+      "posicao_fila": 17,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__87ba0e73",
       "titulo": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
       "fonte": "FAPESP",
@@ -496,7 +483,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 19,
+      "posicao_fila": 18,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_4e806dfe",
       "titulo": "Chamada Interna nº 03 para Projetos de Alto Impacto em Descarbonização e Circularidade nos Setores de Aço e Cimento – GIZ/IKI",
       "fonte": "EMBRAPII",
@@ -522,7 +509,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 20,
+      "posicao_fila": 19,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__ee23fe8c",
       "titulo": "Chamada Pesquisa e Desenvolvimento de Plataformas Digitais Baseadas em Software Livre e Protocolos Abertos",
       "fonte": "FAPESP",
@@ -548,7 +535,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 21,
+      "posicao_fila": 20,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__c286716f",
       "titulo": "SPRINT 2026",
       "fonte": "FAPESP",
@@ -570,6 +557,32 @@
       "card_title": "SPRINT 2026",
       "card_deadline": "PRAZO: 22/02",
       "card_summary": "Áreas: todas.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    },
+    {
+      "posicao_fila": 21,
+      "id": "fundacao_de_amparo_a_pesquisa_do_estado__09bd0d35",
+      "titulo": "Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação",
+      "fonte": "FAPESP",
+      "orgao": "Fundação de Amparo à Pesquisa do Estado de Sao Paulo",
+      "prazo": "2027-02-22",
+      "status": "prorrogacao_em_revisao",
+      "score_editorial": 0,
+      "ultima_postagem": "2026-10-26T17:50:10.991925-03:00",
+      "quantidade_postagens": 1,
+      "instagram_feed_publicado": true,
+      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
+      "repostagem_bloqueada": true,
+      "urgencia_dias": 80,
+      "risco_vencimento": "prazo_futuro_sem_horario",
+      "prazo_com_horario": false,
+      "link": "https://fapesp.br/18456",
+      "caption": "Oportunidade no radar: Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação\n\nÁrea: interdisciplinaridade entre Ciências Naturais e Sociais.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Pesquisadores, grupos de pesquisa e instituições cientificas\nTipo: Pesquisa\nAbertura das inscrições: 26/10/2026\nPrazo final: 22/02/2027\n\nLink oficial do edital:\nhttps://fapesp.br/18456\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Chamadapublica #Pesquisadores #Instituicoesdepesquisa",
+      "card_header": "EDITAL FAPESP",
+      "card_title": "Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação",
+      "card_deadline": "PRAZO: 22/02",
+      "card_summary": "Área: interdisciplinaridade entre Ciências Naturais e Sociais.",
       "card_handle": "@editais.pesquisa",
       "card_footer_note": "Link do edital e detalhes abaixo."
     },

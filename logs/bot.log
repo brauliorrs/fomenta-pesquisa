@@ -35734,3 +35734,55 @@ requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://rond
 2026-12-04 14:21:10,644 [INFO] Tentativas de publicacao apos sync: 1
 2026-12-04 14:21:10,644 [INFO] Publicacoes concluidas apos sync: 1
 2026-12-04 14:21:10,644 [INFO] Novos editais publicados no feed hoje: 1/10.
+2026-12-04 22:19:07,017 [INFO] Inicio da execucao
+2026-12-04 22:19:12,583 [INFO] Fonte ANP retornou 1 itens
+2026-12-04 22:19:16,608 [INFO] Fonte CNPQ retornou 0 itens
+2026-12-04 22:19:17,109 [INFO] Fonte CAPES retornou 0 itens
+2026-12-04 22:19:36,503 [INFO] Fonte CONFAP retornou 7 itens
+2026-12-04 22:20:58,492 [WARNING] Falha ao enriquecer item https://news.confap.org.br/estao-abertas-as-inscricoes-para-o-study-uk-alumni-awards-2027/: HTTPSConnectionPool(host='news.confap.org.br', port=443): Read timed out. (read timeout=30)
+2026-12-04 22:21:31,173 [WARNING] Falha ao enriquecer item https://news.confap.org.br/parceria-europeia-forest-lanca-sua-primeira-chamada-transnacional-conjunta/: HTTPSConnectionPool(host='news.confap.org.br', port=443): Read timed out. (read timeout=30)
+2026-12-04 22:21:32,032 [INFO] Fonte IPEA retornou 10 itens
+2026-12-04 22:21:53,260 [INFO] Fonte FIOCRUZ retornou 7 itens
+2026-12-04 22:22:08,151 [INFO] Fonte EMBRAPA retornou 0 itens
+2026-12-04 22:22:15,045 [INFO] Fonte EMBRAPII retornou 11 itens
+2026-12-04 22:22:18,400 [INFO] Fonte FUNDECI retornou 0 itens
+2026-12-04 22:22:19,487 [INFO] Fonte BASA retornou 0 itens
+2026-12-04 22:22:20,266 [INFO] Fonte BNDES retornou 8 itens
+2026-12-04 22:22:36,205 [INFO] Fonte FINEP retornou 0 itens
+2026-12-04 22:22:36,974 [INFO] Fonte DECIT retornou 0 itens
+2026-12-04 22:22:37,971 [INFO] Fonte FAPESP retornou 12 itens
+2026-12-04 22:22:58,107 [INFO] Fonte FAPERJ retornou 33 itens
+2026-12-04 22:23:15,483 [INFO] Fonte FACEPE retornou 0 itens
+2026-12-04 22:23:17,614 [INFO] Fonte FAPAC retornou 28 itens
+2026-12-04 22:24:31,481 [INFO] Fonte FAPEAL retornou 15 itens
+2026-12-04 22:24:49,626 [INFO] Fonte FAPEPI retornou 0 itens
+2026-12-04 22:24:56,934 [INFO] Fonte FAPES retornou 0 itens
+2026-12-04 22:24:58,801 [INFO] Fonte FAPEG retornou 1 itens
+2026-12-04 22:25:01,453 [INFO] Fonte FAPEMA retornou 0 itens
+2026-12-04 22:25:03,015 [INFO] Fonte FAPEMAT retornou 0 itens
+2026-12-04 22:25:07,869 [INFO] Fonte FUNDECT retornou 1 itens
+2026-12-04 22:30:41,511 [INFO] Fonte FAPESPA retornou 21 itens
+2026-12-04 22:37:03,743 [INFO] Fonte FAPESQ retornou 0 itens
+2026-12-04 22:37:09,144 [INFO] Fonte FAPESB retornou 0 itens
+2026-12-04 22:37:10,396 [INFO] Fonte FUNCAP retornou 0 itens
+2026-12-04 22:38:46,121 [INFO] Fonte FAPEAM retornou 0 itens
+2026-12-04 22:38:52,523 [INFO] Fonte FAPEAP retornou 0 itens
+2026-12-04 22:40:26,863 [INFO] Fonte FAPDF retornou 0 itens
+2026-12-04 22:40:31,884 [INFO] Fonte FAPEMIG retornou 0 itens
+2026-12-04 22:40:33,159 [INFO] Fonte FAPPR retornou 3 itens
+2026-12-04 22:40:40,609 [INFO] Fonte FAPERGS retornou 0 itens
+2026-12-04 22:43:47,306 [INFO] Fonte FAPERN retornou 0 itens
+2026-12-04 22:43:48,206 [INFO] Fonte FAPERO retornou 0 itens
+2026-12-04 22:45:23,170 [INFO] Fonte FAPITEC retornou 0 itens
+2026-12-04 22:49:57,979 [INFO] Fonte FAPT retornou 0 itens
+2026-12-04 22:50:00,351 [INFO] Fonte FAPESC retornou 3 itens
+2026-12-04 22:50:09,951 [INFO] Fonte SERRAPILHEIRA retornou 17 itens
+2026-12-04 22:50:26,341 [INFO] Prazos recuperados documentalmente (sob HOLD): {'documentados': 3, 'aplicados': 2, 'links_divergentes': 0, 'invalidos': 0}
+2026-12-04 22:50:50,004 [INFO] Publicacao adiada para etapa posterior ao sync dos assets publicos.
+2026-12-04 22:50:50,020 [INFO] Total coletado: 105
+2026-12-04 22:50:50,020 [INFO] Novos: 2 | Prorrogados: 0 | Atualizados: 103 | Mantidos: 0 | Deduplicados por chave: 44
+2026-12-04 22:50:50,020 [INFO] Repostados/Publicados: 0
+2026-12-04 22:50:50,020 [INFO] Bloqueados para postagem: 0
+2026-12-04 22:50:50,020 [INFO] Expirados removidos da base: 0
+2026-12-04 22:50:50,020 [INFO] Erros por fonte: 0
+2026-12-04 22:50:50,020 [INFO] Fim da execucao
