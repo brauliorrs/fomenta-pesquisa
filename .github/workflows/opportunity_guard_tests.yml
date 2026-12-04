@@ -54,3 +54,119 @@ jobs:
           assert result.get('link','').startswith('https://fapesp.br/18389'), 'Documento primario nao localizado'
           assert result.get('data_expiracao') == '2026-12-03', 'Prazo retificado nao recuperado'
           PY
+
+      - name: Diagnostico de conectividade — DNS TCP TLS HTTPS (somente leitura)
+        if: ${{ github.head_ref == 'diagnostico/conectividade-fontes' }}
+        timeout-minutes: 5
+        run: |
+          python -u - <<'PY'
+          import socket, ssl, time, subprocess, json, os
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.parse import urlsplit
+          targets = {
+              'FAPERN_www':'https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/',
+              'FAPERN_sem_www':'https://fapern.rn.gov.br/documentos/Editais/Editais%202026/',
+              'FACEPE_www2':'https://www2.facepe.br/editais/todos/',
+              'FACEPE_www':'https://www.facepe.br/editais/todos/',
+              'FAPDF_www':'https://www.fap.df.gov.br/editais-fapdf-20261',
+              'FAPDF_sem_www':'https://fap.df.gov.br/editais-fapdf-20261',
+              'controle_FAPESP':'https://fapesp.br/18389',
+              'controle_GitHub':'https://api.github.com/',
+          }
+          # Não usar proxies novos, credenciais, bypass TLS, nem publicar.
+          print('Runner:',os.getenv('RUNNER_OS'),os.getenv('ImageOS'),os.getenv('ImageVersion'))
+          print('Python TLS:',ssl.OPENSSL_VERSION)
+          print('Variaveis de proxy presentes:',[k for k in ('HTTPS_PROXY','HTTP_PROXY','ALL_PROXY','NO_PROXY','https_proxy','http_proxy','all_proxy','no_proxy') if os.environ.get(k)])
+          print('curl:',subprocess.run(['curl','--version'],capture_output=True,text=True).stdout)
+          def curl_probe(url,family):
+              fmt='http=%{http_code} ip=%{remote_ip} dns=%{time_namelookup} tcp=%{time_connect} tls=%{time_appconnect} primeiro_byte=%{time_starttransfer} total=%{time_total} bytes=%{size_download} ssl_verify=%{ssl_verify_result} redir=%{redirect_url}'
+              cmd=['curl','--'+family,'--connect-timeout','6','--max-time','12','--proto','=https','--silent','--show-error','--output','/dev/null','--user-agent','editais-bot-connectivity-audit/1.0','--write-out',fmt,url]
+              p=subprocess.run(cmd,capture_output=True,text=True,timeout=15)
+              return {'exit':p.returncode,'metrics':p.stdout,'error':p.stderr.strip()[:400]}
+          def probe(entry):
+              name,url=entry
+              host=urlsplit(url).hostname
+              out={'url':url,'dns':{},'tcp_tls':[],'curl':{}}
+              addresses=[]
+              for family, label in [(socket.AF_INET,'IPv4'),(socket.AF_INET6,'IPv6')]:
+                  start=time.monotonic()
+                  try:
+                      info=socket.getaddrinfo(host,443,family,socket.SOCK_STREAM)
+                      unique={a[4][0]:a[4] for a in info}
+                      out['dns'][label]={'ips':list(unique),'ms':round((time.monotonic()-start)*1000)}
+                      addresses.extend((family,label,addr) for addr in list(unique.values())[:2])
+                  except OSError as exc:
+                      out['dns'][label]={'error':str(exc)}
+              for family,label,addr in addresses:
+                  result={'family':label,'ip':addr[0]}
+                  start=time.monotonic()
+                  stage='tcp'
+                  try:
+                      with socket.socket(family,socket.SOCK_STREAM) as sock:
+                          sock.settimeout(6)
+                          sock.connect(addr)
+                          result['tcp_ms']=round((time.monotonic()-start)*1000)
+                          stage='tls'
+                          start=time.monotonic()
+                          ctx=ssl.create_default_context()
+                          with ctx.wrap_socket(sock,server_hostname=host) as tls:
+                              result['tls_ms']=round((time.monotonic()-start)*1000)
+                              result['tls_version']=tls.version()
+                  except OSError as exc:
+                      result[stage+'_error']=str(exc)
+                  out['tcp_tls'].append(result)
+              for family in ['ipv4','ipv6']:
+                  out['curl'][family]=curl_probe(url,family)
+              return name,out
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              results=dict(pool.map(probe,targets.items()))
+          for name,out in results.items():
+              print('RESULTADO',name,json.dumps(out,ensure_ascii=False),flush=True)
+          print('FIM DIAGNOSTICO: sucesso do job significa coleta de metricas, nao acesso homologado.')
+          PY
+
+  fapdf_tls:
+    if: ${{ github.head_ref == 'diagnostico/conectividade-fontes' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-22.04, ubuntu-24.04, ubuntu-latest]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 5
+    steps:
+      - name: FAPDF — testar TLS 1.2 e 1.3 em executores distintos
+        run: |
+          python3 -u - <<'PY'
+          import concurrent.futures, json, os, pathlib, re, ssl, subprocess, tempfile
+          print('AMBIENTE',json.dumps({'os':os.getenv('ImageOS'),'image':os.getenv('ImageVersion'),'openssl':ssl.OPENSSL_VERSION}))
+          urls={'FAPDF':'https://www.fap.df.gov.br/editais-fapdf-20261',
+                'FAPESP_controle':'https://fapesp.br/18389'}
+          cases=[(name,url,version,http) for name,url in urls.items()
+                 for version,http in [('1.2','1.1'),('1.3','1.1'),('1.2','2'),('1.3','2')]]
+          def probe(case):
+              name,url,version,http=case
+              with tempfile.TemporaryDirectory() as directory:
+                  body=pathlib.Path(directory)/'body'
+                  cmd=['curl','--ipv4','--proto','=https','--tlsv'+version,'--tls-max',version,
+                       '--http'+http,'--connect-timeout','15','--max-time','30',
+                       '--silent','--show-error','--user-agent','editais-bot-connectivity-audit/1.0',
+                       '--output',str(body),'--write-out',
+                       '%{http_code}|%{remote_ip}|%{time_connect}|%{time_appconnect}|%{time_starttransfer}|%{time_total}|%{ssl_verify_result}|%{size_download}|%{http_version}|%{content_type}',url]
+                  p=subprocess.run(cmd,capture_output=True,text=True,timeout=35)
+                  fields=p.stdout.strip().split('|')
+                  keys=['http','ip','tcp_s','tls_s','ttfb_s','total_s','ssl_verify','bytes','http_version','content_type']
+                  metrics=dict(zip(keys,fields))
+                  raw=body.read_bytes() if body.exists() else b''
+                  markers={marker.decode():bool(re.search(marker,raw,re.I)) for marker in [b'panel-header',b'participa',b'movimenta',b'profix']}
+                  usable=(p.returncode==0 and metrics.get('http')=='200' and metrics.get('ssl_verify')=='0'
+                          and (name!='FAPDF' or all(markers.values())))
+                  return {'source':name,'tls':version,'http_requested':http,'exit':p.returncode,
+                          'metrics':metrics,'markers':markers,'usable':usable,'error':p.stderr.strip()[:500]}
+          # No maximo duas conexoes concorrentes, sem proxies ou bypass de certificado.
+          with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+              results=list(pool.map(probe,cases))
+          for r in results:
+              print('FAPDF_TLS_RESULTADO',json.dumps(r,ensure_ascii=False),flush=True)
+          print('FAPDF_TLS_RESUMO',json.dumps({'testes':len(results),'fapdf_acessivel':[r for r in results if r['source']=='FAPDF' and r['usable']],
+                'controle_acessivel':sum(r['source']=='FAPESP_controle' and r['usable'] for r in results)}),flush=True)
+          PY
