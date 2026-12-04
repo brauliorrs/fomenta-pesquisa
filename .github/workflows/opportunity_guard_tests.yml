@@ -54,3 +54,41 @@ jobs:
           assert result.get('link','').startswith('https://fapesp.br/18389'), 'Documento primario nao localizado'
           assert result.get('data_expiracao') == '2026-12-03', 'Prazo retificado nao recuperado'
           PY
+
+      - name: FAPDF — verificacao real da listagem e retificacao (sem publicacao)
+        if: ${{ github.head_ref == 'fix/fapdf-periodos-e-retificacoes' }}
+        timeout-minutes: 3
+        run: |
+          python - <<'PY'
+          import json
+          import logging
+          import re
+          from src.models import SourceConfig
+          from src.sources.fapdf import FAPDFSource
+          from src.services.scraper_service import ScraperService
+          from src.services.normalize_service import NormalizeService
+          from src.services.render_service import RenderService
+          from src.services.deadline_evidence import fold
+          logging.basicConfig(level=logging.INFO)
+          cfg=SourceConfig(nome='FAPDF',sigla='FAPDF',uf='DF',
+                           site_oficial='https://www.fap.df.gov.br',
+                           pagina_editais='https://www.fap.df.gov.br/editais-fapdf-20261',
+                           tipo_coleta='html')
+          source=FAPDFSource(cfg, timeout=12)
+          expected={'02':'2026-09-18','03':'2026-04-20','11':'2026-09-03','12':'2026-07-10','13':'2026-11-23'}
+          results={}
+          service=ScraperService(logging.getLogger('fapdf-live'),NormalizeService(),RenderService())
+          try:
+              rows=source.parse(source.fetch())
+              assert not any('chamamento publico de servidores' in fold(row['titulo']) for row in rows)
+              for row in rows:
+                  match=re.search(r'\b(02|03|11|12|13)/2026\b',row['titulo'])
+                  if not match:
+                      continue
+                  number=match.group(1)
+                  enriched=service._enrich_item(row,'2026-12-02T12:00:00-03:00')
+                  results[number]={'prazo':enriched.get('data_expiracao'),'fonte_documental':enriched.get('prazo_fonte_documental'),'hold':enriched.get('bloqueio_recuperacao_prazo')}
+          finally:
+              print(json.dumps(results,ensure_ascii=False,indent=2),flush=True)
+          assert set(results)==set(expected) and all(results[n]['prazo']==d and results[n]['hold'] and results[n]['fonte_documental'] for n,d in expected.items()), 'Recuperacao real 5/5 nao comprovada'
+          PY
