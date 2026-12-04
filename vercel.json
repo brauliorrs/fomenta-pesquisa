@@ -1,0 +1,10 @@
+{
+  "regions": [
+    "gru1"
+  ],
+  "functions": {
+    "api/fapdf.py": {
+      "maxDuration": 120
+    }
+  }
+}
