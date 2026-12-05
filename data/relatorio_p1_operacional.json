@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-04T17:59:24.766038-03:00",
+  "gerado_em": "2026-12-05T17:41:46.877920-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
-  "catalogo_total": 239,
+  "catalogo_total": 241,
   "sem_prazo": 205,
   "elegiveis_para_visita": 185,
   "visitados_elegiveis": 184,
@@ -16,17 +16,12 @@
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
-  "novos_links_visitados_nesta_execucao": 4,
-  "ids_primeira_visita": [
-    "conselho_nacional_das_fundacoes_estaduai_10593658",
-    "conselho_nacional_das_fundacoes_estaduai_7c332e0e",
-    "conselho_nacional_das_fundacoes_estaduai_8c3b0b92",
-    "conselho_nacional_das_fundacoes_estaduai_db324d9b"
-  ],
+  "novos_links_visitados_nesta_execucao": 0,
+  "ids_primeira_visita": [],
   "falhas_de_acesso_recuperadas_nesta_execucao": 0,
   "ids_acesso_recuperado": [],
-  "erros_de_acesso_ou_formato_atuais": 59,
-  "fontes_sem_prazo_extraivel_atuais": 73,
+  "erros_de_acesso_ou_formato_atuais": 65,
+  "fontes_sem_prazo_extraivel_atuais": 70,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -54,7 +49,6 @@
       "falha_de_acesso_ou_formato": 3,
       "outra_classificacao": 1,
       "prazo_encerrado": 4,
-      "primeira_visita_nesta_execucao": 4,
       "sem_prazo": 27,
       "sem_prazo_extraivel": 14,
       "visitados": 22
@@ -108,9 +102,10 @@
     },
     "FAPESB": {
       "elegiveis_para_visita": 12,
+      "falha_de_acesso_ou_formato": 2,
       "prazo_encerrado": 2,
       "sem_prazo": 12,
-      "sem_prazo_extraivel": 10,
+      "sem_prazo_extraivel": 8,
       "visitados": 12
     },
     "FAPESC": {
@@ -127,10 +122,9 @@
     },
     "FAPESQ": {
       "elegiveis_para_visita": 15,
-      "falha_de_acesso_ou_formato": 1,
-      "prazo_encerrado": 1,
+      "falha_de_acesso_ou_formato": 3,
       "sem_prazo": 15,
-      "sem_prazo_extraivel": 13,
+      "sem_prazo_extraivel": 12,
       "visitados": 15
     },
     "FAPITEC": {
@@ -154,7 +148,8 @@
     },
     "IPEA": {
       "elegiveis_para_visita": 23,
-      "prazo_encerrado": 20,
+      "falha_de_acesso_ou_formato": 2,
+      "prazo_encerrado": 18,
       "sem_prazo": 23,
       "sem_prazo_extraivel": 3,
       "visitados": 23
@@ -168,5 +163,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "902b43b031eefe88e0980b4a2483fac589d05e912e7ca4dd73cfc93bcceaa796"
+  "catalogo_sha256": "81fe31365e31a0145d3a92736b37d18130831658796fc0698d45e390ba3e3186"
 }
