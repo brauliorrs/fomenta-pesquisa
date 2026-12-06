@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-05T17:41:46.877920-03:00",
+  "gerado_em": "2026-12-06T17:42:34.129409-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
   "catalogo_total": 241,
@@ -18,10 +18,13 @@
   },
   "novos_links_visitados_nesta_execucao": 0,
   "ids_primeira_visita": [],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
-  "ids_acesso_recuperado": [],
-  "erros_de_acesso_ou_formato_atuais": 65,
-  "fontes_sem_prazo_extraivel_atuais": 70,
+  "falhas_de_acesso_recuperadas_nesta_execucao": 2,
+  "ids_acesso_recuperado": [
+    "instituto_de_pesquisa_economica_aplicada_6029939a",
+    "instituto_de_pesquisa_economica_aplicada_70f7b808"
+  ],
+  "erros_de_acesso_ou_formato_atuais": 64,
+  "fontes_sem_prazo_extraivel_atuais": 69,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -64,9 +67,9 @@
     "FAPAC": {
       "elegiveis_para_visita": 28,
       "falha_de_acesso_ou_formato": 4,
-      "prazo_encerrado": 13,
+      "prazo_encerrado": 14,
       "sem_prazo": 28,
-      "sem_prazo_extraivel": 11,
+      "sem_prazo_extraivel": 10,
       "visitados": 28
     },
     "FAPDF": {
@@ -147,9 +150,10 @@
       "visitados": 2
     },
     "IPEA": {
+      "acesso_recuperado_na_execucao": 2,
       "elegiveis_para_visita": 23,
-      "falha_de_acesso_ou_formato": 2,
-      "prazo_encerrado": 18,
+      "falha_de_acesso_ou_formato": 1,
+      "prazo_encerrado": 19,
       "sem_prazo": 23,
       "sem_prazo_extraivel": 3,
       "visitados": 23
@@ -163,5 +167,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "81fe31365e31a0145d3a92736b37d18130831658796fc0698d45e390ba3e3186"
+  "catalogo_sha256": "91ceb6d84b8f994783bf685ce291649c6382261606f07b63c7cc18894095f78f"
 }
