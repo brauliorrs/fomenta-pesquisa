@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-06T17:42:34.129409-03:00",
+  "gerado_em": "2026-12-07T23:18:07.031002-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
   "catalogo_total": 241,
@@ -18,13 +18,10 @@
   },
   "novos_links_visitados_nesta_execucao": 0,
   "ids_primeira_visita": [],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 2,
-  "ids_acesso_recuperado": [
-    "instituto_de_pesquisa_economica_aplicada_6029939a",
-    "instituto_de_pesquisa_economica_aplicada_70f7b808"
-  ],
-  "erros_de_acesso_ou_formato_atuais": 64,
-  "fontes_sem_prazo_extraivel_atuais": 69,
+  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
+  "ids_acesso_recuperado": [],
+  "erros_de_acesso_ou_formato_atuais": 69,
+  "fontes_sem_prazo_extraivel_atuais": 64,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -86,8 +83,8 @@
     },
     "FAPEG": {
       "elegiveis_para_visita": 1,
+      "falha_de_acesso_ou_formato": 1,
       "sem_prazo": 1,
-      "sem_prazo_extraivel": 1,
       "visitados": 1
     },
     "FAPEPI": {
@@ -105,10 +102,10 @@
     },
     "FAPESB": {
       "elegiveis_para_visita": 12,
-      "falha_de_acesso_ou_formato": 2,
+      "falha_de_acesso_ou_formato": 3,
       "prazo_encerrado": 2,
       "sem_prazo": 12,
-      "sem_prazo_extraivel": 8,
+      "sem_prazo_extraivel": 7,
       "visitados": 12
     },
     "FAPESC": {
@@ -119,21 +116,21 @@
     },
     "FAPESPA": {
       "elegiveis_para_visita": 1,
+      "falha_de_acesso_ou_formato": 1,
       "sem_prazo": 1,
-      "sem_prazo_extraivel": 1,
       "visitados": 1
     },
     "FAPESQ": {
       "elegiveis_para_visita": 15,
-      "falha_de_acesso_ou_formato": 3,
+      "falha_de_acesso_ou_formato": 4,
       "sem_prazo": 15,
-      "sem_prazo_extraivel": 12,
+      "sem_prazo_extraivel": 11,
       "visitados": 15
     },
     "FAPITEC": {
       "elegiveis_para_visita": 1,
+      "falha_de_acesso_ou_formato": 1,
       "sem_prazo": 1,
-      "sem_prazo_extraivel": 1,
       "visitados": 1
     },
     "FAPPR": {
@@ -150,7 +147,6 @@
       "visitados": 2
     },
     "IPEA": {
-      "acesso_recuperado_na_execucao": 2,
       "elegiveis_para_visita": 23,
       "falha_de_acesso_ou_formato": 1,
       "prazo_encerrado": 19,
@@ -167,5 +163,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "91ceb6d84b8f994783bf685ce291649c6382261606f07b63c7cc18894095f78f"
+  "catalogo_sha256": "4c07d4cfbc8a5b2a01bc07385a22304796a54faceaf6555ee12d281872a7610e"
 }
