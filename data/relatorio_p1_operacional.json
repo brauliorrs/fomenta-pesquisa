@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-07T23:18:07.031002-03:00",
+  "gerado_em": "2026-12-08T20:38:23.974631-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
   "catalogo_total": 241,
@@ -20,8 +20,8 @@
   "ids_primeira_visita": [],
   "falhas_de_acesso_recuperadas_nesta_execucao": 0,
   "ids_acesso_recuperado": [],
-  "erros_de_acesso_ou_formato_atuais": 69,
-  "fontes_sem_prazo_extraivel_atuais": 64,
+  "erros_de_acesso_ou_formato_atuais": 70,
+  "fontes_sem_prazo_extraivel_atuais": 63,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -122,9 +122,9 @@
     },
     "FAPESQ": {
       "elegiveis_para_visita": 15,
-      "falha_de_acesso_ou_formato": 4,
+      "falha_de_acesso_ou_formato": 5,
       "sem_prazo": 15,
-      "sem_prazo_extraivel": 11,
+      "sem_prazo_extraivel": 10,
       "visitados": 15
     },
     "FAPITEC": {
@@ -163,5 +163,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "4c07d4cfbc8a5b2a01bc07385a22304796a54faceaf6555ee12d281872a7610e"
+  "catalogo_sha256": "18fb00a73fc4f825676d13a64d3dbdcea822832bae3d6e0660773f182ddc5a14"
 }
