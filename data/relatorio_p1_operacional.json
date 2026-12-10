@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-08T20:38:23.974631-03:00",
+  "gerado_em": "2026-12-10T00:19:47.816232-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
-  "catalogo_total": 241,
+  "catalogo_total": 240,
   "sem_prazo": 205,
   "elegiveis_para_visita": 185,
   "visitados_elegiveis": 184,
@@ -163,5 +163,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "18fb00a73fc4f825676d13a64d3dbdcea822832bae3d6e0660773f182ddc5a14"
+  "catalogo_sha256": "cdf1f6e3c3009545d48bcc0f532fbe06bdc0e81c5d35b77c41104d9530016c23"
 }
