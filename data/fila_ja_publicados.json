@@ -1,34 +1,21 @@
 {
-  "generated_at": "2026-12-11T16:00:37.584313-03:00",
+  "generated_at": "2026-12-11T16:31:05.038594-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
-  "total_elegiveis_automaticamente": 2,
+  "total_elegiveis_automaticamente": 0,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-11T16:29:45.678528-03:00",
+    "gerado_em": "2026-12-11T16:31:45.862477-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
-    "publicacoes_feed_hoje": 0,
-    "carrossel_ja_publicado_hoje": false,
-    "capacidade_restante_hoje": 10,
-    "total_ineditos": 2,
-    "previstos_no_horizonte": 2,
+    "publicacoes_feed_hoje": 2,
+    "carrossel_ja_publicado_hoje": true,
+    "capacidade_restante_hoje": 0,
+    "total_ineditos": 0,
+    "previstos_no_horizonte": 0,
     "em_risco_antes_do_vencimento": 0,
     "itens_em_risco": [],
     "fora_do_horizonte": 0,
     "ids_fora_do_horizonte": [],
-    "previsoes": [
-      {
-        "id": "empresa_brasileira_de_pesquisa_e_inovaca_3761be4a",
-        "data_prevista": "2026-12-11",
-        "prazo": "2027-02-19",
-        "horario_publicacao_confirmado": false
-      },
-      {
-        "id": "empresa_brasileira_de_pesquisa_e_inovaca_8306f6f9",
-        "data_prevista": "2026-12-11",
-        "prazo": "2027-03-05",
-        "horario_publicacao_confirmado": false
-      }
-    ],
+    "previsoes": [],
     "alerta_gargalo": false,
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
@@ -37,8 +24,8 @@
   "total_bloqueados_ou_sem_prazo": 210,
   "total_encerrados_monitorados": 7,
   "tipo_fila": "fila_2_ja_publicados",
-  "total_ja_publicados": 29,
-  "total_ineditos": 2,
+  "total_ja_publicados": 31,
+  "total_ineditos": 0,
   "itens": [
     {
       "posicao_fila": 1,
@@ -484,6 +471,32 @@
     },
     {
       "posicao_fila": 18,
+      "id": "empresa_brasileira_de_pesquisa_e_inovaca_3761be4a",
+      "titulo": "Chamada Pública Centro de Competência Embrapii nº 02/2026 – Inteligência Artificial para Produtividade Industrial",
+      "fonte": "EMBRAPII",
+      "orgao": "Empresa Brasileira de Pesquisa e Inovacao Industrial",
+      "prazo": "2027-02-19",
+      "status": "novo",
+      "score_editorial": 100,
+      "ultima_postagem": "2026-12-11T16:31:05.038594-03:00",
+      "quantidade_postagens": 1,
+      "instagram_feed_publicado": true,
+      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
+      "repostagem_bloqueada": true,
+      "urgencia_dias": 70,
+      "risco_vencimento": "prazo_futuro_sem_horario",
+      "prazo_com_horario": false,
+      "link": "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-02-2026/",
+      "caption": "Oportunidade no radar: Chamada Pública Centro de Competência Embrapii nº 02/2026 – Inteligência Artificial para Produtividade Industrial\n\nA oportunidade está aberta para empresas, ICTs e grupos de pesquisa na categoria inovacao, com abertura registrada em 11/12/2026 e prazo final em 19/02/2027.\n\nInstituição: Empresa Brasileira de Pesquisa e Inovacao Industrial\nPúblico-alvo: Empresas, ICTs e grupos de pesquisa\nTipo: Inovacao\nAbertura das inscrições: 11/12/2026\nPrazo final: 19/02/2027\n\nLink oficial do edital:\nhttps://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-02-2026/\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Embrapii #Projetosdepesquisa #Selecao #Chamadapublica #Inovacao",
+      "card_header": "EDITAL EMBRAPII",
+      "card_title": "Centro de Competência Embrapii nº 02/2026 – Inteligência Artificial para Produtividade",
+      "card_deadline": "PRAZO: 19/02",
+      "card_summary": "Voltado a empresas, ICTs e grupos de pesquisa. Prazo final em 19/02/2027. Confira os critérios no edital.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    },
+    {
+      "posicao_fila": 19,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__ee23fe8c",
       "titulo": "Chamada Pesquisa e Desenvolvimento de Plataformas Digitais Baseadas em Software Livre e Protocolos Abertos",
       "fonte": "FAPESP",
@@ -509,7 +522,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 19,
+      "posicao_fila": 20,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__c286716f",
       "titulo": "SPRINT 2026",
       "fonte": "FAPESP",
@@ -535,7 +548,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 20,
+      "posicao_fila": 21,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__09bd0d35",
       "titulo": "Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação",
       "fonte": "FAPESP",
@@ -561,7 +574,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 21,
+      "posicao_fila": 22,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__89a27b18",
       "titulo": "Edital do Programa FICA-SP (Fixação e Incentivo à Carreira Acadêmica em São Paulo)",
       "fonte": "FAPESP",
@@ -587,7 +600,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 22,
+      "posicao_fila": 23,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__aff197c3",
       "titulo": "Chamada de Propostas FAPESP e Instituto Pasteur de Montevideo 2026",
       "fonte": "FAPESP",
@@ -613,7 +626,33 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 23,
+      "posicao_fila": 24,
+      "id": "empresa_brasileira_de_pesquisa_e_inovaca_8306f6f9",
+      "titulo": "Chamada Pública Centro de Competência Embrapii nº 01/2026 – Minerais Críticos para Transição Energética",
+      "fonte": "EMBRAPII",
+      "orgao": "Empresa Brasileira de Pesquisa e Inovacao Industrial",
+      "prazo": "2027-03-05",
+      "status": "novo",
+      "score_editorial": 100,
+      "ultima_postagem": "2026-12-11T16:31:05.038594-03:00",
+      "quantidade_postagens": 1,
+      "instagram_feed_publicado": true,
+      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
+      "repostagem_bloqueada": true,
+      "urgencia_dias": 84,
+      "risco_vencimento": "prazo_futuro_sem_horario",
+      "prazo_com_horario": false,
+      "link": "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-01-2026/",
+      "caption": "Oportunidade no radar: Chamada Pública Centro de Competência Embrapii nº 01/2026 – Minerais Críticos para Transição Energética\n\nA oportunidade está aberta para empresas, ICTs e grupos de pesquisa na categoria inovacao, com abertura registrada em 11/12/2026 e prazo final em 05/03/2027.\n\nInstituição: Empresa Brasileira de Pesquisa e Inovacao Industrial\nPúblico-alvo: Empresas, ICTs e grupos de pesquisa\nTipo: Inovacao\nAbertura das inscrições: 11/12/2026\nPrazo final: 05/03/2027\n\nLink oficial do edital:\nhttps://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-01-2026/\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Embrapii #Projetosdepesquisa #Selecao #Chamadapublica #Inovacao",
+      "card_header": "EDITAL EMBRAPII",
+      "card_title": "Centro de Competência Embrapii nº 01/2026 – Minerais Críticos para Transição Energética",
+      "card_deadline": "PRAZO: 05/03",
+      "card_summary": "Voltado a empresas, ICTs e grupos de pesquisa. Prazo final em 05/03/2027. Confira os critérios no edital.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    },
+    {
+      "posicao_fila": 25,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__0ad58335",
       "titulo": "DIRETRIZES ESPECÍFICAS DA FAPEAM - CHAMADA TRANSNACIONAL CONJUNTA TRAJETÓRIAS PARA AS FLORESTAS: CONSTRUINDO CONHECIMENTO E SOLUÇÕES PARA FLORESTAS RESILIENTES E UM FUTURO SUSTENTÁVEL DE BASE FLORESTAL - “CHAMADA FOREST 2026”",
       "fonte": "FAPEAM",
@@ -639,7 +678,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 24,
+      "posicao_fila": 26,
       "id": "fundacao_de_amparo_a_pesquisa_e_inovacao_77bc2ae8",
       "titulo": "EDITAL SUPLEMENTAR FAPESC N.º 66/2025 PROGRAMA HORIZONTE EUROPA (2026–2027)",
       "fonte": "FAPESC",
@@ -665,7 +704,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 25,
+      "posicao_fila": 27,
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_77a2b77d",
       "titulo": "10/2026 -",
       "fonte": "FACEPE",
@@ -691,7 +730,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 26,
+      "posicao_fila": 28,
       "id": "fundacao_de_amparo_a_pesquisa_e_inovacao_8e9b374d",
       "titulo": "EDITAL SUPLEMENTAR DE SUBVENÇÃO ECONÔMICA FAPESC N.º 65/2025 PROGRAMA HORIZONTE EUROPA (2026–2027)",
       "fonte": "FAPESC",
@@ -717,7 +756,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 27,
+      "posicao_fila": 29,
       "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_271e831e",
       "titulo": "Fapern lança edital para vaga remanescente com atuação em Mossoró",
       "fonte": "FAPERN",
@@ -743,7 +782,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 28,
+      "posicao_fila": 30,
       "id": "instituto_de_pesquisa_economica_aplicada_b39f146d",
       "titulo": "Processo Seletivo Simplificado PROCIN 002/2026 -",
       "fonte": "IPEA",
@@ -769,7 +808,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 29,
+      "posicao_fila": 31,
       "id": "instituto_de_pesquisa_economica_aplicada_8f2f8b18",
       "titulo": "Processo Seletivo Simplificado PROCIN 003/2026 -",
       "fonte": "IPEA",
