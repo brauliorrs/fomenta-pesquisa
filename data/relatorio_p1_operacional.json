@@ -1,12 +1,12 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-10T00:19:47.816232-03:00",
+  "gerado_em": "2026-12-11T02:58:34.097390-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
   "catalogo_total": 240,
-  "sem_prazo": 205,
-  "elegiveis_para_visita": 185,
-  "visitados_elegiveis": 184,
+  "sem_prazo": 206,
+  "elegiveis_para_visita": 186,
+  "visitados_elegiveis": 185,
   "pendentes_de_visita_elegiveis": 1,
   "ids_pendentes_visita": [
     "fundacao_de_amparo_a_ciencia_e_tecnologi_d96f3a3d"
@@ -16,12 +16,16 @@
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
-  "novos_links_visitados_nesta_execucao": 0,
-  "ids_primeira_visita": [],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
-  "ids_acesso_recuperado": [],
-  "erros_de_acesso_ou_formato_atuais": 70,
-  "fontes_sem_prazo_extraivel_atuais": 63,
+  "novos_links_visitados_nesta_execucao": 1,
+  "ids_primeira_visita": [
+    "instituto_serrapilheira_10a_chamada_publ_888e0d67"
+  ],
+  "falhas_de_acesso_recuperadas_nesta_execucao": 1,
+  "ids_acesso_recuperado": [
+    "fundacao_amazonia_de_amparo_a_estudos_e__c0ddca55"
+  ],
+  "erros_de_acesso_ou_formato_atuais": 69,
+  "fontes_sem_prazo_extraivel_atuais": 64,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -115,9 +119,10 @@
       "visitados": 1
     },
     "FAPESPA": {
+      "acesso_recuperado_na_execucao": 1,
       "elegiveis_para_visita": 1,
-      "falha_de_acesso_ou_formato": 1,
       "sem_prazo": 1,
+      "sem_prazo_extraivel": 1,
       "visitados": 1
     },
     "FAPESQ": {
@@ -155,13 +160,15 @@
       "visitados": 23
     },
     "SERRAPILHEIRA": {
-      "elegiveis_para_visita": 14,
+      "elegiveis_para_visita": 15,
+      "outra_classificacao": 1,
       "prazo_encerrado": 10,
-      "sem_prazo": 14,
+      "primeira_visita_nesta_execucao": 1,
+      "sem_prazo": 15,
       "sem_prazo_extraivel": 4,
-      "visitados": 14
+      "visitados": 15
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "cdf1f6e3c3009545d48bcc0f532fbe06bdc0e81c5d35b77c41104d9530016c23"
+  "catalogo_sha256": "6f2c1af3cbdfa8bdbb082ba153324eb464630f1be2182d76b4904718786a9fae"
 }
