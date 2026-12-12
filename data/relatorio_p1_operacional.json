@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-11T02:58:34.097390-03:00",
+  "gerado_em": "2026-12-12T02:58:02.882031-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
-  "catalogo_total": 240,
+  "catalogo_total": 241,
   "sem_prazo": 206,
   "elegiveis_para_visita": 186,
   "visitados_elegiveis": 185,
@@ -16,13 +16,12 @@
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
-  "novos_links_visitados_nesta_execucao": 1,
-  "ids_primeira_visita": [
-    "instituto_serrapilheira_10a_chamada_publ_888e0d67"
-  ],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 1,
+  "novos_links_visitados_nesta_execucao": 0,
+  "ids_primeira_visita": [],
+  "falhas_de_acesso_recuperadas_nesta_execucao": 2,
   "ids_acesso_recuperado": [
-    "fundacao_amazonia_de_amparo_a_estudos_e__c0ddca55"
+    "fundacao_de_apoio_a_pesquisa_e_a_inovaca_ea0f0dc3",
+    "instituto_de_pesquisa_economica_aplicada_b56e2e05"
   ],
   "erros_de_acesso_ou_formato_atuais": 69,
   "fontes_sem_prazo_extraivel_atuais": 64,
@@ -119,7 +118,6 @@
       "visitados": 1
     },
     "FAPESPA": {
-      "acesso_recuperado_na_execucao": 1,
       "elegiveis_para_visita": 1,
       "sem_prazo": 1,
       "sem_prazo_extraivel": 1,
@@ -133,9 +131,10 @@
       "visitados": 15
     },
     "FAPITEC": {
+      "acesso_recuperado_na_execucao": 1,
       "elegiveis_para_visita": 1,
-      "falha_de_acesso_ou_formato": 1,
       "sem_prazo": 1,
+      "sem_prazo_extraivel": 1,
       "visitados": 1
     },
     "FAPPR": {
@@ -147,11 +146,13 @@
     "FUNDECT": {
       "elegiveis_para_visita": 2,
       "excluidos_da_auditoria": 1,
+      "falha_de_acesso_ou_formato": 1,
       "sem_prazo": 3,
-      "sem_prazo_extraivel": 2,
+      "sem_prazo_extraivel": 1,
       "visitados": 2
     },
     "IPEA": {
+      "acesso_recuperado_na_execucao": 1,
       "elegiveis_para_visita": 23,
       "falha_de_acesso_ou_formato": 1,
       "prazo_encerrado": 19,
@@ -163,12 +164,11 @@
       "elegiveis_para_visita": 15,
       "outra_classificacao": 1,
       "prazo_encerrado": 10,
-      "primeira_visita_nesta_execucao": 1,
       "sem_prazo": 15,
       "sem_prazo_extraivel": 4,
       "visitados": 15
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "6f2c1af3cbdfa8bdbb082ba153324eb464630f1be2182d76b4904718786a9fae"
+  "catalogo_sha256": "566222d4f945260a6dc048f197acb7123f4c20a05901804bc9f2d34706e26756"
 }
