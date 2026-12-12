@@ -36343,3 +36343,54 @@ requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://rond
 2026-12-11 19:31:45,942 [INFO] Tentativas de publicacao apos sync: 2
 2026-12-11 19:31:45,942 [INFO] Publicacoes concluidas apos sync: 2
 2026-12-11 19:31:45,942 [INFO] Novos editais publicados no feed hoje: 2/10.
+2026-12-12 17:44:21,004 [INFO] Inicio da execucao
+2026-12-12 17:44:28,315 [INFO] Fonte ANP retornou 1 itens
+2026-12-12 17:44:33,970 [INFO] Fonte CNPQ retornou 0 itens
+2026-12-12 17:44:35,150 [INFO] Fonte CAPES retornou 0 itens
+2026-12-12 17:46:08,530 [INFO] Fonte CONFAP retornou 0 itens
+2026-12-12 17:46:09,621 [INFO] Fonte IPEA retornou 10 itens
+2026-12-12 17:46:48,836 [WARNING] Falha ao enriquecer item https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027: HTTPSConnectionPool(host='www.ipea.gov.br', port=443): Max retries exceeded with url: /portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ipea.gov.br', port=443) at 0x7c8736e08e90>, 'Connection to www.ipea.gov.br timed out. (connect timeout=30)'))
+2026-12-12 17:46:50,275 [INFO] Fonte FIOCRUZ retornou 7 itens
+2026-12-12 17:48:40,350 [INFO] Fonte EMBRAPA retornou 0 itens
+2026-12-12 17:48:50,745 [INFO] Fonte EMBRAPII retornou 13 itens
+2026-12-12 17:48:57,017 [INFO] Fonte FUNDECI retornou 0 itens
+2026-12-12 17:48:58,618 [INFO] Fonte BASA retornou 0 itens
+2026-12-12 17:49:07,922 [INFO] Fonte BNDES retornou 0 itens
+2026-12-12 17:49:08,965 [INFO] Fonte FINEP retornou 0 itens
+2026-12-12 17:49:09,987 [INFO] Fonte DECIT retornou 0 itens
+2026-12-12 17:49:11,235 [INFO] Fonte FAPESP retornou 8 itens
+2026-12-12 17:49:28,986 [INFO] Fonte FAPERJ retornou 33 itens
+2026-12-12 17:49:50,145 [INFO] Fonte FACEPE retornou 0 itens
+2026-12-12 17:49:52,788 [INFO] Fonte FAPAC retornou 28 itens
+2026-12-12 17:51:26,500 [INFO] Fonte FAPEAL retornou 15 itens
+2026-12-12 17:51:46,539 [INFO] Fonte FAPEPI retornou 0 itens
+2026-12-12 17:51:53,938 [INFO] Fonte FAPES retornou 0 itens
+2026-12-12 17:52:01,928 [INFO] Fonte FAPEG retornou 1 itens
+2026-12-12 17:52:05,037 [INFO] Fonte FAPEMA retornou 0 itens
+2026-12-12 17:52:07,727 [INFO] Fonte FAPEMAT retornou 0 itens
+2026-12-12 17:52:09,954 [INFO] Fonte FUNDECT retornou 0 itens
+2026-12-12 17:57:27,198 [INFO] Fonte FAPESPA retornou 21 itens
+2026-12-12 18:03:39,610 [INFO] Fonte FAPESQ retornou 0 itens
+2026-12-12 18:03:43,451 [INFO] Fonte FAPESB retornou 0 itens
+2026-12-12 18:03:46,653 [INFO] Fonte FUNCAP retornou 0 itens
+2026-12-12 18:05:21,039 [INFO] Fonte FAPEAM retornou 0 itens
+2026-12-12 18:05:27,262 [INFO] Fonte FAPEAP retornou 0 itens
+2026-12-12 18:07:01,176 [INFO] Fonte FAPDF retornou 0 itens
+2026-12-12 18:07:05,578 [INFO] Fonte FAPEMIG retornou 0 itens
+2026-12-12 18:07:07,566 [INFO] Fonte FAPPR retornou 3 itens
+2026-12-12 18:07:22,652 [INFO] Fonte FAPERGS retornou 0 itens
+2026-12-12 18:10:14,652 [INFO] Fonte FAPERN retornou 0 itens
+2026-12-12 18:10:15,792 [INFO] Fonte FAPERO retornou 0 itens
+2026-12-12 18:10:19,147 [INFO] Fonte FAPITEC retornou 1 itens
+2026-12-12 18:14:54,039 [INFO] Fonte FAPT retornou 0 itens
+2026-12-12 18:14:58,308 [INFO] Fonte FAPESC retornou 3 itens
+2026-12-12 18:16:42,619 [INFO] Fonte SERRAPILHEIRA retornou 0 itens
+2026-12-12 18:16:42,661 [INFO] Prazos recuperados documentalmente (sob HOLD): {'documentados': 3, 'aplicados': 2, 'links_divergentes': 0, 'invalidos': 0}
+2026-12-12 18:16:56,254 [INFO] Publicacao adiada para etapa posterior ao sync dos assets publicos.
+2026-12-12 18:16:56,269 [INFO] Total coletado: 79
+2026-12-12 18:16:56,269 [INFO] Novos: 0 | Prorrogados: 0 | Atualizados: 79 | Mantidos: 0 | Deduplicados por chave: 34
+2026-12-12 18:16:56,269 [INFO] Repostados/Publicados: 0
+2026-12-12 18:16:56,269 [INFO] Bloqueados para postagem: 0
+2026-12-12 18:16:56,269 [INFO] Expirados removidos da base: 2
+2026-12-12 18:16:56,269 [INFO] Erros por fonte: 0
+2026-12-12 18:16:56,269 [INFO] Fim da execucao
