@@ -1,9 +1,9 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-12T02:58:02.882031-03:00",
+  "gerado_em": "2026-12-13T01:41:11.117685-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
-  "catalogo_total": 241,
+  "catalogo_total": 239,
   "sem_prazo": 206,
   "elegiveis_para_visita": 186,
   "visitados_elegiveis": 185,
@@ -18,13 +18,10 @@
   },
   "novos_links_visitados_nesta_execucao": 0,
   "ids_primeira_visita": [],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 2,
-  "ids_acesso_recuperado": [
-    "fundacao_de_apoio_a_pesquisa_e_a_inovaca_ea0f0dc3",
-    "instituto_de_pesquisa_economica_aplicada_b56e2e05"
-  ],
-  "erros_de_acesso_ou_formato_atuais": 69,
-  "fontes_sem_prazo_extraivel_atuais": 64,
+  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
+  "ids_acesso_recuperado": [],
+  "erros_de_acesso_ou_formato_atuais": 73,
+  "fontes_sem_prazo_extraivel_atuais": 60,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -105,10 +102,10 @@
     },
     "FAPESB": {
       "elegiveis_para_visita": 12,
-      "falha_de_acesso_ou_formato": 3,
+      "falha_de_acesso_ou_formato": 5,
       "prazo_encerrado": 2,
       "sem_prazo": 12,
-      "sem_prazo_extraivel": 7,
+      "sem_prazo_extraivel": 5,
       "visitados": 12
     },
     "FAPESC": {
@@ -125,13 +122,12 @@
     },
     "FAPESQ": {
       "elegiveis_para_visita": 15,
-      "falha_de_acesso_ou_formato": 5,
+      "falha_de_acesso_ou_formato": 7,
       "sem_prazo": 15,
-      "sem_prazo_extraivel": 10,
+      "sem_prazo_extraivel": 8,
       "visitados": 15
     },
     "FAPITEC": {
-      "acesso_recuperado_na_execucao": 1,
       "elegiveis_para_visita": 1,
       "sem_prazo": 1,
       "sem_prazo_extraivel": 1,
@@ -152,7 +148,6 @@
       "visitados": 2
     },
     "IPEA": {
-      "acesso_recuperado_na_execucao": 1,
       "elegiveis_para_visita": 23,
       "falha_de_acesso_ou_formato": 1,
       "prazo_encerrado": 19,
@@ -170,5 +165,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "566222d4f945260a6dc048f197acb7123f4c20a05901804bc9f2d34706e26756"
+  "catalogo_sha256": "414512ed23e07fc6d7de8080f5a8dcb7aebe9332394a9dbda469df183eec2f4e"
 }
