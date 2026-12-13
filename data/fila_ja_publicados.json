@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T14:01:15.543551-03:00",
+  "generated_at": "2026-12-13T14:31:40.937410-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
   "total_elegiveis_automaticamente": 0,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-13T14:31:37.769487-03:00",
+    "gerado_em": "2026-12-13T14:31:40.990916-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
     "publicacoes_feed_hoje": 0,
