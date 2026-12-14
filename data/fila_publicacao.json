@@ -1,28 +1,21 @@
 {
-  "generated_at": "2026-12-14T15:32:50.580255-03:00",
+  "generated_at": "2026-12-14T16:05:43.711214-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
-  "total_elegiveis_automaticamente": 1,
+  "total_elegiveis_automaticamente": 0,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-14T16:04:54.832998-03:00",
+    "gerado_em": "2026-12-14T16:06:02.826519-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
-    "publicacoes_feed_hoje": 0,
-    "carrossel_ja_publicado_hoje": false,
-    "capacidade_restante_hoje": 10,
-    "total_ineditos": 1,
-    "previstos_no_horizonte": 1,
+    "publicacoes_feed_hoje": 1,
+    "carrossel_ja_publicado_hoje": true,
+    "capacidade_restante_hoje": 0,
+    "total_ineditos": 0,
+    "previstos_no_horizonte": 0,
     "em_risco_antes_do_vencimento": 0,
     "itens_em_risco": [],
     "fora_do_horizonte": 0,
     "ids_fora_do_horizonte": [],
-    "previsoes": [
-      {
-        "id": "conselho_nacional_das_fundacoes_estaduai_2ec029ee",
-        "data_prevista": "2026-12-14",
-        "prazo": "2027-02-15",
-        "horario_publicacao_confirmado": false
-      }
-    ],
+    "previsoes": [],
     "alerta_gargalo": false,
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
@@ -31,35 +24,8 @@
   "total_bloqueados_ou_sem_prazo": 210,
   "total_encerrados_monitorados": 5,
   "tipo_fila": "fila_1_ineditos",
-  "total_prontos": 1,
-  "total_ineditos": 1,
-  "total_ja_publicados": 29,
-  "itens": [
-    {
-      "posicao_fila": 1,
-      "id": "conselho_nacional_das_fundacoes_estaduai_2ec029ee",
-      "titulo": "Serrapilheira lança edital com R$ 3 milhões em apoio a cinco jovens cientistas",
-      "fonte": "CONFAP",
-      "orgao": "Conselho Nacional das Fundações Estaduais de Amparo à Pesquisa",
-      "prazo": "2027-02-15",
-      "status": "novo",
-      "score_editorial": 100,
-      "ultima_postagem": null,
-      "quantidade_postagens": 0,
-      "instagram_feed_publicado": false,
-      "validacao_inscricoes": "triagem_automatica_sem_homologacao_do_prazo_oficial",
-      "repostagem_bloqueada": false,
-      "urgencia_dias": 63,
-      "risco_vencimento": "prazo_futuro_sem_horario",
-      "prazo_com_horario": false,
-      "link": "https://news.confap.org.br/serrapilheira-lanca-edital-com-r-3-milhoes-em-apoio-a-cinco-jovens-cientistas/",
-      "caption": "Oportunidade no radar: Serrapilheira lança edital com R$ 3 milhões em apoio a cinco jovens cientistas\n\nO Instituto Serrapilheira lançou na quinta-feira (10) a 10ª chamada de apoio à ciência, com investimento de R$ 3 milhões para apoiar cinco pesquisadores nas áreas de ciências naturais (ciências da vida, física, química, geociências), matemática e ciência da computação.\n\nInstituição: Conselho Nacional das Fundações Estaduais de Amparo à Pesquisa\nPúblico-alvo: Pesquisadores e instituições de pesquisa\nTipo: Pesquisa\nAbertura das inscrições: Não informado\nPrazo final: 15/02/2027\n\nLink oficial do edital:\nhttps://news.confap.org.br/serrapilheira-lanca-edital-com-r-3-milhoes-em-apoio-a-cinco-jovens-cientistas/\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Confap #Projetosdepesquisa #Chamadapublica #Pesquisadores #Instituicoesdepesquisa",
-      "card_header": "EDITAL CONFAP",
-      "card_title": "Serrapilheira lança edital com R$ 3 milhões em apoio a cinco jovens cientistas",
-      "card_deadline": "PRAZO: 15/02",
-      "card_summary": "Voltado a pesquisadores e instituições de pesquisa. Prazo final em 15/02/2027. Confira os critérios no edital.",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    }
-  ]
+  "total_prontos": 0,
+  "total_ineditos": 0,
+  "total_ja_publicados": 30,
+  "itens": []
 }
