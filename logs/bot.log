@@ -36453,3 +36453,60 @@ requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://rond
 2026-12-13 17:31:41,068 [INFO] Tentativas de publicacao apos sync: 0
 2026-12-13 17:31:41,068 [INFO] Publicacoes concluidas apos sync: 0
 2026-12-13 17:31:41,068 [INFO] Novos editais publicados no feed hoje: 0/10.
+2026-12-14 18:32:50,580 [INFO] Inicio da execucao
+2026-12-14 18:33:10,273 [INFO] Fonte ANP retornou 1 itens
+2026-12-14 18:33:14,646 [INFO] Fonte CNPQ retornou 0 itens
+2026-12-14 18:33:15,278 [INFO] Fonte CAPES retornou 0 itens
+2026-12-14 18:33:17,254 [INFO] Fonte CONFAP retornou 7 itens
+2026-12-14 18:33:40,954 [INFO] Fonte IPEA retornou 10 itens
+2026-12-14 18:34:18,802 [WARNING] Falha ao enriquecer item https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027: HTTPSConnectionPool(host='www.ipea.gov.br', port=443): Max retries exceeded with url: /portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ipea.gov.br', port=443) at 0x7cf1db442fd0>, 'Connection to www.ipea.gov.br timed out. (connect timeout=30)'))
+2026-12-14 18:34:21,210 [INFO] Fonte FIOCRUZ retornou 7 itens
+2026-12-14 18:36:09,894 [INFO] Fonte EMBRAPA retornou 0 itens
+2026-12-14 18:36:17,570 [INFO] Fonte EMBRAPII retornou 13 itens
+2026-12-14 18:36:23,324 [INFO] Fonte FUNDECI retornou 0 itens
+2026-12-14 18:36:24,373 [INFO] Fonte BASA retornou 0 itens
+2026-12-14 18:36:25,319 [INFO] Fonte BNDES retornou 8 itens
+2026-12-14 18:36:36,675 [INFO] Fonte FINEP retornou 0 itens
+2026-12-14 18:36:37,492 [INFO] Fonte DECIT retornou 0 itens
+2026-12-14 18:36:38,534 [INFO] Fonte FAPESP retornou 8 itens
+2026-12-14 18:36:54,447 [INFO] Fonte FAPERJ retornou 33 itens
+2026-12-14 18:37:14,588 [INFO] Fonte FACEPE retornou 0 itens
+2026-12-14 18:37:16,548 [INFO] Fonte FAPAC retornou 28 itens
+2026-12-14 18:38:15,356 [INFO] Fonte FAPEAL retornou 3 itens
+2026-12-14 18:38:19,903 [INFO] Fonte FAPEPI retornou 0 itens
+2026-12-14 18:38:28,728 [INFO] Fonte FAPES retornou 0 itens
+2026-12-14 18:38:30,688 [INFO] Fonte FAPEG retornou 1 itens
+2026-12-14 18:38:33,492 [INFO] Fonte FAPEMA retornou 0 itens
+2026-12-14 18:38:36,351 [INFO] Fonte FAPEMAT retornou 0 itens
+2026-12-14 18:38:45,652 [INFO] Fonte FUNDECT retornou 0 itens
+2026-12-14 18:43:57,046 [INFO] Fonte FAPESPA retornou 21 itens
+2026-12-14 18:50:18,274 [INFO] Fonte FAPESQ retornou 0 itens
+2026-12-14 18:50:22,074 [INFO] Fonte FAPESB retornou 0 itens
+2026-12-14 18:50:23,054 [INFO] Fonte FUNCAP retornou 0 itens
+2026-12-14 18:51:59,143 [INFO] Fonte FAPEAM retornou 0 itens
+2026-12-14 18:52:05,341 [INFO] Fonte FAPEAP retornou 0 itens
+2026-12-14 18:52:39,525 [INFO] Fonte FAPDF retornou 17 itens
+2026-12-14 18:53:09,672 [WARNING] Falha ao enriquecer item https://www.fap.df.gov.br/documents/d/fap/edital-n-02-2026-fapdf-participa-pdf: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-14 18:53:39,975 [WARNING] Falha ao enriquecer item https://www.fap.df.gov.br/documents/d/fap/edital-n-03-2026-fapdf-movimenta-pdf: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-14 18:54:10,554 [WARNING] Falha ao enriquecer item https://www.fap.df.gov.br/documents/d/fap/edital-de-chamamento-publico-de-servidores-n-01-2026-pdf: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-14 18:54:41,080 [WARNING] Falha ao enriquecer item https://www.fap.df.gov.br/documents/d/fap/sei_gdf-207047077-edital-n-11-2026-programa-fapdf-start-bsb-3-ciclo-pdf: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-14 18:55:13,371 [WARNING] Falha ao enriquecer item https://www.fap.df.gov.br/documents/d/fap/chamada-publica-fapdf-n-12-2026-selecao-de-bolsistas-para-atuacao-no-apoio-e-desenvolvimento-do-tecnova-iii-pdf: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-14 18:55:43,663 [WARNING] Falha ao enriquecer item https://www.fap.df.gov.br/documents/d/fap/sei_212973162_chamada_publica_63-pdf: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-14 18:55:49,653 [INFO] Fonte FAPEMIG retornou 0 itens
+2026-12-14 18:55:50,884 [INFO] Fonte FAPPR retornou 3 itens
+2026-12-14 18:55:57,807 [INFO] Fonte FAPERGS retornou 0 itens
+2026-12-14 18:59:10,757 [INFO] Fonte FAPERN retornou 0 itens
+2026-12-14 18:59:11,881 [INFO] Fonte FAPERO retornou 0 itens
+2026-12-14 18:59:14,915 [INFO] Fonte FAPITEC retornou 1 itens
+2026-12-14 19:03:51,341 [INFO] Fonte FAPT retornou 0 itens
+2026-12-14 19:03:54,917 [INFO] Fonte FAPESC retornou 3 itens
+2026-12-14 19:04:14,214 [INFO] Fonte SERRAPILHEIRA retornou 19 itens
+2026-12-14 19:04:33,429 [INFO] Prazos recuperados documentalmente (sob HOLD): {'documentados': 3, 'aplicados': 2, 'links_divergentes': 0, 'invalidos': 0}
+2026-12-14 19:04:54,877 [INFO] Publicacao adiada para etapa posterior ao sync dos assets publicos.
+2026-12-14 19:04:54,898 [INFO] Total coletado: 99
+2026-12-14 19:04:54,898 [INFO] Novos: 1 | Prorrogados: 0 | Atualizados: 98 | Mantidos: 0 | Deduplicados por chave: 30
+2026-12-14 19:04:54,898 [INFO] Repostados/Publicados: 0
+2026-12-14 19:04:54,898 [INFO] Bloqueados para postagem: 0
+2026-12-14 19:04:54,898 [INFO] Expirados removidos da base: 0
+2026-12-14 19:04:54,898 [INFO] Erros por fonte: 0
+2026-12-14 19:04:54,898 [INFO] Fim da execucao
