@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-13T01:41:11.117685-03:00",
+  "gerado_em": "2026-12-14T00:51:51.624475-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
   "catalogo_total": 239,
@@ -16,12 +16,14 @@
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
-  "novos_links_visitados_nesta_execucao": 0,
-  "ids_primeira_visita": [],
+  "novos_links_visitados_nesta_execucao": 1,
+  "ids_primeira_visita": [
+    "fundacao_de_amparo_a_pesquisa_do_estado__e5ae44d0"
+  ],
   "falhas_de_acesso_recuperadas_nesta_execucao": 0,
   "ids_acesso_recuperado": [],
-  "erros_de_acesso_ou_formato_atuais": 73,
-  "fontes_sem_prazo_extraivel_atuais": 60,
+  "erros_de_acesso_ou_formato_atuais": 75,
+  "fontes_sem_prazo_extraivel_atuais": 58,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -77,6 +79,7 @@
     },
     "FAPEAL": {
       "elegiveis_para_visita": 1,
+      "primeira_visita_nesta_execucao": 1,
       "sem_prazo": 1,
       "sem_prazo_extraivel": 1,
       "visitados": 1
@@ -102,10 +105,10 @@
     },
     "FAPESB": {
       "elegiveis_para_visita": 12,
-      "falha_de_acesso_ou_formato": 5,
+      "falha_de_acesso_ou_formato": 6,
       "prazo_encerrado": 2,
       "sem_prazo": 12,
-      "sem_prazo_extraivel": 5,
+      "sem_prazo_extraivel": 4,
       "visitados": 12
     },
     "FAPESC": {
@@ -122,9 +125,9 @@
     },
     "FAPESQ": {
       "elegiveis_para_visita": 15,
-      "falha_de_acesso_ou_formato": 7,
+      "falha_de_acesso_ou_formato": 8,
       "sem_prazo": 15,
-      "sem_prazo_extraivel": 8,
+      "sem_prazo_extraivel": 7,
       "visitados": 15
     },
     "FAPITEC": {
@@ -165,5 +168,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "414512ed23e07fc6d7de8080f5a8dcb7aebe9332394a9dbda469df183eec2f4e"
+  "catalogo_sha256": "a75bd971bec128066073b50c53c75044c3e1a895ac3642bb5fb6bc99b585f0b0"
 }
