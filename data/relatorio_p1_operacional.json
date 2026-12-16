@@ -1,12 +1,12 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-15T07:09:48.512233-03:00",
+  "gerado_em": "2026-12-16T03:00:09.737183-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
-  "catalogo_total": 240,
-  "sem_prazo": 206,
-  "elegiveis_para_visita": 186,
-  "visitados_elegiveis": 185,
+  "catalogo_total": 239,
+  "sem_prazo": 207,
+  "elegiveis_para_visita": 187,
+  "visitados_elegiveis": 186,
   "pendentes_de_visita_elegiveis": 1,
   "ids_pendentes_visita": [
     "fundacao_de_amparo_a_ciencia_e_tecnologi_d96f3a3d"
@@ -16,11 +16,16 @@
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
-  "novos_links_visitados_nesta_execucao": 0,
-  "ids_primeira_visita": [],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
-  "ids_acesso_recuperado": [],
-  "erros_de_acesso_ou_formato_atuais": 77,
+  "novos_links_visitados_nesta_execucao": 1,
+  "ids_primeira_visita": [
+    "conselho_nacional_das_fundacoes_estaduai_85217882"
+  ],
+  "falhas_de_acesso_recuperadas_nesta_execucao": 2,
+  "ids_acesso_recuperado": [
+    "instituto_de_pesquisa_economica_aplicada_bb740343",
+    "instituto_de_pesquisa_economica_aplicada_bf166fec"
+  ],
+  "erros_de_acesso_ou_formato_atuais": 76,
   "fontes_sem_prazo_extraivel_atuais": 57,
   "fontes": {
     "ANP": {
@@ -44,14 +49,15 @@
       "visitados": 4
     },
     "CONFAP": {
-      "elegiveis_para_visita": 22,
+      "elegiveis_para_visita": 23,
       "excluidos_da_auditoria": 5,
       "falha_de_acesso_ou_formato": 3,
-      "outra_classificacao": 1,
+      "outra_classificacao": 2,
       "prazo_encerrado": 4,
-      "sem_prazo": 27,
+      "primeira_visita_nesta_execucao": 1,
+      "sem_prazo": 28,
       "sem_prazo_extraivel": 14,
-      "visitados": 22
+      "visitados": 23
     },
     "FACEPE": {
       "ainda_nao_visitados": 1,
@@ -148,9 +154,10 @@
       "visitados": 2
     },
     "IPEA": {
+      "acesso_recuperado_na_execucao": 2,
       "elegiveis_para_visita": 23,
-      "falha_de_acesso_ou_formato": 3,
-      "prazo_encerrado": 17,
+      "falha_de_acesso_ou_formato": 2,
+      "prazo_encerrado": 18,
       "sem_prazo": 23,
       "sem_prazo_extraivel": 3,
       "visitados": 23
@@ -165,5 +172,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "553ad9ea2d06d035377fd3cd45cf478f08dfe7ef5633d211da4119d958bf9a55"
+  "catalogo_sha256": "0de558f9afe49971790a59979f0508b26c9bf07768879861190e5032a9f79794"
 }

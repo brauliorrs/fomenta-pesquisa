@@ -1,24 +1,25 @@
 {
-  "gerado_em": "2026-12-15T07:09:48.512233-03:00",
+  "gerado_em": "2026-12-16T03:00:09.737183-03:00",
   "etapa": 2,
   "status_etapa": "EM_ANDAMENTO",
   "metodo": "inventario_todos_sem_prazo_com_diagnostico_sem_promocao_automatica",
   "sumario": {
-    "total_catalogo": 240,
-    "sem_prazo_atuais": 206,
+    "total_catalogo": 239,
+    "sem_prazo_atuais": 207,
     "linha_de_base_historica": 168,
-    "com_auditoria_de_link": 185,
+    "com_auditoria_de_link": 186,
     "nao_visitados_automaticamente": 21,
     "status_por_categoria": {
       "bloqueio_editorial_a_conferir": 12,
       "datas_ambiguas": 2,
-      "falha_de_acesso_ou_formato": 77,
+      "falha_de_acesso_ou_formato": 76,
       "inscricoes_encerradas_confirmadas_por_errata": 1,
       "inscricoes_encerradas_confirmadas_por_resultado_final": 1,
       "nao_extraido_do_link": 57,
       "noticia_institucional_sem_inscricoes": 7,
       "pagina_agregadora_nao_e_edital": 1,
-      "prazo_de_inscricao_encerrado": 48
+      "prazo_de_inscricao_encerrado": 49,
+      "prazo_localizado_revisao_humana": 1
     },
     "confrontos_oficiais_no_catalogo": 2,
     "casos_historicos_fora_do_catalogo": 4,
@@ -87,7 +88,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T16:23:25.069264-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -301,7 +302,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [
         {
           "data": "2026-12-21",
@@ -439,7 +440,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -487,7 +488,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -532,6 +533,32 @@
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-10T00:19:47.816232-03:00",
       "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "conselho_nacional_das_fundacoes_estaduai_85217882",
+      "titulo": "CONFAP lança chamada de apoio complementar à MSCA Intercâmbio de Pessoal 2027, da União Europeia",
+      "fonte": "CONFAP",
+      "link_catalogado": "https://news.confap.org.br/confap-lanca-chamada-de-apoio-complementar-a-msca-intercambio-de-pessoal-2027-da-uniao-europeia/",
+      "status": "prazo_localizado_revisao_humana",
+      "motivo": "Prazo futuro extraido, mas fase e retificacoes exigem homologacao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2027-04-13",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2027-04-13",
+          "trecho": "Prazo para submissão de propostas: 13 de abril de 2027."
+        }
+      ],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
       "publicacao_autorizada": false
@@ -1969,7 +1996,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1990,7 +2017,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2011,7 +2038,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2032,7 +2059,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2053,7 +2080,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2074,7 +2101,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2180,7 +2207,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2202,7 +2229,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2246,7 +2273,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2268,7 +2295,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2290,7 +2317,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2312,7 +2339,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2334,7 +2361,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2378,7 +2405,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2400,7 +2427,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2422,7 +2449,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2489,7 +2516,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2533,7 +2560,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2555,7 +2582,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2577,7 +2604,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2599,7 +2626,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2621,7 +2648,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2688,7 +2715,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2710,7 +2737,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2733,7 +2760,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2755,7 +2782,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2844,7 +2871,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2890,7 +2917,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2934,7 +2961,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2956,7 +2983,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2978,7 +3005,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3000,7 +3027,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3324,7 +3351,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3391,7 +3418,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3413,7 +3440,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3435,7 +3462,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3501,7 +3528,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3524,7 +3551,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3546,7 +3573,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3613,7 +3640,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3805,7 +3832,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-12T02:58:02.882031-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [
         {
           "data": "2026-10-19",
@@ -4242,7 +4269,7 @@
       "fonte": "IPEA",
       "link_catalogado": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "motivo": "Coleta nao concluiu: errata_pendente_de_revisao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -4252,7 +4279,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -4263,19 +4290,24 @@
       "titulo": "Chamada Pública nº 030/2026",
       "fonte": "IPEA",
       "link_catalogado": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16505-chamada-publica-n-030-2026",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
-      "data_candidata": null,
+      "data_candidata": "2026-10-01",
       "fase": null,
       "pendencias_editoriais_de_origem": [
         "Prazo final nao identificado.",
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
-      "evidencia_extrator": [],
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2026-10-01",
+          "trecho": "Prazo de inscrição: 16/09/2026 a 01/10/2026"
+        }
+      ],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
       "publicacao_autorizada": false
@@ -4408,7 +4440,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-15T07:09:48.512233-03:00",
+      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
       "evidencia_extrator": [
         {
           "data": "2027-02-15",
@@ -4867,5 +4899,5 @@
       "publicacao_autorizada": false
     }
   ],
-  "catalogo_sha256": "553ad9ea2d06d035377fd3cd45cf478f08dfe7ef5633d211da4119d958bf9a55"
+  "catalogo_sha256": "0de558f9afe49971790a59979f0508b26c9bf07768879861190e5032a9f79794"
 }
