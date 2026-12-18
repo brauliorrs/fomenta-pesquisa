@@ -32,6 +32,7 @@ def reconcile_documented_deadlines(
     editais: list[dict[str, Any]],
     ledger: dict[str, Any],
     timezone_name: str = 'America/Sao_Paulo',
+    *, now: datetime | None = None,
 ) -> dict[str, int]:
     """Mutacao restritiva: recupera prazo e registra HOLD obrigatorio.
 
@@ -43,6 +44,8 @@ def reconcile_documented_deadlines(
     by_id = {str(item.get('id') or ''): item for item in editais}
     counters = {'documentados': 0, 'aplicados': 0, 'links_divergentes': 0, 'invalidos': 0}
     zone = ZoneInfo(timezone_name)
+    reference = now if now is not None else datetime.now(zone)
+    reference = reference.replace(tzinfo=zone) if reference.tzinfo is None else reference.astimezone(zone)
     for key, record in ledger['registros'].items():
         counters['documentados'] += 1
         item = by_id.get(key)
@@ -86,7 +89,7 @@ def reconcile_documented_deadlines(
         item['pendencias_editoriais'] = [HOLD_REASON]
         # Se a chamada foi encerrada por data anterior, nao deixar status
         # incoerente com prazo retificado; porem segue bloqueada pelo HOLD.
-        if item.get('status') == 'encerrado' and parsed[0] > datetime.now(zone):
+        if item.get('status') == 'encerrado' and parsed[0] > reference:
             item['status'] = 'atualizado'
         counters['aplicados'] += 1
     return counters

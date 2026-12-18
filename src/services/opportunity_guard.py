@@ -120,6 +120,12 @@ def opportunity_gate(
         if audience in inferred or not audience:
             return False, 'Publico-alvo precisa de comprovacao no edital oficial.', False
 
+    # Os portais federais podem listar programas sem indicar elegibilidade.
+    if _fold(edital.get('fonte')).upper() in {'CAPES', 'CNPQ'}:
+        audience = _fold(edital.get('publico_alvo')).strip()
+        if audience in {'', 'comunidade academica', 'pesquisadores', 'publico-alvo nao confirmado no edital oficial'}:
+            return False, 'Publico-alvo precisa de comprovacao no edital oficial.', False
+
     # Recuperar uma data não autoriza postagem: pendência persiste entre coletas.
     if edital.get('bloqueio_recuperacao_prazo') is True:
         return False, 'Prazo recuperado: revisao editorial de fase e publico pendente.', False

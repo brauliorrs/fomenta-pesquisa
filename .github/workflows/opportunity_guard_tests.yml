@@ -5,6 +5,9 @@ on:
     paths:
       - 'src/**'
       - 'tests/test_opportunity_guard.py'
+      - 'tests/test_federal_sources.py'
+      - 'data/fontes.json'
+      - '.github/workflows/monitorar_fontes.yml'
       - 'tests/test_source_expansion.py'
       - 'tests/test_publication_queue.py'
       - 'tests/test_deadline_evidence.py'
@@ -31,6 +34,7 @@ jobs:
         run: |
           python -m unittest discover -s tests -p 'test_opportunity_guard.py' -v
           python -m unittest discover -s tests -p 'test_source_expansion.py' -v
+          python -m unittest discover -s tests -p 'test_federal_sources.py' -v
           python -m unittest discover -s tests -p 'test_publication_queue.py' -v
           python -m unittest discover -s tests -p 'test_deadline_evidence.py' -v
           python -m unittest discover -s tests -p 'test_stage2_inventory.py' -v
