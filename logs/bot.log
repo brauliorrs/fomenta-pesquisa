@@ -37224,3 +37224,7 @@ requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.to.gov.br', po
 2026-12-18 09:39:32,855 [INFO] Expirados removidos da base: 1
 2026-12-18 09:39:32,855 [INFO] Erros por fonte: 9
 2026-12-18 09:39:32,855 [INFO] Fim da execucao
+2026-12-18 09:39:37,006 [INFO] Excecao editorial etapa 6: excecao_desabilitada; itens aprovados=0
+2026-12-18 09:39:37,049 [INFO] Tentativas de publicacao apos sync: 0
+2026-12-18 09:39:37,049 [INFO] Publicacoes concluidas apos sync: 0
+2026-12-18 09:39:37,049 [INFO] Novos editais publicados no feed hoje: 0/10.
