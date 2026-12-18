@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-18",
   "policy": "Registrar dados de inscrição conforme evidência oficial sem autorização automática de publicações. A fase e as restrições devem constar no catálogo.",
   "registros": {
     "fundacao_de_amparo_a_pesquisa_do_estado__70bb5a90": {
@@ -46,6 +46,32 @@
       "decisao": "DOCUMENTADO_PENDENTE_LIBERACAO",
       "revisado_em": "2026-11-29",
       "nota": "Comunicado institucional de 23/11 confirma segunda prorrogação da primeira fase da 22ª rodada (AgilFAP). Data de abertura 05/10 consta do adendo oficial de 03/11: https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.03-Adendo-01-Prorrogacao.pdf. Notícia e listagem oficial indexadas; acesso direto à segunda prorrogação retornou timeout; PDF mais recente não recuperado. Não atribuir prazo de 2ª fase, não promover versão antiga ffdd70ba nem autorizar publicação."
+    },
+    "conselho_nacional_de_desenvolvimento_cie_14e1e4ae": {
+      "id": "conselho_nacional_de_desenvolvimento_cie_14e1e4ae",
+      "link_catalogado": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+      "fase": "submissao_propostas",
+      "inicio_inscricao": "2026-12-15",
+      "prazo_inscricao": "2027-03-31T23:59:00-03:00",
+      "publico_alvo": "Redes interinstitucionais com pelo menos três pesquisadores doutores vinculados a ICTs distintas da mesma região geográfica; ICT principal com programa de pós-graduação stricto sensu e pelo menos duas ICTs associadas. Coordenação por doutor com vínculo formal e Lattes atualizado, conforme itens 1.2 e 3.2 do edital.",
+      "fonte_documental": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+      "houve_prorrogacao": false,
+      "decisao": "DOCUMENTADO_PENDENTE_LIBERACAO",
+      "revisado_em": "2026-12-18",
+      "nota": "PDF oficial, itens 2 (cronograma) e 6.2 (horário de Brasília): 31/03/2027 às 23h59. HTML contém ano 2026 incoerente com lançamento em 15/12/2026. Sem publicação automática; revalidar retificações."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_544ebf96": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_544ebf96",
+      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern",
+      "fase": "inscricao_professores",
+      "inicio_inscricao": "2026-12-23",
+      "prazo_inscricao": "2027-01-11T17:00:00-03:00",
+      "publico_alvo": "Professores efetivos de Física do ensino médio da rede pública de educação básica, em exercício em sala de aula, licenciados em Física e com currículo na Plataforma Freire, conforme item 7 do edital.",
+      "fonte_documental": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2948438_sei_2948120_edital_30_2026.pdf/@@display-file/file",
+      "houve_prorrogacao": false,
+      "decisao": "DOCUMENTADO_PENDENTE_LIBERACAO",
+      "revisado_em": "2026-12-18",
+      "nota": "Edital 30/2026, itens 3 e 7. Substituir a URL de edicao /edit pela pagina publica. Inscricoes futuras a partir de 23/12/2026. Sem publicacao automatica."
     }
   }
 }

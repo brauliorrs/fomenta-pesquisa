@@ -5,7 +5,7 @@ from bs4 import BeautifulSoup
 import requests
 
 from src.models import SourceConfig
-from src.services.federal_opportunities import enrich_federal
+from src.services.federal_opportunities import enrich_federal, cnpq_primary_pdf_link, recover_cnpq_pdf
 from src.services.normalize_service import NormalizeService
 from src.services.opportunity_guard import opportunity_gate
 from src.services.render_service import RenderService
@@ -38,6 +38,30 @@ class TestFederalSources(unittest.TestCase):
         self.assertEqual(items[0]['link'], 'https://www.gov.br' + CATEDRA)
         self.assertEqual(items[0]['categoria'], 'bolsa')
         self.assertIsNone(items[0]['data_expiracao'])
+
+    def test_capes_url_edicao_publica_e_periodo_cern(self):
+        source = CAPESSource(config('CAPES', CAPES_LIST))
+        items = source.parse(f'<h2>Editais Abertos</h2><ul><li><a href="{CATEDRA}/edit">Programa Cátedra</a></li><li><a href="{CATEDRA}">Duplicado</a></li></ul>')
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]['link'], 'https://www.gov.br' + CATEDRA)
+        row = enrich_federal({}, document('<table><tr><td>Período de inscrição</td><td>23/12/2026 a 11/01/2027, até às 17h (horário oficial de Brasília)</td></tr></table>'), '')
+        self.assertEqual(row['data_abertura'], '2026-12-23')
+        self.assertEqual(row['data_expiracao'], '2027-01-11T17:00:00-03:00')
+
+    def test_cnpq_pdf_primario_e_retificacao(self):
+        link = 'https://www.gov.br' + CALL
+        pdf = link.rsplit('/', 1)[0] + '/Chamada.pdf'
+        soup = document(f'<a href="{pdf}">Chamada</a>')
+        self.assertEqual(cnpq_primary_pdf_link(soup, link), pdf)
+        self.assertIsNone(cnpq_primary_pdf_link(document(f'<a href="{pdf}">Chamada</a><a href="{pdf.replace("Chamada", "Retificacao")}">Retificação</a>'), link))
+        content = ('2 – CRONOGRAMA\nLançamento da Chamada no Diário Oficial da União e na página do CNPq 15/12/2026\n'
+                   'Data-limite para submissão das propostas 31/03/2027 (até as\n23h59)\n'
+                   '3 – CRITÉRIOS DE ELEGIBILIDADE\n6.2 Horário de Brasília')
+        item = recover_cnpq_pdf({}, pdf, content)
+        self.assertEqual(item['data_expiracao'], '2027-03-31T23:59:00-03:00')
+        self.assertTrue(item['bloqueio_recuperacao_prazo'])
+        self.assertEqual(item['prazo_fonte_documental'], pdf)
+        self.assertNotIn('data_expiracao', recover_cnpq_pdf({}, pdf, content.replace('2027', '2026')))
 
     def test_cnpq_pagina_todos_os_lotes(self):
         source = CNPQSource(config('CNPQ', CNPQ_LIST))
@@ -92,6 +116,34 @@ class TestFederalSources(unittest.TestCase):
         self.assertEqual(row['data_expiracao'], '2027-01-07')
         row = enrich_federal({}, document('<p>Inscrições: 15/12/2026 a 31/03/2026</p>'), '')
         self.assertNotIn('data_expiracao', row)
+
+    def test_cnpq_35_documento_corrige_ano_sem_liberar_publicacao(self):
+        from datetime import datetime
+        from src.services.recovered_deadlines import read_documented_deadlines, reconcile_documented_deadlines
+        ledger = read_documented_deadlines()
+        key, record = next((key, value) for key, value in ledger['registros'].items()
+                           if '/chamada-no-35-2026/' in value['link_catalogado'])
+        row = {'id':key,'link':record['link_catalogado'],'status':'novo'}
+        self.assertEqual(reconcile_documented_deadlines([row], ledger, now=datetime.fromisoformat(NOW))['aplicados'], 1)
+        self.assertEqual(row['data_expiracao'], '2027-03-31T23:59:00-03:00')
+        self.assertTrue(row['prazo_fonte_documental'].endswith('/Chamada_35_2026.pdf'))
+        self.assertTrue(row['bloqueio_recuperacao_prazo'])
+        self.assertFalse(row['pronto_para_postagem'])
+
+    def test_hold_do_pdf_recuperado_em_registro_existente(self):
+        from src.services.dedup_service import DedupService
+        from src.models import Edital
+        fields = dict(id='test-pdf', titulo='Chamada CNPq', orgao='CNPq', fonte='CNPQ', uf='BR',
+                      categoria='pesquisa', link='https://www.gov.br' + CALL, resumo='Pesquisa',
+                      publico_alvo='Pesquisadores', data_abertura=None, data_expiracao=None,
+                      data_ultima_coleta=NOW)
+        original = Edital(**fields).to_dict()
+        incoming = Edital(**{**fields, 'data_expiracao':'2027-03-31', 'bloqueio_recuperacao_prazo':True,
+                             'prazo_fonte_documental':'https://www.gov.br/chamada.pdf',
+                             'prazo_fase_recuperada':'submissao_propostas'})
+        merged, _ = DedupService().merge(DedupService().index_existing([original]), [incoming])
+        self.assertTrue(merged[0].bloqueio_recuperacao_prazo)
+        self.assertFalse(opportunity_gate(merged[0].to_dict())[0])
 
     def test_prazos_ambiguos_e_sem_publico_nao_liberam(self):
         soup = document('<table><tr><td>Inscrição das propostas até</td><td>30/12/2026</td></tr>'

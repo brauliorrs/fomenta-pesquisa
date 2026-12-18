@@ -36,7 +36,12 @@ class CAPESSource(BaseSource):
                 # pagina do programa e verificar o cronograma/documento vigente.
                 if any(token in fold(title) for token in (' - alteracao', 'retificacao', 'errata')):
                     continue
-                url = urlunsplit((link.scheme, link.netloc, link.path.rstrip('/'), '', ''))
+                # O diretorio pode publicar por engano o endereco de edicao
+                # Plone; /edit e /@@edit nao sao paginas publicas de edital.
+                path = link.path.rstrip('/')
+                if path.endswith(('/edit', '/@@edit')):
+                    path = path.rsplit('/', 1)[0]
+                url = urlunsplit((link.scheme, link.netloc, path, '', ''))
                 if url in seen:
                     continue
                 seen.add(url)
