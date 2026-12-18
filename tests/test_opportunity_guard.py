@@ -178,7 +178,7 @@ class TestOpportunityGuard(unittest.TestCase):
              'status':'novo','data_abertura':None,'data_expiracao':None,
              'data_ultima_coleta':'2026-11-27T10:00:00-03:00'},
         ]
-        report = reconcile_documented_deadlines(rows, read_documented_deadlines())
+        report = reconcile_documented_deadlines(rows, read_documented_deadlines(), now=NOW)
         self.assertEqual(report['aplicados'],2)
         fapesb,embrapii=rows
         self.assertEqual(fapesb['data_expiracao'],'2026-12-16T17:00:00-03:00')
@@ -193,6 +193,25 @@ class TestOpportunityGuard(unittest.TestCase):
             self.assertFalse(Edital(**row).pronto_para_postagem)
         mark_expired(rows,'2026-11-27')
         self.assertFalse(any(row['pronto_para_postagem'] for row in rows))
+
+    def test_reconciliacao_limite_temporal_preserva_hold(self):
+        from src.services.recovered_deadlines import read_documented_deadlines, reconcile_documented_deadlines
+        ledger = read_documented_deadlines()
+        key = 'fundacao_de_amparo_a_pesquisa_do_estado__70bb5a90'
+        record = ledger['registros'][key]
+        for instant, status in (
+            ('2026-12-16T16:59:59-03:00', 'atualizado'),
+            ('2026-12-16T17:00:00-03:00', 'encerrado'),
+            ('2026-12-17T09:00:00-03:00', 'encerrado'),
+        ):
+            with self.subTest(instant=instant):
+                now = datetime.fromisoformat(instant)
+                row = {'id':key, 'link':record['link_catalogado'], 'status':'encerrado'}
+                self.assertEqual(reconcile_documented_deadlines([row], ledger, now=now)['aplicados'], 1)
+                self.assertEqual(row['status'], status)
+                self.assertTrue(row['bloqueio_recuperacao_prazo'])
+                self.assertFalse(row['pronto_para_postagem'])
+                self.assertFalse(opportunity_gate(row, now)[0])
 
     def test_reconciliacao_falha_fechada_em_url_mudada_e_fase_ambigua(self):
         import copy
@@ -232,6 +251,10 @@ class TestOpportunityGuard(unittest.TestCase):
                 ('2027-01-08','submissao_pre_propostas_por_unidades_embrapii'),
         }
         for key,(deadline,phase) in cases.items():
+            # O catálogo ativo pode remover registros vencidos. A evidência
+            # permanente e a simulação temporal são testadas separadamente.
+            if key not in by_id:
+                continue
             row=by_id[key]
             self.assertEqual(row['data_expiracao'],deadline)
             self.assertEqual(row['prazo_fase_recuperada'],phase)

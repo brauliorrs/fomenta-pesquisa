@@ -1,0 +1,35 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-12-18T00:35:20.513987-03:00",
+  "escopo": "reprocessamento_federal",
+  "fontes": {
+    "CNPQ": {
+      "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+      "consultada_em": "2026-12-18T00:35:20.513987-03:00",
+      "encontrados": 12,
+      "coletados": 11,
+      "sem_prazo": 1,
+      "erros_detalhe": [],
+      "diagnosticos": [],
+      "status": "cobertura_parcial",
+      "ultima_coleta_confirmada": null,
+      "ultima_coleta_com_itens": "2026-12-18T00:35:20.513987-03:00",
+      "ciclos_degradados_consecutivos": 2
+    },
+    "CAPES": {
+      "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
+      "consultada_em": "2026-12-18T00:32:54.402979-03:00",
+      "encontrados": 35,
+      "coletados": 18,
+      "sem_prazo": 16,
+      "erros_detalhe": [
+        "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern/edit: 401 Client Error: Unauthorized for url: https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern/edit"
+      ],
+      "diagnosticos": [],
+      "status": "cobertura_parcial",
+      "ultima_coleta_confirmada": null,
+      "ultima_coleta_com_itens": "2026-12-18T00:32:54.402979-03:00",
+      "ciclos_degradados_consecutivos": 1
+    }
+  }
+}

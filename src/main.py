@@ -2,9 +2,10 @@
 
 from pathlib import Path
 
-from src.config import settings
+from src.config import settings, DATA_DIR
 from src.models import Edital, SourceConfig
 from src.services.dedup_service import DedupService
+from src.services.source_health import update_health, summarize
 from src.services.history_service import prune_history_rows
 from src.services.instagram_service import InstagramService
 from src.services.opportunity_guard import (
@@ -294,6 +295,13 @@ def main() -> None:
     source_configs = load_source_configs(storage)
     existing_editais = storage.read_json(settings.editais_path, default=[])
     collected_editais, errors = scraper_service.collect(source_configs, now_iso)
+    health_path = DATA_DIR / 'saude_fontes.json'
+    health = update_health(storage.read_json(health_path, {}), scraper_service.source_health, now_iso)
+    storage.write_json(health_path, health)
+    import os
+    if os.environ.get('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
+            summary.write('\n'.join(summarize(health)) + '\n')
     existing_index = dedup_service.index_existing(existing_editais)
     merged_editais, counters = dedup_service.merge(existing_index, collected_editais)
 
@@ -305,7 +313,7 @@ def main() -> None:
     # A reconciliação de prazos documentados nunca autoriza publicação;
     # cada registro recebe HOLD persistente, inclusive após novas coletas.
     recovered = reconcile_documented_deadlines(
-        merged_payload, read_documented_deadlines(), settings.timezone
+        merged_payload, read_documented_deadlines(), settings.timezone, now=now
     )
     logger.info('Prazos recuperados documentalmente (sob HOLD): %s', recovered)
     history_rows = prune_history_rows(

@@ -11,12 +11,17 @@ import requests
 from src.models import SourceConfig
 
 
+class SourceParseError(ValueError):
+    """Pagina acessivel, mas sem estrutura de oportunidades reconhecivel."""
+
+
 class BaseSource(ABC):
     DEFAULT_HEADERS = {"User-Agent": "editais-bot/1.0"}
 
     def __init__(self, config: SourceConfig, timeout: int = 30) -> None:
         self.config = config
         self.timeout = timeout
+        self.diagnostics: list[str] = []
 
     @property
     def name(self) -> str:
@@ -86,8 +91,5 @@ class BaseSource(ABC):
         raise NotImplementedError
 
     def collect(self) -> list[dict[str, Any]]:
-        try:
-            raw_content = self.fetch()
-        except requests.RequestException:
-            return []
-        return self.parse(raw_content)
+        # Propagar erros de acesso: retorno vazio nao equivale a HTTP 403.
+        return self.parse(self.fetch())

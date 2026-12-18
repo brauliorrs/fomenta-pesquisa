@@ -68,10 +68,10 @@ class SourceDiscoveryService:
             result = self._audit_active_source(source)
             active_results.append(result)
             detected_page = result.get('pagina_editais_detectada')
-            if detected_page and detected_page != source.get('pagina_editais'):
+            if detected_page and detected_page != source.get('pagina_editais') and source.get('sigla') not in {'CAPES', 'CNPQ'}:
                 source['pagina_editais'] = detected_page
             detected_site = result.get('site_oficial_detectado')
-            if detected_site and detected_site != source.get('site_oficial'):
+            if detected_site and detected_site != source.get('site_oficial') and source.get('sigla') not in {'CAPES', 'CNPQ'}:
                 source['site_oficial'] = detected_site
 
         for candidate in candidate_sources:
@@ -104,7 +104,8 @@ class SourceDiscoveryService:
         current_probe = self._probe_url(current_page) if current_page else self._empty_probe()
         best_candidate = current_probe
 
-        if not self._looks_viable(current_probe):
+        fixed_federal = source.get('sigla') in {'CAPES', 'CNPQ'}
+        if not fixed_federal and not self._looks_viable(current_probe):
             discovered = self._discover_best_page(site_oficial, current_page=current_page)
             if (
                 discovered.get('score', 0) > current_probe.get('score', 0)
@@ -112,7 +113,7 @@ class SourceDiscoveryService:
             ):
                 best_candidate = discovered
 
-        detected_page = best_candidate.get('final_url') or current_page
+        detected_page = current_page if fixed_federal else (best_candidate.get('final_url') or current_page)
         return {
             'sigla': source.get('sigla'),
             'nome': source.get('nome'),

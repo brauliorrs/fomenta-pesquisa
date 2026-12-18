@@ -17,6 +17,8 @@ from src.models import Edital, SourceConfig
 from src.services.normalize_service import NormalizeService
 from src.services.opportunity_guard import is_listing_page
 from src.services.deadline_evidence import extract_registration_deadlines
+from src.services.federal_opportunities import enrich_federal
+from src.utils.dates import parse_date
 from src.services.render_service import RenderService
 from src.sources.anp import ANPSource
 from src.sources.basa import BASASource
@@ -102,6 +104,8 @@ class ScraperService:
         self.logger = logger
         self.normalize_service = normalize_service
         self.render_service = render_service
+        self.source_health: dict[str, dict[str, Any]] = {}
+        self._detail_errors: list[str] = []
 
     def _build_source(self, config: SourceConfig):
         mapping = {
@@ -163,12 +167,20 @@ class ScraperService:
         errors: list[dict[str, str]] = []
         current_date = self.normalize_service.normalize_date(collected_at) or self._parse_collected_at(collected_at).date().isoformat()
 
+        self.source_health = {}
         for config in configs:
             if not config.ativo:
                 continue
+            self._detail_errors = []
+            health = {'url': config.pagina_editais, 'consultada_em': collected_at,
+                      'encontrados': 0, 'coletados': 0, 'sem_prazo': 0,
+                      'erros_detalhe': [], 'diagnosticos': [], 'status': 'operacional'}
+            self.source_health[config.sigla] = health
             try:
                 source = self._build_source(config)
                 raw_items = source.collect()
+                health['encontrados'] = len(raw_items)
+                health['diagnosticos'] = list(getattr(source, 'diagnostics', []))
                 self.logger.info('Fonte %s retornou %s itens', config.sigla, len(raw_items))
                 for item in raw_items:
                     if is_listing_page(item.get('titulo'), item.get('link')):
@@ -186,9 +198,24 @@ class ScraperService:
                     if self._should_skip_closed_edital(edital, current_date):
                         continue
                     editais.append(edital)
+                    health['coletados'] += 1
+                    health['sem_prazo'] += int(not edital.data_expiracao)
+                if not raw_items:
+                    # Nos parsers federais, zero somente com mensagem oficial
+                    # explicita de ausencia. Nos demais, zero e inconclusivo.
+                    health['status'] = ('sem_oportunidades' if config.sigla in {'CAPES', 'CNPQ'}
+                                        else 'zero_nao_confirmado')
+                elif self._detail_errors or health['sem_prazo'] or health['diagnosticos']:
+                    health['status'] = 'cobertura_parcial'
             except Exception as exc:
                 self.logger.exception('Erro ao processar fonte %s', config.sigla)
+                health['status'] = ('falha_acesso' if isinstance(exc, requests.RequestException)
+                                    else 'falha_extracao')
+                health['erro'] = str(exc)[:500]
                 errors.append({'fonte': config.sigla, 'erro': str(exc)})
+            health['erros_detalhe'] = self._detail_errors
+            if health['status'] not in {'operacional', 'sem_oportunidades'}:
+                self.logger.warning('Saude da fonte %s: %s', config.sigla, health['status'])
 
         return editais, errors
 
@@ -215,13 +242,14 @@ class ScraperService:
         if not link:
             return item
 
+        source = self.normalize_service.clean_text(item.get('fonte')).upper()
         response = self._request(link)
         if response is None:
             return item
-
-        source = self.normalize_service.clean_text(item.get('fonte')).upper()
         base_dt = self._parse_collected_at(collected_at)
         soup, extraction_text, extraction_line_text, description = self._response_to_content(response)
+        if source in {'CAPES', 'CNPQ'} and urlsplit(link).hostname == 'www.gov.br':
+            return enrich_federal(item, soup, extraction_line_text)
 
         if source == 'CONFAP' and soup is not None:
             official_link = self._extract_official_link(soup, item.get('titulo') or '')
@@ -273,7 +301,11 @@ class ScraperService:
         try:
             response = requests.get(url, headers={'User-Agent': 'editais-bot/1.0'}, timeout=30)
             response.raise_for_status()
-        except SSLError:
+        except SSLError as ssl_exc:
+            if urlsplit(url).hostname == 'www.gov.br':
+                self.logger.warning('Falha TLS na fonte oficial %s: %s', url, ssl_exc)
+                self._detail_errors.append(f'{url}: {ssl_exc}'[:500])
+                return None
             try:
                 warnings.filterwarnings('ignore', message='Unverified HTTPS request')
                 response = requests.get(url, headers={'User-Agent': 'editais-bot/1.0'}, timeout=30, verify=False)
@@ -281,9 +313,11 @@ class ScraperService:
                 self.logger.info('Fallback SSL sem verificacao usado para %s', url)
             except Exception as exc:
                 self.logger.warning('Falha ao enriquecer item %s: %s', url, exc)
+                self._detail_errors.append(f'{url}: {exc}'[:500])
                 return None
         except Exception as exc:
             self.logger.warning('Falha ao enriquecer item %s: %s', url, exc)
+            self._detail_errors.append(f'{url}: {exc}'[:500])
             return None
 
         refresh_url = self._extract_meta_refresh_url(response)
@@ -661,6 +695,11 @@ class ScraperService:
             'instagram_story_media_id': '',
             'instagram_story_asset': '',
         }
+        # Preserve a hora confirmada na evidencia do portal federal.
+        if normalized['fonte'] in {'CAPES', 'CNPQ'} and 'T' in str(item.get('data_expiracao') or ''):
+            exact = parse_date(item['data_expiracao'])
+            if exact and exact.tzinfo:
+                normalized['data_expiracao'] = exact.isoformat()
         normalized['hash_conteudo'] = self.normalize_service.content_hash(normalized)
         edital = Edital(**normalized)
         edital.instagram_caption = self.render_service.build_caption(edital)

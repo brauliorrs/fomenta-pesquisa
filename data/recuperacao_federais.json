@@ -1,0 +1,218 @@
+{
+  "gerado_em": "2026-12-18T00:35:20.513987-03:00",
+  "escopo": "CAPES/CNPQ sem publicacao",
+  "saude": {
+    "versao": 1,
+    "gerado_em": "2026-12-18T00:35:20.513987-03:00",
+    "escopo": "reprocessamento_federal",
+    "fontes": {
+      "CNPQ": {
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "consultada_em": "2026-12-18T00:35:20.513987-03:00",
+        "encontrados": 12,
+        "coletados": 11,
+        "sem_prazo": 1,
+        "erros_detalhe": [],
+        "diagnosticos": [],
+        "status": "cobertura_parcial",
+        "ultima_coleta_confirmada": null,
+        "ultima_coleta_com_itens": "2026-12-18T00:35:20.513987-03:00",
+        "ciclos_degradados_consecutivos": 2
+      },
+      "CAPES": {
+        "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
+        "consultada_em": "2026-12-18T00:32:54.402979-03:00",
+        "encontrados": 35,
+        "coletados": 18,
+        "sem_prazo": 16,
+        "erros_detalhe": [
+          "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern/edit: 401 Client Error: Unauthorized for url: https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern/edit"
+        ],
+        "diagnosticos": [],
+        "status": "cobertura_parcial",
+        "ultima_coleta_confirmada": null,
+        "ultima_coleta_com_itens": "2026-12-18T00:32:54.402979-03:00",
+        "ciclos_degradados_consecutivos": 1
+      }
+    }
+  },
+  "erros": [],
+  "adicionados": [
+    {
+      "titulo": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+      "data_expiracao": "2027-01-07"
+    },
+    {
+      "titulo": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+      "data_expiracao": "2027-03-31"
+    },
+    {
+      "titulo": "Chamada CNPq/MCTI/FNDCT - CT-HIDRO Nº 27/2026 – Vulnerabilidades em Eventos Climáticos Extremos",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+      "data_expiracao": "2027-02-01"
+    },
+    {
+      "titulo": "Chamada Pública CNPq/MCTI N° 36/2026 - Apoio a cursos de curta duração em biodiversidade, no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica (CFBBA)",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
+      "data_expiracao": "2027-02-12"
+    },
+    {
+      "titulo": "CHAMADA CNPq N° 38/2026 - CIÊNCIA, TECNOLOGIA E INOVAÇÃO PARA ENFRENTAMENTO AO FEMINICÍDIO E ÀS VIOLÊNCIAS DE GÊNERO CONTRA AS MULHERES NO BRASIL",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+      "data_expiracao": "2027-03-02"
+    },
+    {
+      "titulo": "Chamada CNPq/MIR Nº 22/2026 - Ciência e Tecnologia para Fortalecimento do Sistema Nacional de Promoção da Igualdade Racial",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/chamada-publica-cnpq-N-22-2026",
+      "data_expiracao": "2027-02-15"
+    },
+    {
+      "titulo": "Chamada Pública CNPq/Embrapii nº 39/2026 - Programa de Mestrado e Doutorado para Inovação (MAI/DAI) CNPq/Embrapii",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+      "data_expiracao": "2027-02-12"
+    },
+    {
+      "titulo": "Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+      "data_expiracao": "2027-03-01"
+    },
+    {
+      "titulo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
+      "data_expiracao": "2027-03-12"
+    },
+    {
+      "titulo": "Programa Cátedra Jorge Amado",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+      "data_expiracao": "2026-12-30T17:00:00-03:00"
+    },
+    {
+      "titulo": "Programa de Mobilidade Brasillinois",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-de-mobilidade-brasillinois",
+      "data_expiracao": "2027-03-31T17:00:00-03:00"
+    },
+    {
+      "titulo": "Chamada Pública CNPq/Petrobras nº 31/2026 - Projeto InspirAÇÃO",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+      "data_expiracao": "2027-01-15"
+    }
+  ],
+  "pendentes": [
+    {
+      "titulo": "Prêmio CAPES de Tese",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/assuntos/premios/premio-capes-de-tese",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Pé-de-meia Licenciaturas",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Política de Novação para Bolsistas e Ex-bolsistas no Exterior",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Programa Bolsas para Pesquisa CAPES/Humboldt",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Programa CAPES/MATH-AMSUD",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Programa Caminhos Amefricanos",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Programa de Doutorado-sanduíche no Exterior (PDSE)",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Programa de Desenvolvimento Acadêmico Indígena (PDAI)",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Programa OBEDUC-EI - Observatório da Educação Especial Inclusiva",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Plano Nacional de Formação de Professores da Educação Básica (Parfor)",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Projetos de Cooperação entre Instituições para Qualificação de Profissionais de Nível Superior (PCI)",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Programa de Apoio a Eventos no País (PAEP)",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Estudos de Ingressantes das Licenciaturas",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/assuntos/premios/estudos-de-ingressantes-das-licenciaturas",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Programa CAPES/Cátedra Chico Mendes (Universidade de Birmingham)",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/reino-unido/programa-capes-catedra-chico-mendes-universidade-de-birmingham",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Programa Brasileiro de Professores no CERN",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern/edit",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    },
+    {
+      "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+      "motivo": "Prazo de inscricao ainda nao confirmado"
+    }
+  ]
+}
