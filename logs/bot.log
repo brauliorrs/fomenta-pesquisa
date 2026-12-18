@@ -37228,3 +37228,586 @@ requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.to.gov.br', po
 2026-12-18 09:39:37,049 [INFO] Tentativas de publicacao apos sync: 0
 2026-12-18 09:39:37,049 [INFO] Publicacoes concluidas apos sync: 0
 2026-12-18 09:39:37,049 [INFO] Novos editais publicados no feed hoje: 0/10.
+2026-12-18 19:28:59,749 [INFO] Inicio da execucao
+2026-12-18 19:29:05,397 [INFO] Fonte ANP retornou 1 itens
+2026-12-18 19:29:09,157 [WARNING] Saude da fonte ANP: cobertura_parcial
+2026-12-18 19:29:12,635 [INFO] Fonte CNPQ retornou 12 itens
+2026-12-18 19:29:16,820 [WARNING] CNPQ: prazo recuperado do PDF primario em vez de HTML: https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf
+2026-12-18 19:29:23,527 [INFO] Fonte CAPES retornou 35 itens
+2026-12-18 19:30:22,095 [INFO] Fonte CONFAP retornou 8 itens
+2026-12-18 19:30:44,327 [WARNING] Saude da fonte CONFAP: cobertura_parcial
+2026-12-18 19:30:45,465 [INFO] Fonte IPEA retornou 10 itens
+2026-12-18 19:31:15,399 [WARNING] Saude da fonte IPEA: cobertura_parcial
+2026-12-18 19:31:16,570 [INFO] Fonte FIOCRUZ retornou 7 itens
+2026-12-18 19:33:04,991 [ERROR] Erro ao processar fonte EMBRAPA
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 261, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='www.embrapa.br', port=443) at 0x7f3acf05be10>, 'Connection to www.embrapa.br timed out. (connect timeout=30)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.embrapa.br', port=443): Max retries exceeded with url: /chamadas-de-projetos (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.embrapa.br', port=443) at 0x7f3acf05be10>, 'Connection to www.embrapa.br timed out. (connect timeout=30)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/services/scraper_service.py", line 185, in collect
+    raw_items = source.collect()
+                ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 95, in collect
+    return self.parse(self.fetch())
+                      ^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/embrapa.py", line 57, in fetch
+    return super().fetch()
+           ^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 83, in fetch
+    response = self.request('GET', self.config.pagina_editais)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 79, in request
+    raise last_exc
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 38, in request
+    response = requests.request(
+               ^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.embrapa.br', port=443): Max retries exceeded with url: /chamadas-de-projetos (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.embrapa.br', port=443) at 0x7f3acf05be10>, 'Connection to www.embrapa.br timed out. (connect timeout=30)'))
+2026-12-18 19:33:04,994 [WARNING] Saude da fonte EMBRAPA: falha_acesso
+2026-12-18 19:33:18,361 [INFO] Fonte EMBRAPII retornou 13 itens
+2026-12-18 19:33:21,933 [WARNING] Saude da fonte EMBRAPII: cobertura_parcial
+2026-12-18 19:33:24,789 [INFO] Fonte FUNDECI retornou 0 itens
+2026-12-18 19:33:24,789 [WARNING] Saude da fonte FUNDECI: zero_nao_confirmado
+2026-12-18 19:33:25,931 [INFO] Fonte BASA retornou 0 itens
+2026-12-18 19:33:25,931 [WARNING] Saude da fonte BASA: zero_nao_confirmado
+2026-12-18 19:33:27,084 [INFO] Fonte BNDES retornou 8 itens
+2026-12-18 19:33:39,779 [WARNING] Saude da fonte BNDES: cobertura_parcial
+2026-12-18 19:33:40,325 [INFO] Fonte FINEP retornou 0 itens
+2026-12-18 19:33:40,325 [WARNING] Saude da fonte FINEP: zero_nao_confirmado
+2026-12-18 19:33:41,205 [INFO] Fonte DECIT retornou 0 itens
+2026-12-18 19:33:41,205 [WARNING] Saude da fonte DECIT: zero_nao_confirmado
+2026-12-18 19:33:42,333 [INFO] Fonte FAPESP retornou 10 itens
+2026-12-18 19:34:05,826 [INFO] Fonte FAPERJ retornou 33 itens
+2026-12-18 19:34:16,980 [ERROR] Erro ao processar fonte FACEPE
+Traceback (most recent call last):
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/services/scraper_service.py", line 185, in collect
+    raw_items = source.collect()
+                ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 95, in collect
+    return self.parse(self.fetch())
+                      ^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 83, in fetch
+    response = self.request('GET', self.config.pagina_editais)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 79, in request
+    raise last_exc
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 45, in request
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1024, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www2.facepe.br/editais/todos/
+2026-12-18 19:34:16,981 [WARNING] Saude da fonte FACEPE: falha_acesso
+2026-12-18 19:34:19,459 [INFO] Fonte FAPAC retornou 28 itens
+2026-12-18 19:35:22,646 [WARNING] Saude da fonte FAPAC: cobertura_parcial
+2026-12-18 19:35:28,555 [INFO] Fonte FAPEAL retornou 3 itens
+2026-12-18 19:35:32,864 [WARNING] Saude da fonte FAPEAL: cobertura_parcial
+2026-12-18 19:35:33,834 [INFO] Fonte FAPEPI retornou 0 itens
+2026-12-18 19:35:33,834 [WARNING] Saude da fonte FAPEPI: zero_nao_confirmado
+2026-12-18 19:35:41,869 [INFO] Fonte FAPES retornou 0 itens
+2026-12-18 19:35:41,869 [WARNING] Saude da fonte FAPES: zero_nao_confirmado
+2026-12-18 19:35:42,967 [INFO] Fonte FAPEG retornou 0 itens
+2026-12-18 19:35:42,967 [WARNING] Saude da fonte FAPEG: zero_nao_confirmado
+2026-12-18 19:35:44,805 [INFO] Fonte FAPEMA retornou 0 itens
+2026-12-18 19:35:44,805 [WARNING] Saude da fonte FAPEMA: zero_nao_confirmado
+2026-12-18 19:35:46,947 [INFO] Fonte FAPEMAT retornou 0 itens
+2026-12-18 19:35:46,947 [WARNING] Saude da fonte FAPEMAT: zero_nao_confirmado
+2026-12-18 19:35:48,698 [INFO] Fonte FUNDECT retornou 0 itens
+2026-12-18 19:35:48,698 [WARNING] Saude da fonte FUNDECT: zero_nao_confirmado
+2026-12-18 19:41:14,286 [INFO] Fonte FAPESPA retornou 21 itens
+2026-12-18 19:46:00,759 [WARNING] Saude da fonte FAPESPA: cobertura_parcial
+2026-12-18 19:47:35,918 [ERROR] Erro ao processar fonte FAPESQ
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 261, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='fapesq.rpp.br', port=443) at 0x7f3acf2813d0>, 'Connection to fapesq.rpp.br timed out. (connect timeout=30)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='fapesq.rpp.br', port=443): Max retries exceeded with url: /noticias/@@electoral_period_blocked (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapesq.rpp.br', port=443) at 0x7f3acf2813d0>, 'Connection to fapesq.rpp.br timed out. (connect timeout=30)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/services/scraper_service.py", line 185, in collect
+    raw_items = source.collect()
+                ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 95, in collect
+    return self.parse(self.fetch())
+                      ^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 83, in fetch
+    response = self.request('GET', self.config.pagina_editais)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 79, in request
+    raise last_exc
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 38, in request
+    response = requests.request(
+               ^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='fapesq.rpp.br', port=443): Max retries exceeded with url: /noticias/@@electoral_period_blocked (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapesq.rpp.br', port=443) at 0x7f3acf2813d0>, 'Connection to fapesq.rpp.br timed out. (connect timeout=30)'))
+2026-12-18 19:47:35,919 [WARNING] Saude da fonte FAPESQ: falha_acesso
+2026-12-18 19:47:44,078 [ERROR] Erro ao processar fonte FAPESB
+Traceback (most recent call last):
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/services/scraper_service.py", line 185, in collect
+    raw_items = source.collect()
+                ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 95, in collect
+    return self.parse(self.fetch())
+                      ^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 83, in fetch
+    response = self.request('GET', self.config.pagina_editais)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 79, in request
+    raise last_exc
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 45, in request
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1024, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://www.ba.gov.br/fapesb/category/edital/aberto/
+2026-12-18 19:47:44,078 [WARNING] Saude da fonte FAPESB: falha_acesso
+2026-12-18 19:47:46,851 [INFO] Fonte FUNCAP retornou 0 itens
+2026-12-18 19:47:46,852 [WARNING] Saude da fonte FUNCAP: zero_nao_confirmado
+2026-12-18 19:49:22,731 [INFO] Fonte FAPEAM retornou 0 itens
+2026-12-18 19:49:22,731 [WARNING] Saude da fonte FAPEAM: zero_nao_confirmado
+2026-12-18 19:49:30,833 [ERROR] Erro ao processar fonte FAPEAP
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 664, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 1443, in getresponse
+    response.begin()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 337, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 306, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 664, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 1443, in getresponse
+    response.begin()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 337, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 306, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/services/scraper_service.py", line 185, in collect
+    raw_items = source.collect()
+                ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 95, in collect
+    return self.parse(self.fetch())
+                      ^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 83, in fetch
+    response = self.request('GET', self.config.pagina_editais)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 79, in request
+    raise last_exc
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 38, in request
+    response = requests.request(
+               ^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 682, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-18 19:49:30,870 [WARNING] Saude da fonte FAPEAP: falha_acesso
+2026-12-18 19:51:04,865 [ERROR] Erro ao processar fonte FAPDF
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 904, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 1106, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 517, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1117, in _create
+    self.do_handshake()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1395, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:1001: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/util.py", line 39, in reraise
+    raise value
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 472, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/services/scraper_service.py", line 185, in collect
+    raw_items = source.collect()
+                ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 95, in collect
+    return self.parse(self.fetch())
+                      ^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 83, in fetch
+    response = self.request('GET', self.config.pagina_editais)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 79, in request
+    raise last_exc
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 38, in request
+    response = requests.request(
+               ^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)
+2026-12-18 19:51:04,907 [WARNING] Saude da fonte FAPDF: falha_acesso
+2026-12-18 19:51:12,727 [ERROR] Erro ao processar fonte FAPEMIG
+Traceback (most recent call last):
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/services/scraper_service.py", line 185, in collect
+    raw_items = source.collect()
+                ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 95, in collect
+    return self.parse(self.fetch())
+                      ^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/fapemig.py", line 42, in fetch
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1024, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://api.site.fapemig.br/wp-json/fapemig-chamadas-novo/v1/chamadas/export?format=json
+2026-12-18 19:51:12,728 [WARNING] Saude da fonte FAPEMIG: falha_acesso
+2026-12-18 19:51:14,135 [INFO] Fonte FAPPR retornou 3 itens
+2026-12-18 19:51:20,965 [WARNING] Saude da fonte FAPPR: cobertura_parcial
+2026-12-18 19:51:25,368 [INFO] Fonte FAPERGS retornou 0 itens
+2026-12-18 19:51:25,368 [WARNING] Saude da fonte FAPERGS: zero_nao_confirmado
+2026-12-18 19:54:35,920 [INFO] Fonte FAPERN retornou 0 itens
+2026-12-18 19:54:35,921 [WARNING] Saude da fonte FAPERN: zero_nao_confirmado
+2026-12-18 19:54:37,404 [INFO] Fonte FAPERO retornou 0 itens
+2026-12-18 19:54:37,404 [WARNING] Saude da fonte FAPERO: zero_nao_confirmado
+2026-12-18 19:56:11,110 [ERROR] Erro ao processar fonte FAPITEC
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 261, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='fapitec.se.gov.br', port=443) at 0x7f3acf658890>, 'Connection to fapitec.se.gov.br timed out. (connect timeout=30)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='fapitec.se.gov.br', port=443): Max retries exceeded with url: /editais-abertos/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapitec.se.gov.br', port=443) at 0x7f3acf658890>, 'Connection to fapitec.se.gov.br timed out. (connect timeout=30)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/services/scraper_service.py", line 185, in collect
+    raw_items = source.collect()
+                ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 95, in collect
+    return self.parse(self.fetch())
+                      ^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 83, in fetch
+    response = self.request('GET', self.config.pagina_editais)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 79, in request
+    raise last_exc
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 38, in request
+    response = requests.request(
+               ^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='fapitec.se.gov.br', port=443): Max retries exceeded with url: /editais-abertos/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapitec.se.gov.br', port=443) at 0x7f3acf658890>, 'Connection to fapitec.se.gov.br timed out. (connect timeout=30)'))
+2026-12-18 19:56:11,112 [WARNING] Saude da fonte FAPITEC: falha_acesso
+2026-12-18 20:00:46,768 [ERROR] Erro ao processar fonte FAPT
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connection.py", line 261, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='www.to.gov.br', port=443) at 0x7f3acfb0a710>, 'Connection to www.to.gov.br timed out. (connect timeout=30)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.to.gov.br', port=443): Max retries exceeded with url: /fapt/01-editais-abertos/5sy36y0lf49g (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.to.gov.br', port=443) at 0x7f3acfb0a710>, 'Connection to www.to.gov.br timed out. (connect timeout=30)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/services/scraper_service.py", line 185, in collect
+    raw_items = source.collect()
+                ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 95, in collect
+    return self.parse(self.fetch())
+                      ^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 83, in fetch
+    response = self.request('GET', self.config.pagina_editais)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 79, in request
+    raise last_exc
+  File "/home/runner/work/fomenta-pesquisa/fomenta-pesquisa/src/sources/base_source.py", line 38, in request
+    response = requests.request(
+               ^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.to.gov.br', port=443): Max retries exceeded with url: /fapt/01-editais-abertos/5sy36y0lf49g (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.to.gov.br', port=443) at 0x7f3acfb0a710>, 'Connection to www.to.gov.br timed out. (connect timeout=30)'))
+2026-12-18 20:00:46,770 [WARNING] Saude da fonte FAPT: falha_acesso
+2026-12-18 20:00:49,780 [INFO] Fonte FAPESC retornou 3 itens
+2026-12-18 20:01:00,254 [WARNING] Saude da fonte FAPESC: cobertura_parcial
+2026-12-18 20:01:01,519 [INFO] Fonte SERRAPILHEIRA retornou 19 itens
+2026-12-18 20:01:24,542 [WARNING] Saude da fonte SERRAPILHEIRA: cobertura_parcial
+2026-12-18 20:01:24,608 [INFO] Prazos recuperados documentalmente (sob HOLD): {'documentados': 5, 'aplicados': 2, 'links_divergentes': 0, 'invalidos': 0}
+2026-12-18 20:01:49,729 [INFO] Publicacao adiada para etapa posterior ao sync dos assets publicos.
+2026-12-18 20:01:49,757 [INFO] Total coletado: 112
+2026-12-18 20:01:49,757 [INFO] Novos: 2 | Prorrogados: 0 | Atualizados: 110 | Mantidos: 0 | Deduplicados por chave: 31
+2026-12-18 20:01:49,757 [INFO] Repostados/Publicados: 0
+2026-12-18 20:01:49,757 [INFO] Bloqueados para postagem: 0
+2026-12-18 20:01:49,757 [INFO] Expirados removidos da base: 7
+2026-12-18 20:01:49,757 [INFO] Erros por fonte: 9
+2026-12-18 20:01:49,757 [INFO] Fim da execucao
