@@ -14,6 +14,7 @@ from src.services.opportunity_guard import (
 from src.services.normalize_service import NormalizeService
 from src.services.publication_queue_service import PublicationQueueService, published_feed_ids
 from src.services.render_service import RenderService
+from src.services.capes_review import apply_decisions
 from src.services.recovered_deadlines import read_documented_deadlines, reconcile_documented_deadlines
 from src.services.repost_service import RepostService
 from src.services.scraper_service import ScraperService
@@ -316,6 +317,7 @@ def main() -> None:
         merged_payload, read_documented_deadlines(), settings.timezone, now=now
     )
     logger.info('Prazos recuperados documentalmente (sob HOLD): %s', recovered)
+    apply_decisions(merged_payload, scraper_service.source_health.get('CAPES', {}).get('classificacoes_documentais', []), now_iso)
     history_rows = prune_history_rows(
         storage.read_csv(settings.historico_postagens_path), merged_payload,
     )

@@ -135,6 +135,8 @@ def opportunity_gate(
         return False, COLLECTION_PAGE, True
     if POST_SELECTION.search(title):
         return False, NOT_OPPORTUNITY, True
+    if status in {'abertura_nao_confirmada', 'agendado', 'pendente_revalidacao'}:
+        return False, 'Fase de inscrição futura ou não revalidada.', False
     if status in CLOSED_STATUSES:
         return False, CLOSED, True
     if CLOSED_REGISTRATION.search(title) or CLOSED_REGISTRATION.search(summary):

@@ -17,6 +17,7 @@ from src.models import Edital, SourceConfig
 from src.services.normalize_service import NormalizeService
 from src.services.opportunity_guard import is_listing_page
 from src.services.deadline_evidence import extract_registration_deadlines
+from src.services.capes_review import pending, read_reviews, review
 from src.services.federal_opportunities import enrich_federal, cnpq_primary_pdf_link, recover_cnpq_pdf
 from src.utils.dates import parse_date
 from src.services.render_service import RenderService
@@ -106,6 +107,8 @@ class ScraperService:
         self.render_service = render_service
         self.source_health: dict[str, dict[str, Any]] = {}
         self._detail_errors: list[str] = []
+        self._capes_rules = read_reviews()
+        self._capes_decisions: list[dict] = []
 
     def _build_source(self, config: SourceConfig):
         mapping = {
@@ -172,6 +175,7 @@ class ScraperService:
             if not config.ativo:
                 continue
             self._detail_errors = []
+            self._capes_decisions = []
             health = {'url': config.pagina_editais, 'consultada_em': collected_at,
                       'encontrados': 0, 'coletados': 0, 'sem_prazo': 0,
                       'erros_detalhe': [], 'diagnosticos': [], 'recuperados_documentalmente': [], 'status': 'operacional'}
@@ -191,6 +195,9 @@ class ScraperService:
                     enriched_item = self._enrich_item(item, collected_at)
                     if is_listing_page(enriched_item.get('titulo'), enriched_item.get('link')):
                         self.logger.info('Listagem ignorada apos enriquecimento: %s', enriched_item.get('titulo'))
+                        continue
+                    decision = enriched_item.get('_capes_decision')
+                    if decision and decision['estado'] == 'encerrado':
                         continue
                     if self._should_skip_closed_item(enriched_item, current_date):
                         continue
@@ -215,6 +222,20 @@ class ScraperService:
                                     else 'falha_extracao')
                 health['erro'] = str(exc)[:500]
                 errors.append({'fonte': config.sigla, 'erro': str(exc)})
+            if config.sigla == 'CAPES':
+                # Uma chamada auditada com janelas não deve manter data antiga
+                # se desaparecer do diretório (ou se o acesso falhar).
+                seen = {d['link'].rstrip('/') for d in self._capes_decisions}
+                for url, rule in self._capes_rules.items():
+                    if rule.get('janelas') and url not in seen:
+                        self._capes_decisions.append(pending(url, 'Chamada auditada ausente do diretório oficial; revalidar.'))
+                health['classificacoes_documentais'] = self._capes_decisions
+                health['encerrados_documentados'] = sum(d['estado'] == 'encerrado' for d in self._capes_decisions)
+                health['agendados_documentados'] = sum(d['estado'] in {'agendado', 'abertura_nao_confirmada'} for d in self._capes_decisions)
+                health['diagnosticos'].extend(d['motivo'] for d in self._capes_decisions
+                                              if d['estado'] == 'pendente_revalidacao')
+                if health['diagnosticos'] and health['status'] in {'operacional', 'sem_oportunidades'}:
+                    health['status'] = 'cobertura_parcial'
             health['erros_detalhe'] = self._detail_errors
             if health['status'] not in {'operacional', 'sem_oportunidades'}:
                 self.logger.warning('Saude da fonte %s: %s', config.sigla, health['status'])
@@ -246,6 +267,18 @@ class ScraperService:
 
         source = self.normalize_service.clean_text(item.get('fonte')).upper()
         response = self._request(link)
+        if source == 'CAPES':
+            decision = review(link, response, self._request, self._parse_collected_at(collected_at), self._capes_rules)
+            if decision:
+                self._capes_decisions.append(decision)
+                item.update(_capes_decision=decision, data_abertura=decision.get('inicio'),
+                            data_expiracao=decision.get('prazo'), bloqueio_recuperacao_prazo=True,
+                            prazo_fase_recuperada=decision.get('fase', ''),
+                            prazo_fonte_documental=decision.get('documento', ''))
+                for field in ('resumo', 'publico_alvo'):
+                    if decision.get(field):
+                        item[field] = decision[field]
+                return item
         if response is None:
             return item
         base_dt = self._parse_collected_at(collected_at)
@@ -718,6 +751,10 @@ class ScraperService:
                               prazo_fonte_documental=item.get('prazo_fonte_documental', ''),
                               prazo_fase_recuperada=item.get('prazo_fase_recuperada', ''),
                               motivo_bloqueio_postagem='Prazo recuperado de documento primario; revisao editorial obrigatoria.')
+        if item.get('_capes_decision'):
+            decision = item['_capes_decision']
+            if decision['estado'] != 'prazo_confirmado':
+                normalized['status'] = decision['estado']
         normalized['hash_conteudo'] = self.normalize_service.content_hash(normalized)
         edital = Edital(**normalized)
         edital.instagram_caption = self.render_service.build_caption(edital)

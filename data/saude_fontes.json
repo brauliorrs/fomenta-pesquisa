@@ -38,17 +38,252 @@
     },
     "CAPES": {
       "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
-      "consultada_em": "2026-12-18T10:02:47.602991-03:00",
+      "consultada_em": "2026-12-18T14:55:00.125269-03:00",
       "encontrados": 35,
-      "coletados": 18,
-      "sem_prazo": 15,
+      "coletados": 8,
+      "sem_prazo": 0,
       "erros_detalhe": [],
       "diagnosticos": [],
-      "recuperados_documentalmente": [],
-      "status": "cobertura_parcial",
-      "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-18T10:02:47.602991-03:00",
-      "ciclos_degradados_consecutivos": 3
+      "recuperados_documentalmente": [
+        {
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949181_sei_2949040_edital_2_2026___alteracao.pdf/@@display-file/file",
+          "prazo": "2026-12-30"
+        },
+        {
+          "link": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+          "prazo": "2027-02-17T18:00:00-03:00"
+        },
+        {
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949438_sei_2949324_edital_n__23_2026.pdf/@@display-file/file",
+          "prazo": "2027-03-10"
+        },
+        {
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
+          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2948431_sei_2948086_edital_24_2026___alteracao.pdf/@@display-file/file",
+          "prazo": "2027-01-18T18:00:00-03:00"
+        },
+        {
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/reino-unido/programa-capes-catedra-chico-mendes-universidade-de-birmingham",
+          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_2945324_edital_29_2026.pdf/@@display-file/file",
+          "prazo": "2027-02-24T17:00:00-03:00"
+        }
+      ],
+      "status": "operacional",
+      "classificacoes_documentais": [
+        {
+          "motivo": "Edição 2026 em fase de premiação; resultado do Grande Prêmio publicado em 29/10/2026, sem nova inscrição.",
+          "documento": "https://www.gov.br/capes/pt-br/assuntos/premios/premio-capes-de-tese/premio-capes-de-tese-documentos-relacionados",
+          "link": "https://www.gov.br/capes/pt-br/assuntos/premios/premio-capes-de-tese",
+          "estado": "encerrado",
+          "inicio": null,
+          "prazo": null,
+          "fase": "",
+          "janelas": []
+        },
+        {
+          "motivo": "Edital 2/2026, retificação publicada em 18/12/2026: prevalece o período Leia-se, de 20/02 a 30/12/2026.",
+          "resumo": "Bolsa de R$ 700 mensais e incentivo de R$ 350 em poupança para estudantes elegíveis de licenciatura presencial. Consultar requisitos do Edital 2/2026.",
+          "publico_alvo": "Ingressantes em licenciaturas presenciais elegíveis ao programa, via Sisu, Prouni ou Fies, com a nota ENEM exigida pelo edital.",
+          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949181_sei_2949040_edital_2_2026___alteracao.pdf/@@display-file/file",
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+          "estado": "prazo_confirmado",
+          "inicio": "2026-02-20",
+          "prazo": "2026-12-30",
+          "fase": "Inscrição no Pé-de-Meia Licenciaturas",
+          "janelas": [
+            {
+              "inicio": "2026-02-20",
+              "prazo": "2026-12-30",
+              "fase": "Inscrição no Pé-de-Meia Licenciaturas"
+            }
+          ]
+        },
+        {
+          "motivo": "Segunda chamada de Novação: encerramento das propostas em 15/07/2026; 18/12 é resultado final, não inscrição.",
+          "documento": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+          "estado": "encerrado",
+          "inicio": null,
+          "prazo": "2026-07-15T17:00:00-03:00",
+          "fase": "Inscrição das propostas da segunda chamada",
+          "janelas": []
+        },
+        {
+          "motivo": "A chamada 27 encerrou inscrições em 30/11/2026; lista de inscritos publicada em 15/12.",
+          "documento": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+          "estado": "encerrado",
+          "inicio": null,
+          "prazo": "2026-11-30T17:00:00-03:00",
+          "fase": "Inscrição da chamada 27",
+          "janelas": []
+        },
+        {
+          "motivo": "Inscrição de propostas encerrada em 29/10/2026; dezembro é etapa de resultado.",
+          "documento": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+          "estado": "encerrado",
+          "inicio": null,
+          "prazo": "2026-10-29T17:00:00-03:00",
+          "fase": "Inscrição das propostas",
+          "janelas": []
+        },
+        {
+          "motivo": "As edições de 2026 estão em fase de resultados de seleção; não há nova inscrição comprovada na página.",
+          "documento": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
+          "estado": "encerrado",
+          "inicio": null,
+          "prazo": null,
+          "fase": "",
+          "janelas": []
+        },
+        {
+          "motivo": "Edital 20/2026: retificação de 23/11 prorrogou submissão até 17/02/2027; alteração de dezembro trata dos critérios, não do prazo.",
+          "resumo": "Submissão institucional de propostas de cursos novos de pós-graduação stricto sensu na Plataforma Sucupira. Cadastro da instituição até 18/01/2027 às 18h.",
+          "publico_alvo": "Instituições proponentes de cursos novos de pós-graduação stricto sensu, por seus representantes institucionais.",
+          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+          "link": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+          "estado": "prazo_confirmado",
+          "inicio": "2026-08-24",
+          "prazo": "2027-02-17T18:00:00-03:00",
+          "fase": "Submissão de propostas de cursos novos",
+          "janelas": [
+            {
+              "inicio": "2026-08-24",
+              "prazo": "2027-02-17T18:00:00-03:00",
+              "fase": "Submissão de propostas de cursos novos"
+            }
+          ]
+        },
+        {
+          "motivo": "Edital 22/2026: inscrições dos candidatos encerradas em 18/11; 18/12 é homologação pela instituição.",
+          "documento": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
+          "estado": "encerrado",
+          "inicio": null,
+          "prazo": "2026-11-18T17:00:00-03:00",
+          "fase": "Inscrição de candidaturas no sistema CAPES",
+          "janelas": []
+        },
+        {
+          "motivo": "Edital 23/2026: candidaturas em seleção; resultado documental publicado em 17/11, sem nova inscrição comprovada.",
+          "documento": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
+          "estado": "encerrado",
+          "inicio": null,
+          "prazo": null,
+          "fase": "",
+          "janelas": []
+        },
+        {
+          "motivo": "Reabertura encerrou em 13/10/2026 e resultado final publicado em 03/12.",
+          "documento": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
+          "estado": "encerrado",
+          "inicio": null,
+          "prazo": "2026-10-13T17:00:00-03:00",
+          "fase": "Reabertura de submissão de propostas",
+          "janelas": []
+        },
+        {
+          "motivo": "Edital 23/2026, retificação de 18/12: mantidas as janelas de manifestação dos professores indicados (22/02–10/03/2027) e pré-inscrição de remanescentes (16/03–09/04/2027). Propostas das IES encerradas em 17/11/2026.",
+          "resumo": "Formação inicial de professores da rede pública em exercício. Professores indicados manifestam interesse de 22/02 a 10/03/2027; pré-inscrição de remanescentes de 16/03 a 09/04/2027. Não confundir com seleção de propostas das IES.",
+          "publico_alvo": "Professores da educação básica pública em exercício, conforme requisitos e fase do Edital 23/2026.",
+          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949438_sei_2949324_edital_n__23_2026.pdf/@@display-file/file",
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+          "estado": "agendado",
+          "inicio": "2027-02-22",
+          "prazo": "2027-03-10",
+          "fase": "Manifestação de interesse dos professores indicados",
+          "janelas": [
+            {
+              "inicio": "2027-02-22",
+              "prazo": "2027-03-10",
+              "fase": "Manifestação de interesse dos professores indicados"
+            },
+            {
+              "inicio": "2027-03-16",
+              "prazo": "2027-04-09",
+              "fase": "Pré-inscrição nas vagas remanescentes"
+            }
+          ]
+        },
+        {
+          "motivo": "Edital 24/2026: retificação de 17/12 prorrogou envio de propostas até 18/01/2027 às 18h; cadastro institucional até 11/01.",
+          "resumo": "Cooperação entre instituições para qualificação de profissionais de nível superior por projetos de pós-graduação stricto sensu. Edital 24/2026, candidatura institucional, não bolsa individual.",
+          "publico_alvo": "Instituições de ensino superior e programas de pós-graduação elegíveis, por seus representantes.",
+          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2948431_sei_2948086_edital_24_2026___alteracao.pdf/@@display-file/file",
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
+          "estado": "prazo_confirmado",
+          "inicio": "2026-09-14",
+          "prazo": "2027-01-18T18:00:00-03:00",
+          "fase": "Submissão institucional de projetos PCI",
+          "janelas": [
+            {
+              "inicio": "2026-09-14",
+              "prazo": "2027-01-18T18:00:00-03:00",
+              "fase": "Submissão institucional de projetos PCI"
+            }
+          ]
+        },
+        {
+          "motivo": "Edital 25/2026, edição 2027: inscrições encerradas em 20/10; resultado final previsto para 08/01/2027.",
+          "documento": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
+          "estado": "encerrado",
+          "inicio": null,
+          "prazo": "2026-10-20T17:00:00-03:00",
+          "fase": "Submissão de propostas de apoio a eventos",
+          "janelas": []
+        },
+        {
+          "motivo": "Edital CAPES/INEP 26/2026: inscrições encerradas em 08/10/2026; pagamentos de incentivos em 2027 não são inscrições novas.",
+          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2914199_sei_2913074_edital_conjunto_capes_inep_n__26_2026___alteracao.pdf/@@display-file/file",
+          "link": "https://www.gov.br/capes/pt-br/assuntos/premios/estudos-de-ingressantes-das-licenciaturas",
+          "estado": "encerrado",
+          "inicio": null,
+          "prazo": "2026-10-08T23:59:00-03:00",
+          "fase": "Inscrição de estudantes no estudo",
+          "janelas": []
+        },
+        {
+          "motivo": "Edital 29/2026: três chamadas independentes; datas de abertura não explicitadas. Pós-doutorado somente por indicação do catedrático selecionado.",
+          "resumo": "Programa Cátedra Chico Mendes na Universidade de Birmingham, Reino Unido. Uma bolsa de cátedra por chamada e indicação posterior de um pós-doutorando e um doutorando-sanduíche. Áreas de meio ambiente, clima, ecossistemas, sustentabilidade e sociedades; vigência de 6 a 12 meses.",
+          "publico_alvo": "Pesquisadores e docentes de alto nível elegíveis à modalidade Cátedra; pós-doutorado e doutorado sanduíche mediante indicação do catedrático aprovado, conforme edital.",
+          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_2945324_edital_29_2026.pdf/@@display-file/file",
+          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/reino-unido/programa-capes-catedra-chico-mendes-universidade-de-birmingham",
+          "estado": "abertura_nao_confirmada",
+          "inicio": null,
+          "prazo": "2027-02-24T17:00:00-03:00",
+          "fase": "Inscrição da primeira chamada — Cátedra",
+          "janelas": [
+            {
+              "inicio": null,
+              "prazo": "2027-02-24T17:00:00-03:00",
+              "fase": "Inscrição da primeira chamada — Cátedra"
+            },
+            {
+              "inicio": null,
+              "prazo": "2028-02-23T17:00:00-03:00",
+              "fase": "Inscrição da segunda chamada — Cátedra"
+            },
+            {
+              "inicio": null,
+              "prazo": "2029-02-21T17:00:00-03:00",
+              "fase": "Inscrição da terceira chamada — Cátedra"
+            }
+          ]
+        }
+      ],
+      "encerrados_documentados": 10,
+      "agendados_documentados": 2,
+      "ultima_coleta_confirmada": "2026-12-18T14:55:00.125269-03:00",
+      "ultima_coleta_com_itens": "2026-12-18T14:55:00.125269-03:00",
+      "ciclos_degradados_consecutivos": 0
     },
     "CONFAP": {
       "url": "https://news.confap.org.br/tag/editais/",
@@ -541,5 +776,6 @@
       "ciclos_degradados_consecutivos": 1
     }
   },
-  "ultima_revalidacao_federal_em": "2026-12-18T10:02:47.602991-03:00"
+  "ultima_revalidacao_federal_em": "2026-12-18T10:02:47.602991-03:00",
+  "reprocessamento_capes_em": "2026-12-18T14:55:00.125269-03:00"
 }
