@@ -81,6 +81,13 @@ class DedupService:
 
             previous_expiration = previous.get('data_expiracao')
             effective_expiration = updated.data_expiracao
+            if edital.bloqueio_recuperacao_prazo:
+                updated.bloqueio_recuperacao_prazo = True
+                updated.revisao_humana_obrigatoria = True
+                updated.pronto_para_postagem = False
+                updated.prazo_fonte_documental = edital.prazo_fonte_documental or updated.prazo_fonte_documental
+                updated.prazo_fase_recuperada = edital.prazo_fase_recuperada or updated.prazo_fase_recuperada
+                updated.motivo_bloqueio_postagem = 'Prazo recuperado de documento primario; revisao editorial obrigatoria.'
             if (updated.fonte.upper() == 'CONFAP' and effective_expiration
                     and not previous_expiration):
                 # Recuperacao de registro historico exige revisao editorial,

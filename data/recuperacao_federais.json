@@ -109,6 +109,12 @@
       "fonte": "CNPQ",
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
       "data_expiracao": "2027-01-15"
+    },
+    {
+      "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+      "data_expiracao": "2027-03-31T23:59:00-03:00"
     }
   ],
   "pendentes": [
@@ -201,18 +207,71 @@
       "fonte": "CAPES",
       "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/reino-unido/programa-capes-catedra-chico-mendes-universidade-de-birmingham",
       "motivo": "Prazo de inscricao ainda nao confirmado"
-    },
-    {
-      "titulo": "Programa Brasileiro de Professores no CERN",
-      "fonte": "CAPES",
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern/edit",
-      "motivo": "Prazo de inscricao ainda nao confirmado"
-    },
-    {
-      "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
-      "fonte": "CNPQ",
-      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
-      "motivo": "Prazo de inscricao ainda nao confirmado"
     }
-  ]
+  ],
+  "recuperacao_documental": [
+    {
+      "id": "conselho_nacional_de_desenvolvimento_cie_14e1e4ae",
+      "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+      "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+      "prazo_html_inconsistente": "31/03/2026",
+      "prazo_confirmado": "2027-03-31T23:59:00-03:00",
+      "observacao": "O estado técnico da fonte permanece parcial enquanto HTML divergir do documento oficial."
+    },
+    {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_544ebf96",
+      "titulo": "Programa Brasileiro de Professores no CERN",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern",
+      "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2948438_sei_2948120_edital_30_2026.pdf/@@display-file/file",
+      "prazo_confirmado": "2027-01-11T17:00:00-03:00",
+      "abertura_confirmada": "2026-12-23",
+      "observacao": "URL /edit gerava HTTP 401. Pagina publica e PDF confirmam cronograma. Inscricoes ainda nao iniciadas."
+    }
+  ],
+  "validacao_posterior": {
+    "gerado_em": "2026-12-18T10:02:47.602991-03:00",
+    "saude": {
+      "versao": 1,
+      "gerado_em": "2026-12-18T10:02:47.602991-03:00",
+      "escopo": "reprocessamento_federal",
+      "fontes": {
+        "CNPQ": {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+          "consultada_em": "2026-12-18T10:02:47.602991-03:00",
+          "encontrados": 12,
+          "coletados": 11,
+          "sem_prazo": 0,
+          "erros_detalhe": [],
+          "diagnosticos": [],
+          "recuperados_documentalmente": [
+            {
+              "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+              "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+              "prazo": "2027-03-31T23:59:00-03:00"
+            }
+          ],
+          "status": "operacional",
+          "ultima_coleta_confirmada": "2026-12-18T10:02:47.602991-03:00",
+          "ultima_coleta_com_itens": "2026-12-18T10:02:47.602991-03:00",
+          "ciclos_degradados_consecutivos": 0
+        },
+        "CAPES": {
+          "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
+          "consultada_em": "2026-12-18T10:02:47.602991-03:00",
+          "encontrados": 35,
+          "coletados": 18,
+          "sem_prazo": 15,
+          "erros_detalhe": [],
+          "diagnosticos": [],
+          "recuperados_documentalmente": [],
+          "status": "cobertura_parcial",
+          "ultima_coleta_confirmada": null,
+          "ultima_coleta_com_itens": "2026-12-18T10:02:47.602991-03:00",
+          "ciclos_degradados_consecutivos": 3
+        }
+      }
+    },
+    "erros": []
+  }
 }

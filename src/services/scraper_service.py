@@ -17,7 +17,7 @@ from src.models import Edital, SourceConfig
 from src.services.normalize_service import NormalizeService
 from src.services.opportunity_guard import is_listing_page
 from src.services.deadline_evidence import extract_registration_deadlines
-from src.services.federal_opportunities import enrich_federal
+from src.services.federal_opportunities import enrich_federal, cnpq_primary_pdf_link, recover_cnpq_pdf
 from src.utils.dates import parse_date
 from src.services.render_service import RenderService
 from src.sources.anp import ANPSource
@@ -174,7 +174,7 @@ class ScraperService:
             self._detail_errors = []
             health = {'url': config.pagina_editais, 'consultada_em': collected_at,
                       'encontrados': 0, 'coletados': 0, 'sem_prazo': 0,
-                      'erros_detalhe': [], 'diagnosticos': [], 'status': 'operacional'}
+                      'erros_detalhe': [], 'diagnosticos': [], 'recuperados_documentalmente': [], 'status': 'operacional'}
             self.source_health[config.sigla] = health
             try:
                 source = self._build_source(config)
@@ -200,6 +200,8 @@ class ScraperService:
                     editais.append(edital)
                     health['coletados'] += 1
                     health['sem_prazo'] += int(not edital.data_expiracao)
+                    if edital.bloqueio_recuperacao_prazo and edital.prazo_fonte_documental:
+                        health['recuperados_documentalmente'].append({'link': edital.link, 'documento': edital.prazo_fonte_documental, 'prazo': edital.data_expiracao})
                 if not raw_items:
                     # Nos parsers federais, zero somente com mensagem oficial
                     # explicita de ausencia. Nos demais, zero e inconclusivo.
@@ -249,7 +251,18 @@ class ScraperService:
         base_dt = self._parse_collected_at(collected_at)
         soup, extraction_text, extraction_line_text, description = self._response_to_content(response)
         if source in {'CAPES', 'CNPQ'} and urlsplit(link).hostname == 'www.gov.br':
-            return enrich_federal(item, soup, extraction_line_text)
+            item = enrich_federal(item, soup, extraction_line_text)
+            if source == 'CNPQ' and soup is not None and not item.get('data_expiracao'):
+                pdf_link = cnpq_primary_pdf_link(soup, link)
+                if pdf_link:
+                    pdf_response = self._request(pdf_link)
+                    if (pdf_response is not None and urlsplit(pdf_response.url).hostname == 'www.gov.br'
+                            and pdf_response.content.startswith(b'%PDF')):
+                        pdf_text = self._extract_pdf_text(pdf_response.content)
+                        item = recover_cnpq_pdf(item, pdf_link, pdf_text)
+                        if item.get('data_expiracao'):
+                            self.logger.warning('CNPQ: prazo recuperado do PDF primario em vez de HTML: %s', pdf_link)
+            return item
 
         if source == 'CONFAP' and soup is not None:
             official_link = self._extract_official_link(soup, item.get('titulo') or '')
@@ -700,6 +713,11 @@ class ScraperService:
             exact = parse_date(item['data_expiracao'])
             if exact and exact.tzinfo:
                 normalized['data_expiracao'] = exact.isoformat()
+        if item.get('bloqueio_recuperacao_prazo') is True:
+            normalized.update(bloqueio_recuperacao_prazo=True, revisao_humana_obrigatoria=True,
+                              prazo_fonte_documental=item.get('prazo_fonte_documental', ''),
+                              prazo_fase_recuperada=item.get('prazo_fase_recuperada', ''),
+                              motivo_bloqueio_postagem='Prazo recuperado de documento primario; revisao editorial obrigatoria.')
         normalized['hash_conteudo'] = self.normalize_service.content_hash(normalized)
         edital = Edital(**normalized)
         edital.instagram_caption = self.render_service.build_caption(edital)

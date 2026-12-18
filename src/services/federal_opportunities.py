@@ -5,6 +5,7 @@ import re
 import json
 from datetime import datetime
 from typing import Any
+from urllib.parse import urljoin, urlsplit
 from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
@@ -16,7 +17,7 @@ from src.services.deadline_evidence import (
 )
 
 BRASILIA = ZoneInfo('America/Sao_Paulo')
-RANGE = re.compile(r'\binscric(?:ao|oes)\s*:\s*(\d{1,2}/\d{1,2}/\d{4})\s*(?:a|ate)\s*(\d{1,2}/\d{1,2}/\d{4})')
+RANGE = re.compile(r'^(?:periodo\s+de\s+)?(?:inscric(?:ao|oes)|submiss(?:ao|oes)(?:\s+de\s+propostas)?)\s*:?\s*(\d{1,2}/\d{1,2}/\d{4})\s*(?:a|ate)\s*(\d{1,2}/\d{1,2}/\d{4})')
 EXCLUDED = re.compile(r'\b(?:cadastramento|duvidas|questionamentos|impugnacao|documentacao adicional|segunda fase|2a fase|2ª fase)\b')
 HOUR = re.compile(r'\b(?:as|ate)\s+(\d{1,2})(?:h(?:\s*(\d{2}))?|:(\d{2}))\b')
 
@@ -73,6 +74,8 @@ def enrich_federal(item: dict[str, Any], soup: BeautifulSoup | None, pdf_text: s
     for line in lines:
         line = re.sub(r"\s+", " ", line).strip()
         normalized = fold(line)
+        if NEGATIVE_PHASE.search(normalized) or OPENING_PHASE.search(normalized) or EXCLUDED.search(normalized):
+            continue
         matches = RANGE.findall(normalized)
         if matches:
             for start_token, end_token in matches:
@@ -109,4 +112,51 @@ def enrich_federal(item: dict[str, Any], soup: BeautifulSoup | None, pdf_text: s
             for key in ('resumo', 'publico_alvo'):
                 if evidence.get(key):
                     item[key] = evidence[key]
+    return item
+
+
+def cnpq_primary_pdf_link(soup: BeautifulSoup, page_url: str) -> str | None:
+    """Apenas o documento primario da mesma chamada; retificacao exige revisao."""
+    body = soup.select_one('#page-document') or soup.select_one('#content-core') or soup.select_one('main')
+    if body is None:
+        return None
+    parent = urlsplit(page_url).path.rsplit('/', 1)[0] + '/'
+    links = set()
+    for a in body.select('a[href]'):
+        title = fold(a.get_text(' ', strip=True))
+        u = urlsplit(urljoin(page_url, a['href']))
+        if u.scheme != 'https' or u.hostname != 'www.gov.br' or not u.path.startswith(parent):
+            continue
+        if re.search(r'\b(?:retificacao|errata|adendo|prorrogacao)\b', re.sub(r'[_/.-]+', ' ', fold(title + ' ' + u.path))):
+            return None
+        if title in {'chamada', 'edital'} and u.path.lower().endswith('.pdf'):
+            links.add(u.geturl())
+    return next(iter(links)) if len(links) == 1 else None
+
+
+def recover_cnpq_pdf(item: dict[str, Any], pdf_url: str, pdf_text: str) -> dict[str, Any]:
+    """Extrai somente prazo expresso no cronograma do documento primario."""
+    text = re.sub(r'\s+', ' ', fold(pdf_text))
+    section = re.search(r'\b2\s*[-–—.]\s*cronograma\b(.*?)\b3\s*[-–—.]\s*criterios\b', text)
+    if not section:
+        return item
+    schedule = section.group(1)
+    recovered = enrich_federal({}, None, pdf_text)
+    day = recovered.get('data_expiracao')
+    if not day or day not in {parse_date_token(t) for t in DATE_TOKEN.findall(schedule)}:
+        return item
+    # Hora e fuso precisam constar explicitamente no documento.
+    exacts = re.findall(r'data[- ]limite para submissao das propostas\s+(\d{1,2}/\d{1,2}/\d{4})\s*\(ate as (\d{1,2})h(\d{2})\)', schedule)
+    if len(exacts) == 1 and parse_date_token(exacts[0][0]) == day and 'horario de brasilia' in text:
+        try:
+            day = datetime.fromisoformat(day).replace(hour=int(exacts[0][1]), minute=int(exacts[0][2]), tzinfo=BRASILIA).isoformat()
+        except ValueError:
+            return item
+    start = re.search(r'lancamento da chamada no diario oficial da uniao e na pagina do cnpq\s+(\d{1,2}/\d{1,2}/\d{4})', schedule)
+    opening = parse_date_token(start.group(1)) if start else None
+    if not opening or opening > day[:10]:
+        return item
+    item.update(data_expiracao=day, prazo_fonte_documental=pdf_url,
+                prazo_fase_recuperada='submissao_propostas', bloqueio_recuperacao_prazo=True,
+                revisao_humana_obrigatoria=True)
     return item
