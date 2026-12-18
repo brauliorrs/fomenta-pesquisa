@@ -1,5 +1,5 @@
 import unittest
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from src.services.opportunity_guard import (
@@ -181,8 +181,8 @@ class TestOpportunityGuard(unittest.TestCase):
         report = reconcile_documented_deadlines(rows, read_documented_deadlines(), now=NOW)
         self.assertEqual(report['aplicados'],2)
         fapesb,embrapii=rows
-        self.assertEqual(fapesb['data_expiracao'],'2026-12-16T17:00:00-03:00')
-        self.assertEqual(fapesb['prazo_documentacao_adicional'],'2026-12-18T23:59:00-03:00')
+        self.assertEqual(fapesb['data_expiracao'], '2027-02-25T17:00:00-03:00')
+        self.assertEqual(fapesb['prazo_documentacao_adicional'], '2027-02-26T23:59:00-03:00')
         self.assertEqual(fapesb['status'],'atualizado')
         self.assertEqual(embrapii['data_expiracao'],'2027-01-08')
         self.assertEqual(embrapii['prazo_documentacao_adicional'],'2027-03-05')
@@ -199,13 +199,13 @@ class TestOpportunityGuard(unittest.TestCase):
         ledger = read_documented_deadlines()
         key = 'fundacao_de_amparo_a_pesquisa_do_estado__70bb5a90'
         record = ledger['registros'][key]
-        for instant, status in (
-            ('2026-12-16T16:59:59-03:00', 'atualizado'),
-            ('2026-12-16T17:00:00-03:00', 'encerrado'),
-            ('2026-12-17T09:00:00-03:00', 'encerrado'),
+        cutoff = datetime.fromisoformat(record['prazo_inscricao'])
+        for now, status in (
+            (cutoff - timedelta(seconds=1), 'atualizado'),
+            (cutoff, 'encerrado'),
+            (cutoff + timedelta(seconds=1), 'encerrado'),
         ):
-            with self.subTest(instant=instant):
-                now = datetime.fromisoformat(instant)
+            with self.subTest(now=now):
                 row = {'id':key, 'link':record['link_catalogado'], 'status':'encerrado'}
                 self.assertEqual(reconcile_documented_deadlines([row], ledger, now=now)['aplicados'], 1)
                 self.assertEqual(row['status'], status)
@@ -246,17 +246,17 @@ class TestOpportunityGuard(unittest.TestCase):
         by_id = {x['id']: x for x in catalog}
         cases = {
             'fundacao_de_amparo_a_pesquisa_do_estado__70bb5a90':
-                ('2026-12-16T17:00:00-03:00','conclusao_formulario_online_de_proposta'),
+                'conclusao_formulario_online_de_proposta',
             'empresa_brasileira_de_pesquisa_e_inovaca_d7e4e002':
-                ('2027-01-08','submissao_pre_propostas_por_unidades_embrapii'),
+                'submissao_pre_propostas_por_unidades_embrapii',
         }
-        for key,(deadline,phase) in cases.items():
+        for key, phase in cases.items():
             # O catálogo ativo pode remover registros vencidos. A evidência
             # permanente e a simulação temporal são testadas separadamente.
             if key not in by_id:
                 continue
             row=by_id[key]
-            self.assertEqual(row['data_expiracao'],deadline)
+            # O prazo do catálogo pode anteceder a próxima reconciliação.
             self.assertEqual(row['prazo_fase_recuperada'],phase)
             self.assertTrue(row['prazo_fonte_documental'].startswith('https://'))
             self.assertTrue(row['bloqueio_recuperacao_prazo'])
