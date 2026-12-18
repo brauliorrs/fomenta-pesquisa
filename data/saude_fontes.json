@@ -18,31 +18,37 @@
     },
     "CNPQ": {
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
-      "consultada_em": "2026-12-18T06:09:59.030174-03:00",
+      "consultada_em": "2026-12-18T10:02:47.602991-03:00",
       "encontrados": 12,
       "coletados": 11,
-      "sem_prazo": 1,
+      "sem_prazo": 0,
       "erros_detalhe": [],
       "diagnosticos": [],
-      "status": "cobertura_parcial",
-      "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-18T06:09:59.030174-03:00",
-      "ciclos_degradados_consecutivos": 3
+      "recuperados_documentalmente": [
+        {
+          "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+          "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+          "prazo": "2027-03-31T23:59:00-03:00"
+        }
+      ],
+      "status": "operacional",
+      "ultima_coleta_confirmada": "2026-12-18T10:02:47.602991-03:00",
+      "ultima_coleta_com_itens": "2026-12-18T10:02:47.602991-03:00",
+      "ciclos_degradados_consecutivos": 0
     },
     "CAPES": {
       "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
-      "consultada_em": "2026-12-18T06:09:59.030174-03:00",
+      "consultada_em": "2026-12-18T10:02:47.602991-03:00",
       "encontrados": 35,
       "coletados": 18,
-      "sem_prazo": 16,
-      "erros_detalhe": [
-        "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern/edit: 401 Client Error: Unauthorized for url: https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern/edit"
-      ],
+      "sem_prazo": 15,
+      "erros_detalhe": [],
       "diagnosticos": [],
+      "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-18T06:09:59.030174-03:00",
-      "ciclos_degradados_consecutivos": 2
+      "ultima_coleta_com_itens": "2026-12-18T10:02:47.602991-03:00",
+      "ciclos_degradados_consecutivos": 3
     },
     "CONFAP": {
       "url": "https://news.confap.org.br/tag/editais/",
@@ -534,5 +540,6 @@
       "ultima_coleta_com_itens": "2026-12-18T06:09:59.030174-03:00",
       "ciclos_degradados_consecutivos": 1
     }
-  }
+  },
+  "ultima_revalidacao_federal_em": "2026-12-18T10:02:47.602991-03:00"
 }
