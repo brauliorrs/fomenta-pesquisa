@@ -6,6 +6,8 @@ on:
       - 'src/**'
       - 'tests/test_opportunity_guard.py'
       - 'tests/test_federal_sources.py'
+      - 'tests/test_capes_review.py'
+      - 'data/auditoria_capes.json'
       - 'data/fontes.json'
       - '.github/workflows/monitorar_fontes.yml'
       - 'tests/test_source_expansion.py'
@@ -35,6 +37,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_opportunity_guard.py' -v
           python -m unittest discover -s tests -p 'test_source_expansion.py' -v
           python -m unittest discover -s tests -p 'test_federal_sources.py' -v
+          python -m unittest discover -s tests -p 'test_capes_review.py' -v
           python -m unittest discover -s tests -p 'test_publication_queue.py' -v
           python -m unittest discover -s tests -p 'test_deadline_evidence.py' -v
           python -m unittest discover -s tests -p 'test_stage2_inventory.py' -v

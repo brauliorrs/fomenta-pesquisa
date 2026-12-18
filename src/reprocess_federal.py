@@ -17,6 +17,7 @@ from src.services.normalize_service import NormalizeService
 from src.services.opportunity_guard import _parse
 from src.services.render_service import RenderService
 from src.services.scraper_service import ScraperService
+from src.services.capes_review import apply_decisions
 from src.services.source_health import update_health
 from src.services.storage_service import StorageService
 from src.utils.dates import now_in_timezone
@@ -91,9 +92,21 @@ def main() -> None:
     documented = storage.read_json(DATA_DIR / 'evidencias_federais.json', {})
     # Nao atualizar catalogo com dado por deducao ou hipotese.
     result, review = prepare_backfill(catalog, records, now, documented)
+    decisions = observations.get('CAPES', {}).get('classificacoes_documentais', [])
+    review['capes_reconciliados'] = apply_decisions(result, decisions, now.isoformat())
+    review['classificacoes_capes'] = decisions
+    decided_links = {d['link'].rstrip('/') for d in decisions}
+    renderer = RenderService()
+    for item in result:
+        if item.get('fonte') == 'CAPES' and item['link'].rstrip('/') in decided_links:
+            rendered = Edital(**item)
+            item['instagram_caption'] = renderer.build_caption(rendered)
+            item.update(renderer.build_card_fields(rendered))
     health_path = DATA_DIR / 'saude_fontes.json'
-    health = update_health(storage.read_json(health_path, {}), observations, now.isoformat(),
+    previous_health = storage.read_json(health_path, {})
+    health = update_health(previous_health, observations, now.isoformat(),
                            scope='reprocessamento_federal')
+    health['fontes'] = {**previous_health.get('fontes', {}), **health['fontes']}
     report = {'gerado_em': now.isoformat(), 'escopo': 'CAPES/CNPQ sem publicacao',
               'saude': health, 'erros': errors, **review}
     if args.write:
