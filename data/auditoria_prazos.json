@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T03:00:09.737183-03:00",
+  "generated_at": "2026-12-18T14:45:33.747247-03:00",
   "metodologia": "evidencia_textual_em_link_cadastrado_sem_alterar_publicacao",
-  "cursor_sem_prazo": 66,
+  "cursor_sem_prazo": 114,
   "sumario": {
-    "total_catalogo": 239,
-    "sem_prazo_catalogados": 207,
-    "sem_prazo_elegiveis_para_auditoria": 186,
-    "triados_com_prazo_vigente": 25,
-    "consultados_nesta_execucao": 57,
-    "fontes_distintas_sem_prazo_consultadas": 7,
-    "revisoes_ambiguas_nesta_execucao": 1,
+    "total_catalogo": 267,
+    "sem_prazo_catalogados": 222,
+    "sem_prazo_elegiveis_para_auditoria": 203,
+    "triados_com_prazo_vigente": 23,
+    "consultados_nesta_execucao": 58,
+    "fontes_distintas_sem_prazo_consultadas": 5,
+    "revisoes_ambiguas_nesta_execucao": 2,
     "novos_candidatos_a_recuperacao": 1,
     "novas_divergencias": 0,
     "falhas_por_fonte": {
@@ -22,8 +22,8 @@
       },
       "FACEPE": {
         "erro_generico_revisar": 1,
-        "acesso_restrito_ou_tls": 17,
-        "transitoria_reatentar": 4
+        "acesso_restrito_ou_tls": 18,
+        "transitoria_reatentar": 3
       },
       "FAPAC": {
         "formato_ou_documento_nao_textual": 4
@@ -47,27 +47,30 @@
       },
       "FUNDECT": {
         "erro_generico_revisar": 1
+      },
+      "SERRAPILHEIRA": {
+        "transitoria_reatentar": 2
       }
     },
-    "falhas_de_acesso_recuperadas_na_execucao": 2,
-    "registros_auditados_acumulados": 251,
+    "falhas_de_acesso_recuperadas_na_execucao": 0,
+    "registros_auditados_acumulados": 269,
     "classificacoes_acumuladas": {
       "documento_muito_grande": 1,
       "errata_pendente_de_revisao": 2,
-      "falha_conexao_http": 34,
-      "falha_http_403": 3,
+      "falha_conexao_http": 35,
+      "falha_http_403": 4,
       "falha_http_404": 1,
       "falha_http_ou_documento": 1,
       "falha_tls_verificacao": 18,
       "imagem_nao_e_documento_textual": 1,
       "multiplas_erratas_revisao": 1,
       "multiplos_prazos_revisao": 3,
-      "possivel_recuperacao": 1,
+      "possivel_recuperacao": 2,
       "prazo_corroborado_por_trecho": 4,
-      "prazo_de_inscricao_ja_decorrido": 51,
-      "prazo_hoje_horario_nao_confirmado": 1,
+      "prazo_de_inscricao_ja_decorrido": 59,
+      "prazo_hoje_horario_nao_confirmado": 2,
       "redirecionamento_de_dominio_externo": 6,
-      "sem_evidencia_de_inscricao": 92,
+      "sem_evidencia_de_inscricao": 98,
       "timeout_http": 28,
       "tipo_de_documento_nao_suportado": 3
     }
@@ -408,7 +411,7 @@
       "fonte": "FAPEPI",
       "link_cadastrado": "https://www.fapepi.pi.gov.br/wp-content/uploads/2026/06/EDITAL-007-2026.pdf",
       "url_consultada": "https://www.fapepi.pi.gov.br/wp-content/uploads/2026/06/EDITAL-007-2026.pdf",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "prazo_cadastrado": "2026-12-21",
       "datas_identificadas": [],
       "evidencias": [],
@@ -422,7 +425,7 @@
       "fonte": "FUNDECT",
       "link_cadastrado": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/03/Programa-Centelha-3-MS.pdf",
       "url_consultada": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/03/Programa-Centelha-3-MS.pdf",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "prazo_cadastrado": "2026-12-30",
       "datas_identificadas": [],
       "evidencias": [],
@@ -436,7 +439,7 @@
       "fonte": "FAPAC",
       "link_cadastrado": "https://fapac.ac.gov.br/wp-content/uploads/2025/05/EDITAL.pdf",
       "url_consultada": "https://fapac.ac.gov.br/wp-content/uploads/2025/05/EDITAL.pdf",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "prazo_cadastrado": "2026-12-31",
       "datas_identificadas": [],
       "evidencias": [],
@@ -450,7 +453,7 @@
       "fonte": "FAPEMIG",
       "link_cadastrado": "https://api.site.fapemig.br/wp-content/uploads/10671_PORTARIA-PRE-N°-0102023.pdf",
       "url_consultada": "https://api.site.fapemig.br/wp-content/uploads/10671_PORTARIA-PRE-N°-0102023.pdf",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "prazo_cadastrado": "2026-12-31",
       "datas_identificadas": [],
       "evidencias": [],
@@ -464,7 +467,7 @@
       "fonte": "FAPESP",
       "link_cadastrado": "https://fapesp.br/18498",
       "url_consultada": "https://fapesp.br/18498",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "prazo_cadastrado": "2027-01-06",
       "datas_identificadas": [],
       "evidencias": [],
@@ -621,9 +624,9 @@
       "fonte": "FACEPE",
       "prazo_cadastrado": "2027-01-11",
       "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_35_2026_PBPG_2027.1.pdf",
-      "url_consultada": "https://www2.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_35_2026_PBPG_2027.1.pdf",
-      "verificado_em": "2026-11-29T15:12:17.367975-03:00",
-      "classificacao": "timeout_http",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_35_2026_PBPG_2027.1.pdf",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "classificacao": "falha_http_403",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
       "evidencias": []
@@ -1326,7 +1329,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fap.df.gov.br/documents/d/fap/sei_212973162_chamada_publica_63-pdf",
       "url_consultada": "https://www.fap.df.gov.br/documents/d/fap/sei_212973162_chamada_publica_63-pdf",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1365,7 +1368,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://fapesq.rpp.br/../../editais/2026/edital-no-022-2026-programa-nacional-de-apoio-a-geracao-de-empreendimentos-inovadores-programa-centelha-3-paraiba",
       "url_consultada": "https://fapesq.rpp.br/../../editais/2026/edital-no-022-2026-programa-nacional-de-apoio-a-geracao-de-empreendimentos-inovadores-programa-centelha-3-paraiba",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1480,7 +1483,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=%2Fremote.php%2Fdav%2Ffiles%2Fgovernodorn%2FFAPERN-GOVRN%2FEditais%2FEditais%25202026%2FEdital%252008-2026%2520RAIZES%2520DA%2520INOVA%25c3%2587%25c3%2583O%2FEdital%2520de%2520Abertura.pdf",
       "url_consultada": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=%2Fremote.php%2Fdav%2Ffiles%2Fgovernodorn%2FFAPERN-GOVRN%2FEditais%2FEditais%25202026%2FEdital%252008-2026%2520RAIZES%2520DA%2520INOVA%25c3%2587%25c3%2583O%2FEdital%2520de%2520Abertura.pdf",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1648,7 +1651,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-participa-de-reuniao-que-avalia-fecitern-2025-e-projeta-2026/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-participa-de-reuniao-que-avalia-fecitern-2025-e-projeta-2026/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1715,8 +1718,8 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://drive.rn.gov.br/index.php/s/dYdrcTiSC5kxFbt",
       "url_consultada": "https://drive.rn.gov.br/index.php/s/dYdrcTiSC5kxFbt",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
-      "classificacao": "timeout_http",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
       "evidencias": []
@@ -1782,7 +1785,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://fapesq.rpp.br/../../editais/2026/chamada-erc-confap-2026-criterios-adotados-pela-fapesq",
       "url_consultada": "https://fapesq.rpp.br/../../editais/2026/chamada-erc-confap-2026-criterios-adotados-pela-fapesq",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1871,7 +1874,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-inicia-ciclo-de-encontros-do-mais-cultura-cientifica-no-rn/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-inicia-ciclo-de-encontros-do-mais-cultura-cientifica-no-rn/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1897,7 +1900,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://fapesq.rpp.br/../../editais/2026/chamada-marie-sklodowska-curie-intercambio-de-pessoal-2026-criterios-adotados-pela-fapesq-pb",
       "url_consultada": "https://fapesq.rpp.br/../../editais/2026/chamada-marie-sklodowska-curie-intercambio-de-pessoal-2026-criterios-adotados-pela-fapesq-pb",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1998,7 +2001,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/inscricoes-do-ppsus-encerram-nesta-sexta-feira-27/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/inscricoes-do-ppsus-encerram-nesta-sexta-feira-27/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -2011,7 +2014,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://fapesq.rpp.br/../../editais/2026/edital-no-40-2026-concessao-de-bolsas-de-mestrado-e-doutorado-academicos",
       "url_consultada": "https://fapesq.rpp.br/../../editais/2026/edital-no-40-2026-concessao-de-bolsas-de-mestrado-e-doutorado-academicos",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -2123,7 +2126,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/centelha-3-rn-mobiliza-empreendedores-de-46-municipios-potiguares/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/centelha-3-rn-mobiliza-empreendedores-de-46-municipios-potiguares/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -2381,7 +2384,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://fapesq.rpp.br/noticias/governo-da-paraiba-abre-chamada-para-pesquisas-sobre-ecossistemas-florestais-diante-das-alteracoes-climaticas",
       "url_consultada": "https://fapesq.rpp.br/noticias/governo-da-paraiba-abre-chamada-para-pesquisas-sobre-ecossistemas-florestais-diante-das-alteracoes-climaticas",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -2494,7 +2497,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-participa-do-xv-consad-com-trabalho-sobre-transformacao-digital/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-participa-do-xv-consad-com-trabalho-sobre-transformacao-digital/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -2659,7 +2662,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/popularizacao-da-ciencia-e-destaque-no-encontro-nordeste-2025-na-ufrn/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/popularizacao-da-ciencia-e-destaque-no-encontro-nordeste-2025-na-ufrn/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -2725,7 +2728,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-realiza-2a-edicao-do-elas-na-ciencia-no-alto-oeste-potiguar/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-realiza-2a-edicao-do-elas-na-ciencia-no-alto-oeste-potiguar/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -2799,7 +2802,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/equipe-da-fapern-promove-formacao-do-semiarido-mais-cientifico-na-ufersa/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/equipe-da-fapern-promove-formacao-do-semiarido-mais-cientifico-na-ufersa/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -2876,7 +2879,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-participa-de-showcase-e-visita-tecnica-no-pax-rn/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-participa-de-showcase-e-visita-tecnica-no-pax-rn/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -2945,7 +2948,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-conclui-agenda-territorial-de-divulgacao-do-programa-raizes-da-inovacao/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-conclui-agenda-territorial-de-divulgacao-do-programa-raizes-da-inovacao/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3060,7 +3063,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-participa-da-4a-reuniao-ordinaria-da-coincitec-e-fortalece-articulacoes/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-participa-da-4a-reuniao-ordinaria-da-coincitec-e-fortalece-articulacoes/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3107,7 +3110,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/popularizacao-da-ciencia-movimenta-diferentes-territorios-do-rn-nos-proximos-dias/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/popularizacao-da-ciencia-movimenta-diferentes-territorios-do-rn-nos-proximos-dias/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3133,7 +3136,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/acao-sustentavel-do-pax-rn-conta-com-a-participacao-da-fapern/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/acao-sustentavel-do-pax-rn-conta-com-a-participacao-da-fapern/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3159,7 +3162,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/profix-cb-preve-180-bolsas-para-fortalecer-a-ciencia-no-rn/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/profix-cb-preve-180-bolsas-para-fortalecer-a-ciencia-no-rn/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3298,7 +3301,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/programa-assu-mais-cientifico-inicia-atividades-com-bolsistas-no-municipio/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/programa-assu-mais-cientifico-inicia-atividades-com-bolsistas-no-municipio/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3324,7 +3327,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/governo-do-rn-lanca-ppsus-com-selecao-de-ate-25-novos-projetos/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/governo-do-rn-lanca-ppsus-com-selecao-de-ate-25-novos-projetos/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3337,7 +3340,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/ciencia-no-parque-leva-planetario-movel-e-experimentos-cientificos-a-ielmo-marinho/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/ciencia-no-parque-leva-planetario-movel-e-experimentos-cientificos-a-ielmo-marinho/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3350,7 +3353,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-participa-de-reuniao-com-faps-do-nordeste/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-participa-de-reuniao-com-faps-do-nordeste/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3363,7 +3366,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/popularizacao-da-ciencia-projetos-apoiados-pela-fapern-alcancam-todo-o-rn/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/popularizacao-da-ciencia-projetos-apoiados-pela-fapern-alcancam-todo-o-rn/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3376,7 +3379,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-e-sbpc-fortalecem-o-dialogo-para-ampliar-politicas-de-cti-no-rn/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-e-sbpc-fortalecem-o-dialogo-para-ampliar-politicas-de-cti-no-rn/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3430,7 +3433,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fap.df.gov.br/documents/d/fap/sei_gdf-207047077-edital-n-11-2026-programa-fapdf-start-bsb-3-ciclo-pdf",
       "url_consultada": "https://www.fap.df.gov.br/documents/d/fap/sei_gdf-207047077-edital-n-11-2026-programa-fapdf-start-bsb-3-ciclo-pdf",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3747,7 +3750,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://fapesq.rpp.br/editais/2026/edital-no-42-2026-concessao-de-bolsas-de-pos-doutorado",
       "url_consultada": "https://fapesq.rpp.br/editais/2026/edital-no-42-2026-concessao-de-bolsas-de-pos-doutorado",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3857,7 +3860,7 @@
       "fonte": "CONFAP",
       "link_cadastrado": "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-sede-018-2026-hubmg-gov-resolucao-de-desafios-publicos-por-meio-de-inovacao-aberta",
       "url_consultada": "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-sede-018-2026-hubmg-gov-resolucao-de-desafios-publicos-por-meio-de-inovacao-aberta",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "prazo_cadastrado": null,
       "datas_identificadas": [
         "2026-12-21",
@@ -3904,7 +3907,7 @@
       "fonte": "FAPERJ",
       "link_cadastrado": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf",
       "url_consultada": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
       "prazo_cadastrado": "2026-12-21",
       "datas_identificadas": [
         "2026-12-21"
@@ -3923,54 +3926,27 @@
       "id": "instituto_serrapilheira_10a_chamada_publ_888e0d67",
       "titulo": "10ª chamada pública de apoio à ciência",
       "fonte": "SERRAPILHEIRA",
+      "prazo_cadastrado": null,
       "link_cadastrado": "https://serrapilheira.org/ano/chamada-publica-no-10-2026-ciencia/",
       "url_consultada": "https://serrapilheira.org/ano/chamada-publica-no-10-2026-ciencia/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
-      "prazo_cadastrado": null,
-      "datas_identificadas": [
-        "2027-02-15",
-        "2027-04-16"
-      ],
-      "evidencias": [
-        {
-          "data": "2027-02-15",
-          "trecho": "Inscrições de 10 de dezembro de 2026 a 15 de fevereiro de 2027"
-        },
-        {
-          "data": "2027-04-16",
-          "trecho": "Prazo de submissão das propostas completas 16 de abril de 2027 às 15h (horário de Brasília)"
-        }
-      ],
-      "classificacao": "multiplos_prazos_revisao",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
-      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+      "datas_identificadas": [],
+      "evidencias": []
     },
     "instituto_serrapilheira_1a_chamada_publi_1eaac62c": {
       "id": "instituto_serrapilheira_1a_chamada_publi_1eaac62c",
       "titulo": "1ª chamada pública de colaboração",
       "fonte": "SERRAPILHEIRA",
+      "prazo_cadastrado": "2027-01-08",
       "link_cadastrado": "https://serrapilheira.org/ano/chamada-colaborativa-2026/",
       "url_consultada": "https://serrapilheira.org/ano/chamada-colaborativa-2026/",
-      "verificado_em": "2026-12-16T03:00:09.737183-03:00",
-      "prazo_cadastrado": "2027-01-08",
-      "datas_identificadas": [
-        "2027-01-08",
-        "2027-01-20"
-      ],
-      "evidencias": [
-        {
-          "data": "2027-01-08",
-          "trecho": "Inscrição e seleção | As propostas devem ser enviadas pelo portal do Serrapilheira no sistema Fluxx até 8 de janeiro de 2027, às 15h (horário de Brasília). A inscrição exige os nomes dos proponentes, o valor solicitado, a modalidade, a descrição da proposta e ",
-          "contexto": "rotulo_fim_cronograma"
-        },
-        {
-          "data": "2027-01-20",
-          "trecho": "Prazo final para envio de propostas 20 de janeiro de 2027 às 15h (horário de Brasília)"
-        }
-      ],
-      "classificacao": "multiplos_prazos_revisao",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
-      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+      "datas_identificadas": [],
+      "evidencias": []
     },
     "fundacao_de_amparo_a_pesquisa_do_estado__e5ae44d0": {
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__e5ae44d0",
@@ -4006,7 +3982,476 @@
       "classificacao": "possivel_recuperacao",
       "publicacao_autorizada_pela_auditoria": false,
       "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_5f44c97f": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_5f44c97f",
+      "titulo": "Programa OBEDUC-EI - Observatório da Educação Especial Inclusiva",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2026-10-05",
+        "2026-10-13"
+      ],
+      "evidencias": [
+        {
+          "data": "2026-10-05",
+          "trecho": "Encerramento do período de submissão de propostas 05/10/2026"
+        },
+        {
+          "data": "2026-10-13",
+          "trecho": "Reabertura do período de submissão de propostas Da data de publicação do Edital de Alteração no Diário Oficial da União até as 17h (horário oficial de Brasília) do dia 13/10/2026"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_6294797f": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_6294797f",
+      "titulo": "Programa Caminhos Amefricanos",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2026-03-02",
+        "2026-03-19",
+        "2026-05-22",
+        "2026-05-29",
+        "2026-06-12",
+        "2026-07-13"
+      ],
+      "evidencias": [
+        {
+          "data": "2026-03-02",
+          "trecho": "https://inscricao.capes.gov.br/ | Até às 17h do dia 02 de março de 2026 (horário oficial de Brasília)",
+          "contexto": "rotulo_fim_cronograma"
+        },
+        {
+          "data": "2026-03-19",
+          "trecho": "https://inscricao.capes.gov.br/ | Até às 17h do dia 19 de março de 2026 (horário oficial de Brasília)",
+          "contexto": "rotulo_fim_cronograma"
+        },
+        {
+          "data": "2026-05-22",
+          "trecho": "Encerramento das inscrições das propostas, incluindo preenchimento do formulário de inscrição de projetos on-line e envio da documentação obrigatória (https://inscricao.capes.gov.br/ ) Até às 17h do dia 22 de maio de 2026 (horário oficial de Brasília)."
+        },
+        {
+          "data": "2026-05-29",
+          "trecho": "Até 15 (quinze) dias úteis após o encerramento das inscrições | Até o dia 29 de maio de 2026",
+          "contexto": "rotulo_fim_cronograma"
+        },
+        {
+          "data": "2026-06-12",
+          "trecho": "Publicação da relação das inscrições recebidas. Até 5 (cinco) dias úteis após o encerramento das inscrições. Análise das propostas. Até o dia 12 de junho de 2026."
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_6fedff5c": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_6fedff5c",
+      "titulo": "Terminam hoje as inscrições para edição 2026 do Prêmio CAPES de Tese",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/assuntos/noticias/terminam-hoje-as-inscricoes-para-edicao-2026-do-premio-capes-de-tese",
+      "url_consultada": "https://www.gov.br/capes/pt-br/assuntos/noticias/terminam-hoje-as-inscricoes-para-edicao-2026-do-premio-capes-de-tese",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_787005a0": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_787005a0",
+      "titulo": "Prêmio CAPES de Tese",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/assuntos/premios/premio-capes-de-tese",
+      "url_consultada": "https://www.gov.br/capes/pt-br/assuntos/premios/premio-capes-de-tese",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "conselho_nacional_das_fundacoes_estaduai_4e2ed688": {
+      "id": "conselho_nacional_das_fundacoes_estaduai_4e2ed688",
+      "titulo": "CONFAP lança chamada de apoio complementar à MSCA (Intercâmbio de Pessoal) 2027, da União Europeia",
+      "fonte": "CONFAP",
+      "link_cadastrado": "https://news.confap.org.br/confap-lanca-chamada-de-apoio-complementar-a-msca-intercambio-de-pessoal-2027-da-uniao-europeia/",
+      "url_consultada": "https://news.confap.org.br/confap-lanca-chamada-de-apoio-complementar-a-msca-intercambio-de-pessoal-2027-da-uniao-europeia/",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2027-04-13"
+      ],
+      "evidencias": [
+        {
+          "data": "2027-04-13",
+          "trecho": "Prazo para submissão de propostas: 13 de abril de 2027."
+        }
+      ],
+      "classificacao": "possivel_recuperacao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_7eeb3dd0": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_7eeb3dd0",
+      "titulo": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+      "url_consultada": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2026-08-24"
+      ],
+      "evidencias": [
+        {
+          "data": "2026-08-24",
+          "trecho": "A submissão deverá ser feita no período de | 24 de agosto de 2026 até as 18h do dia 18 de",
+          "contexto": "rotulo_fim_cronograma"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_8b1fa085": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_8b1fa085",
+      "titulo": "Programa CAPES/MATH-AMSUD",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2012-06-08",
+        "2013-05-15",
+        "2014-06-17",
+        "2026-10-22",
+        "2026-10-29"
+      ],
+      "evidencias": [
+        {
+          "data": "2012-06-08",
+          "trecho": "EDITAL CAPES/MATH AMSUD n° 016/2012– PERÍODO DE INSCRIÇÃO 23/04 a 08/06/2012"
+        },
+        {
+          "data": "2013-05-15",
+          "trecho": "EDITAL CAPES/MATH AMSUD n° 002/2013– PERÍODO DE INSCRIÇÃO 08/01 a 15/05/2013"
+        },
+        {
+          "data": "2014-06-17",
+          "trecho": "EDITAL CAPES/MATH AMSUD n° 027/2014 – PERÍODO DE INSCRIÇÃO 29/05 a 17/06/2014"
+        },
+        {
+          "data": "2026-10-22",
+          "trecho": "Data-limite para solicitação do proponente para cadastramento de instituição brasileira ou estrangeira, caso esta não esteja cadastrada no Sistema de Inscrições da CAPES | Até 22 de outubro de 2026.",
+          "contexto": "rotulo_fim_cronograma"
+        },
+        {
+          "data": "2026-10-29",
+          "trecho": "https://inscricao.capes.gov.br/ | Até às 17h do dia 29 de outubro de 2026 (horário oficial de Brasília).",
+          "contexto": "rotulo_fim_cronograma"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_90383b61": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_90383b61",
+      "titulo": "Estudos de Ingressantes das Licenciaturas",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/assuntos/premios/estudos-de-ingressantes-das-licenciaturas",
+      "url_consultada": "https://www.gov.br/capes/pt-br/assuntos/premios/estudos-de-ingressantes-das-licenciaturas",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_caeabc1a": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_caeabc1a",
+      "titulo": "Plano Nacional de Formação de Professores da Educação Básica (Parfor)",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2026-11-17"
+      ],
+      "evidencias": [
+        {
+          "data": "2026-11-17",
+          "trecho": "Envio de propostas no SiCapes pelas IES até 17h do dia 17/11/2026 (Horário Oficial de"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_d6835373": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_d6835373",
+      "titulo": "Programa Bolsas para Pesquisa CAPES/Humboldt",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2022-05-23",
+        "2022-05-31",
+        "2022-11-21",
+        "2022-11-30",
+        "2023-05-22",
+        "2023-05-31",
+        "2023-11-21",
+        "2023-11-30",
+        "2024-05-22",
+        "2024-05-31",
+        "2024-11-20",
+        "2024-11-29",
+        "2025-05-21",
+        "2025-05-30",
+        "2025-11-19",
+        "2025-11-28",
+        "2026-05-21",
+        "2026-05-29",
+        "2026-11-19",
+        "2026-11-30"
+      ],
+      "evidencias": [
+        {
+          "data": "2022-05-23",
+          "trecho": "Data-limite para solicitação do candidato para cadastramento de instituição brasileira ou estrangeira, caso esta não conste no Sistema de Inscrições da CAPES: | Até às 17:00 do dia 23 de Maio de 2022 (Horário Oficial de Brasília)",
+          "contexto": "rotulo_fim_cronograma"
+        },
+        {
+          "data": "2022-05-31",
+          "trecho": "Inscrição das candidaturas, incluindo preenchimento do formulário de inscrição online e envio da documentação obrigatória: De 07 de Março de 2022 até às 17:00 do dia 31 de Maio de 2022 (Horário Oficial de Brasília)"
+        },
+        {
+          "data": "2022-11-21",
+          "trecho": "Data-limite para solicitação do candidato para cadastramento de instituição brasileira ou estrangeira, caso esta não conste no Sistema de Inscrições da CAPES: | Até às 17:00 do dia 21 de Novembro de 2022 (Horário Oficial de Brasília)",
+          "contexto": "rotulo_fim_cronograma"
+        },
+        {
+          "data": "2022-11-30",
+          "trecho": "Inscrição das candidaturas, incluindo preenchimento do formulário de inscrição online e envio da documentação obrigatória: De 01 de Junho de 2022 até às 17:00 do dia 30 de Novembro de 2022 (Horário Oficial de Brasília)"
+        },
+        {
+          "data": "2023-05-22",
+          "trecho": "Data-limite para solicitação do candidato para cadastramento de instituição brasileira ou estrangeira, caso esta não conste no Sistema de Inscrições da CAPES: | Até às 17:00 do dia 22 de Maio de 2023 (Horário Oficial de Brasília)",
+          "contexto": "rotulo_fim_cronograma"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_d6839c22": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_d6839c22",
+      "titulo": "Política de Novação para Bolsistas e Ex-bolsistas no Exterior",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2026-02-05",
+        "2026-07-15"
+      ],
+      "evidencias": [
+        {
+          "data": "2026-02-05",
+          "trecho": "https://inscricao.capes.gov.br | Até às 17h do dia 05 de fevereiro de 2026,",
+          "contexto": "rotulo_fim_cronograma"
+        },
+        {
+          "data": "2026-07-15",
+          "trecho": "https://inscricao.capes.gov.br | Até às 17h do dia 15 de julho de 2026,",
+          "contexto": "rotulo_fim_cronograma"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_d70a311c": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_d70a311c",
+      "titulo": "Programa CAPES/Cátedra Chico Mendes (Universidade de Birmingham)",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/reino-unido/programa-capes-catedra-chico-mendes-universidade-de-birmingham",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/reino-unido/programa-capes-catedra-chico-mendes-universidade-de-birmingham",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2026-02-19",
+        "2027-02-17",
+        "2027-02-22",
+        "2028-02-16",
+        "2028-02-21",
+        "2028-02-23",
+        "2029-02-16",
+        "2029-02-21"
+      ],
+      "evidencias": [
+        {
+          "data": "2026-02-19",
+          "trecho": "Prazo para envio de dúvidas sobre o processo de inscrição e acerca do | Até o dia 19 de fevereiro de 2026.",
+          "contexto": "rotulo_fim_cronograma"
+        },
+        {
+          "data": "2027-02-17",
+          "trecho": "inscrição antes de solicitar o cadastramento). Até o dia 17 de fevereiro de 2027"
+        },
+        {
+          "data": "2027-02-22",
+          "trecho": "Prazo para envio de dúvidas sobre o processo de inscrição e acerca do | Até o dia 22 de fevereiro de 2027.",
+          "contexto": "rotulo_fim_cronograma"
+        },
+        {
+          "data": "2028-02-16",
+          "trecho": "inscrição antes de solicitar o cadastramento). Até o dia 16 de fevereiro de 2028."
+        },
+        {
+          "data": "2028-02-21",
+          "trecho": "Prazo para envio de dúvidas sobre o processo de inscrição e acerca do | Até o dia 21 de fevereiro de 2028.",
+          "contexto": "rotulo_fim_cronograma"
+        }
+      ],
+      "classificacao": "multiplos_prazos_revisao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_e4c68574": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_e4c68574",
+      "titulo": "Em 21 anos, Prêmio CAPES de Tese ultrapassa 17 mil inscrições",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/assuntos/noticias/em-21-anos-premio-capes-de-tese-ultrapassa-17-mil-inscricoes",
+      "url_consultada": "https://www.gov.br/capes/pt-br/assuntos/noticias/em-21-anos-premio-capes-de-tese-ultrapassa-17-mil-inscricoes",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_ef8c73e4": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_ef8c73e4",
+      "titulo": "Programa de Desenvolvimento Acadêmico Indígena (PDAI)",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_019fb9e3": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_019fb9e3",
+      "titulo": "Programa de Doutorado-sanduíche no Exterior (PDSE)",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2006-02-02",
+        "2026-11-18",
+        "2027-03-18"
+      ],
+      "evidencias": [
+        {
+          "data": "2006-02-02",
+          "trecho": "Orientações para Candidatura (Vigente até MAIO DE 2010) (formato SXW, 50kb) 02/02/2006"
+        },
+        {
+          "data": "2026-11-18",
+          "trecho": "Inscrição das candidaturas no sistema da CAPES incluindo preenchimento do formulário de inscrição online e envio da documentação obrigatório De 20 de outubro a 18 de novembro de 2026 até às 17h (horário de Brasília)"
+        },
+        {
+          "data": "2027-03-18",
+          "trecho": "Análise técnica das candidaturas pela CAPES De 22 de fevereiro a 18 de março de 2027"
+        }
+      ],
+      "classificacao": "multiplos_prazos_revisao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_18716d9e": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_18716d9e",
+      "titulo": "Programa de Apoio a Eventos no País (PAEP)",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2026-10-20"
+      ],
+      "evidencias": [
+        {
+          "data": "2026-10-20",
+          "trecho": "-Inscrições: de 10 de setembro a 20 de outubro de 2026, até as 17h, horário de Brasília."
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_277fb150": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_277fb150",
+      "titulo": "Projetos de Cooperação entre Instituições para Qualificação de Profissionais de Nível Superior (PCI)",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_48cc8eaa": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_48cc8eaa",
+      "titulo": "Pé-de-meia Licenciaturas",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+      "verificado_em": "2026-12-18T14:45:33.747247-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2026-12-18"
+      ],
+      "evidencias": [
+        {
+          "data": "2026-12-18",
+          "trecho": "Cadastramento de currículo e pré-inscrição dos candidatos na Plataforma Freire Fluxo contínuo de 14/12/2026 a 18/12/2026 - fluxo contínuo"
+        }
+      ],
+      "classificacao": "prazo_hoje_horario_nao_confirmado",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
     }
   },
-  "catalogo_sha256": "0de558f9afe49971790a59979f0508b26c9bf07768879861190e5032a9f79794"
+  "catalogo_sha256": "77ccd35ac7e9c37e4ee186d25d3d866147913444958c3ef94c897fd4428808a8"
 }

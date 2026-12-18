@@ -1,32 +1,46 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-16T03:00:09.737183-03:00",
+  "gerado_em": "2026-12-18T14:45:33.747247-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
-  "catalogo_total": 239,
-  "sem_prazo": 207,
-  "elegiveis_para_visita": 187,
-  "visitados_elegiveis": 186,
+  "catalogo_total": 267,
+  "sem_prazo": 222,
+  "elegiveis_para_visita": 204,
+  "visitados_elegiveis": 203,
   "pendentes_de_visita_elegiveis": 1,
   "ids_pendentes_visita": [
     "fundacao_de_amparo_a_ciencia_e_tecnologi_d96f3a3d"
   ],
   "excluidos_da_visita_por_filtro_editorial": {
-    "bloqueio_editorial_a_conferir": 12,
+    "bloqueio_editorial_a_conferir": 10,
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
-  "novos_links_visitados_nesta_execucao": 1,
+  "novos_links_visitados_nesta_execucao": 18,
   "ids_primeira_visita": [
-    "conselho_nacional_das_fundacoes_estaduai_85217882"
+    "conselho_nacional_das_fundacoes_estaduai_4e2ed688",
+    "coordenacao_de_aperfeicoamento_de_pessoa_019fb9e3",
+    "coordenacao_de_aperfeicoamento_de_pessoa_18716d9e",
+    "coordenacao_de_aperfeicoamento_de_pessoa_277fb150",
+    "coordenacao_de_aperfeicoamento_de_pessoa_48cc8eaa",
+    "coordenacao_de_aperfeicoamento_de_pessoa_5f44c97f",
+    "coordenacao_de_aperfeicoamento_de_pessoa_6294797f",
+    "coordenacao_de_aperfeicoamento_de_pessoa_6fedff5c",
+    "coordenacao_de_aperfeicoamento_de_pessoa_787005a0",
+    "coordenacao_de_aperfeicoamento_de_pessoa_7eeb3dd0",
+    "coordenacao_de_aperfeicoamento_de_pessoa_8b1fa085",
+    "coordenacao_de_aperfeicoamento_de_pessoa_90383b61",
+    "coordenacao_de_aperfeicoamento_de_pessoa_caeabc1a",
+    "coordenacao_de_aperfeicoamento_de_pessoa_d6835373",
+    "coordenacao_de_aperfeicoamento_de_pessoa_d6839c22",
+    "coordenacao_de_aperfeicoamento_de_pessoa_d70a311c",
+    "coordenacao_de_aperfeicoamento_de_pessoa_e4c68574",
+    "coordenacao_de_aperfeicoamento_de_pessoa_ef8c73e4"
   ],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 2,
-  "ids_acesso_recuperado": [
-    "instituto_de_pesquisa_economica_aplicada_bb740343",
-    "instituto_de_pesquisa_economica_aplicada_bf166fec"
-  ],
-  "erros_de_acesso_ou_formato_atuais": 76,
-  "fontes_sem_prazo_extraivel_atuais": 57,
+  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
+  "ids_acesso_recuperado": [],
+  "erros_de_acesso_ou_formato_atuais": 77,
+  "fontes_sem_prazo_extraivel_atuais": 63,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -42,11 +56,14 @@
       "visitados": 2
     },
     "CAPES": {
-      "elegiveis_para_visita": 4,
-      "excluidos_da_auditoria": 3,
-      "sem_prazo": 7,
-      "sem_prazo_extraivel": 4,
-      "visitados": 4
+      "elegiveis_para_visita": 21,
+      "excluidos_da_auditoria": 1,
+      "outra_classificacao": 3,
+      "prazo_encerrado": 8,
+      "primeira_visita_nesta_execucao": 17,
+      "sem_prazo": 22,
+      "sem_prazo_extraivel": 10,
+      "visitados": 21
     },
     "CONFAP": {
       "elegiveis_para_visita": 23,
@@ -154,7 +171,6 @@
       "visitados": 2
     },
     "IPEA": {
-      "acesso_recuperado_na_execucao": 2,
       "elegiveis_para_visita": 23,
       "falha_de_acesso_ou_formato": 2,
       "prazo_encerrado": 18,
@@ -164,7 +180,7 @@
     },
     "SERRAPILHEIRA": {
       "elegiveis_para_visita": 15,
-      "outra_classificacao": 1,
+      "falha_de_acesso_ou_formato": 1,
       "prazo_encerrado": 10,
       "sem_prazo": 15,
       "sem_prazo_extraivel": 4,
@@ -172,5 +188,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "0de558f9afe49971790a59979f0508b26c9bf07768879861190e5032a9f79794"
+  "catalogo_sha256": "77ccd35ac7e9c37e4ee186d25d3d866147913444958c3ef94c897fd4428808a8"
 }

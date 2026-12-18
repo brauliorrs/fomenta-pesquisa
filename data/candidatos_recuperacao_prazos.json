@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "gerado_em": "2026-12-16T03:00:09.737183-03:00",
+  "gerado_em": "2026-12-18T14:45:33.747247-03:00",
   "sumario": {
     "candidatos_para_validacao": 1,
     "rejeitados_por_ambiguidade": {},
     "publicacoes_autorizadas": 0
   },
   "registros": {
-    "conselho_nacional_das_fundacoes_estaduai_85217882": {
-      "id": "conselho_nacional_das_fundacoes_estaduai_85217882",
+    "conselho_nacional_das_fundacoes_estaduai_4e2ed688": {
+      "id": "conselho_nacional_das_fundacoes_estaduai_4e2ed688",
       "fonte": "CONFAP",
-      "titulo": "CONFAP lança chamada de apoio complementar à MSCA Intercâmbio de Pessoal 2027, da União Europeia",
+      "titulo": "CONFAP lança chamada de apoio complementar à MSCA (Intercâmbio de Pessoal) 2027, da União Europeia",
       "link_catalogado": "https://news.confap.org.br/confap-lanca-chamada-de-apoio-complementar-a-msca-intercambio-de-pessoal-2027-da-uniao-europeia/",
       "documento_consultado": "https://news.confap.org.br/confap-lanca-chamada-de-apoio-complementar-a-msca-intercambio-de-pessoal-2027-da-uniao-europeia/",
       "prazo_candidato": "2027-04-13",
       "fase_inferida_a_conferir": "submissao_proposta",
       "trecho_documental": "Prazo para submissão de propostas: 13 de abril de 2027.",
-      "ultima_verificacao": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao": "2026-12-18T14:45:33.747247-03:00",
       "decisao": "AGUARDANDO_CONFIRMACAO_EDITORIAL",
       "pendencias": [
         "comprovar_edital_e_fase",
@@ -29,5 +29,5 @@
     }
   },
   "observacao": "Candidato não é prazo oficial confirmado. Apenas o ledger documental aprovado é reconciliado sob HOLD.",
-  "catalogo_sha256": "0de558f9afe49971790a59979f0508b26c9bf07768879861190e5032a9f79794"
+  "catalogo_sha256": "77ccd35ac7e9c37e4ee186d25d3d866147913444958c3ef94c897fd4428808a8"
 }
