@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T16:28:59.749962-03:00",
+  "generated_at": "2026-12-19T15:59:50.685913-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
   "total_elegiveis_automaticamente": 2,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-18T17:01:49.668083-03:00",
+    "gerado_em": "2026-12-19T16:29:46.327412-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
     "publicacoes_feed_hoje": 0,
@@ -18,13 +18,13 @@
     "previsoes": [
       {
         "id": "fundacao_de_amparo_a_pesquisa_do_estado__fb4efa9f",
-        "data_prevista": "2026-12-18",
+        "data_prevista": "2026-12-19",
         "prazo": "2027-01-29",
         "horario_publicacao_confirmado": false
       },
       {
         "id": "fundacao_de_amparo_a_pesquisa_do_estado__fe0a452e",
-        "data_prevista": "2026-12-18",
+        "data_prevista": "2026-12-19",
         "prazo": "2027-04-30",
         "horario_publicacao_confirmado": false
       }
@@ -33,13 +33,13 @@
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
   },
-  "total_registros_catalogo_distintos": 262,
-  "total_bloqueados_ou_sem_prazo": 230,
-  "total_encerrados_monitorados": 7,
+  "total_registros_catalogo_distintos": 261,
+  "total_bloqueados_ou_sem_prazo": 231,
+  "total_encerrados_monitorados": 5,
   "tipo_fila": "fila_1_ineditos",
   "total_prontos": 2,
   "total_ineditos": 2,
-  "total_ja_publicados": 30,
+  "total_ja_publicados": 28,
   "itens": [
     {
       "posicao_fila": 1,
@@ -48,14 +48,14 @@
       "fonte": "FAPESP",
       "orgao": "Fundação de Amparo à Pesquisa do Estado de Sao Paulo",
       "prazo": "2027-01-29",
-      "status": "novo",
+      "status": "atualizado",
       "score_editorial": 90,
       "ultima_postagem": null,
       "quantidade_postagens": 0,
       "instagram_feed_publicado": false,
       "validacao_inscricoes": "triagem_automatica_sem_homologacao_do_prazo_oficial",
       "repostagem_bloqueada": false,
-      "urgencia_dias": 42,
+      "urgencia_dias": 41,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18570",
@@ -74,14 +74,14 @@
       "fonte": "FAPESP",
       "orgao": "Fundação de Amparo à Pesquisa do Estado de Sao Paulo",
       "prazo": "2027-04-30",
-      "status": "novo",
+      "status": "atualizado",
       "score_editorial": 90,
       "ultima_postagem": null,
       "quantidade_postagens": 0,
       "instagram_feed_publicado": false,
       "validacao_inscricoes": "triagem_automatica_sem_homologacao_do_prazo_oficial",
       "repostagem_bloqueada": false,
-      "urgencia_dias": 133,
+      "urgencia_dias": 132,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18565",
