@@ -779,5 +779,72 @@ class EvidenceTests(unittest.TestCase):
         self.assertFalse(opportunity_gate(payload[0])[0])
 
 
+
+    def test_fapern_diretorio_oficial_seleciona_documento_e_nao_anexo(self):
+        from src.sources.fapern import FAPERNSource
+        from src.models import SourceConfig
+        from urllib.parse import quote, urlencode
+        cfg = SourceConfig(nome='FAPERN', sigla='FAPERN', uf='RN',
+                           site_oficial='https://www.fapern.rn.gov.br',
+                           pagina_editais='https://www.fapern.rn.gov.br/',
+                           tipo_coleta='api')
+        source = FAPERNSource(cfg)
+        root = 'https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/'
+        folder_name = 'Edital 21-2026 - META 4 RN + COORDENAÇÃO'
+        folder = root + quote(folder_name) + '/'
+        markup = f'<a href="{folder}">Edital 21-2026 - META 4...</a><a href="https://evil.org/documentos/Editais/Editais%202026/Edital%2099-2026/">Edital</a>'
+        self.assertEqual(source._notice_folders(markup,root,2026),[(folder_name,folder)])
+        def pdf(name, parent=folder_name):
+            return cfg.site_oficial+'/wp-json/nextcloud/v1/download?'+urlencode(
+                {'filePath':'FAPERN-GOVRN/Editais/Editais 2026/'+parent+'/'+name})
+        document = pdf('Edital de Abertura.pdf')
+        html = f'<a href="{document}">Edital de Abertura</a><a href="{pdf("Anexo I.pdf")}">Anexo I</a><a href="{pdf("Edital de Abertura.pdf","Edital 99-2026")}">Outro</a>'
+        self.assertEqual(source._folder_documents(html,folder),(document,False))
+        html += f'<a href="{pdf("Retificação.pdf")}">Retificação</a>'
+        self.assertEqual(source._folder_documents(html,folder),(document,True))
+        response = SimpleNamespace(text=html,url=folder)
+        with patch.object(source,'request',return_value=response), patch.object(
+                DeadlineAuditService,'_fetch_text',return_value=(
+                    'Edital de convocação, para prorrogação de 08 planos de trabalho.\nPeríodo de Inscrições 05 a 09/12/2026',
+                    document,'')):
+            self.assertIsNone(source._read_notice_folder(folder_name,folder))
+        with patch.object(source,'request',return_value=response), patch.object(
+                DeadlineAuditService,'_fetch_text',return_value=(
+                    'Chamada pública para novos pesquisadores.\nPeríodo de Inscrições 05 a 09/12/2026',
+                    document,'')):
+            row=source._read_notice_folder(folder_name,folder)
+            self.assertIsNone(row['data_expiracao'])
+            self.assertTrue(row['bloqueio_recuperacao_prazo'])
+        response.text = html.split(f'<a href="{pdf("Retificação.pdf")}">')[0]
+        with patch.object(source,'request',return_value=response), patch.object(
+                DeadlineAuditService,'_fetch_text',return_value=(
+                    'Chamada pública para novos pesquisadores.\nPeríodo de Inscrições 05 a 09/12/2026\nResultado final 20/12/2026',
+                    document,'')):
+            row=source._read_notice_folder(folder_name,folder)
+            self.assertEqual(row['data_expiracao'],'2026-12-09')
+            self.assertTrue(row['bloqueio_recuperacao_prazo'])
+            service=ScraperService(logging.getLogger('fapern'),NormalizeService(),RenderService())
+            with patch.object(service,'_request') as fetch:
+                self.assertEqual(service._enrich_item(row,'2026-12-02T12:00:00-03:00')['data_expiracao'],'2026-12-09')
+                fetch.assert_not_called()
+            self.assertTrue(service._to_edital(row,'2026-12-02T12:00:00-03:00').bloqueio_recuperacao_prazo)
+
+    def test_fapern_feed_nao_transforma_noticia_em_edital(self):
+        from src.sources.fapern import FAPERNSource
+        from src.models import SourceConfig
+        cfg=SourceConfig(nome='FAPERN',sigla='FAPERN',uf='RN',site_oficial='https://www.fapern.rn.gov.br',
+                         pagina_editais='https://www.fapern.rn.gov.br/',tipo_coleta='api')
+        source=FAPERNSource(cfg)
+        entry={'title':{'rendered':'Fapern celebra 23 anos de contribuição à ciência'},
+               'link':cfg.site_oficial+'/materia/teste','date':'2026-11-20T12:00:00',
+               'acf':{'resumo':'Projeto apoiado pelo edital','materia':'Bolsas anteriores'}}
+        self.assertIsNone(source._build_item(entry))
+        entry['title']['rendered']='Fapern abre inscrições para edital de pesquisa'
+        entry['acf']['materia']='Inscrições até 14/12/2026'
+        row=source._build_item(entry)
+        self.assertEqual(row['data_expiracao'],'2026-12-14')
+        self.assertIsNone(row['data_abertura'])
+
+
 if __name__ == '__main__':
     unittest.main()
