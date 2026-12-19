@@ -779,5 +779,65 @@ class EvidenceTests(unittest.TestCase):
         self.assertFalse(opportunity_gate(payload[0])[0])
 
 
+
+    def test_fapdf_periodos_de_submissao_nao_sao_meses_de_evento(self):
+        from src.sources.fapdf import FAPDFSource
+        from src.models import SourceConfig
+        cfg = SourceConfig(nome='FAPDF',sigla='FAPDF',uf='DF',
+                           site_oficial='https://www.fap.df.gov.br',
+                           pagina_editais='https://www.fap.df.gov.br/editais-fapdf-20261',
+                           tipo_coleta='html')
+        source = FAPDFSource(cfg)
+        text = ('PERÍODOS DE SUBMISSÕES:\nABRIL e MAIO/2026 - 02 a 06/02/2026\n'
+                'DEZEMBRO 2026, JANEIRO/2027 - 10 a 14/08/2026\n'
+                'FEVEREIRO e MARÇO/2027 - 14/09/2026 a 18/09/2026\n'
+                'RESULTADOS:\nResultado final 14/10/2026\n'
+                '01/11/2026 a 31/12/2026')
+        self.assertEqual(source._extract_submission_period(text),('2026-09-14','2026-09-18'))
+        self.assertEqual(source._extract_submission_period(
+            'Período de Inscriçoes: 03/07/2026 a 10/07/2026'),('2026-07-03','2026-07-10'))
+        self.assertEqual(source._extract_submission_period(
+            'PERÍODOS DE SUBMISSÕES:\nEventos NOVEMBRO/DEZEMBRO - De 06/04/2026 a 20/04/2026'),
+            ('2026-04-06','2026-04-20'))
+        self.assertEqual(source._extract_submission_period('Resultado publicado em 10/02/2027'),(None,None))
+
+    def test_fapdf_profix_terceira_retificacao_sem_prazo_de_resultado(self):
+        from src.sources.fapdf import FAPDFSource
+        from src.models import SourceConfig
+        cfg = SourceConfig(nome='FAPDF',sigla='FAPDF',uf='DF',
+                           site_oficial='https://www.fap.df.gov.br',
+                           pagina_editais='https://www.fap.df.gov.br/editais-fapdf-20261',
+                           tipo_coleta='html')
+        source=FAPDFSource(cfg)
+        title='CHAMADA CNPq/CAPES/FAPDF Nº 13/2026 - PROFIX'
+        html=f'<button class="panel-header">{title}</button><div class="panel-body"><p><a href="/documents/d/fap/original-pdf">{title}</a></p>'
+        for n in (1,2,3):
+            html+=f'<p><a href="/documents/d/fap/ret-{n}-pdf">{n}ª Retificação da Chamada</a></p>'
+        html+='<p><a href="/documents/d/fap/result-pdf">4ª Retificação do Resultado Final</a></p><p>Período de Submissão: 02/09/2026 a 27/10/2026</p></div>'
+        html+='<button class="panel-header">EDITAL DE CHAMAMENTO PÚBLICO DE SERVIDORES Nº 01/2026</button><div><a href="/documents/d/fap/servidores">Edital 01/2026</a></div>'
+        rows=source.parse(html)
+        self.assertEqual(len(rows),1)
+        row=rows[0]
+        self.assertIsNone(row['data_expiracao'])
+        self.assertTrue(row['fapdf_documento_prazo'].endswith('/ret-3-pdf'))
+        service=ScraperService(logging.getLogger('fapdf'),NormalizeService(),RenderService())
+        with patch.object(DeadlineAuditService,'_fetch_text',return_value=(
+            'Data limite para submissão das propostas 23/11/2026\nDivulgação do Resultado final 27/01/2027\nFim do prazo de indicação de pesquisadores bolsistas 10/02/2027',
+            row['fapdf_documento_prazo'],'')):
+            result=service._enrich_item(row,'2026-12-02T12:00:00-03:00')
+        self.assertEqual(result['data_expiracao'],'2026-11-23')
+        self.assertTrue(service._to_edital(result,'2026-12-02T12:00:00-03:00').bloqueio_recuperacao_prazo)
+
+    def test_fapdf_retificacao_inacessivel_nao_reutiliza_data_antiga(self):
+        service=ScraperService(logging.getLogger('fapdf'),NormalizeService(),RenderService())
+        item={'fonte':'FAPDF','link':'https://www.fap.df.gov.br/documents/original.pdf',
+              'data_expiracao':None,'fapdf_retificacao_pendente':True,
+              'fapdf_documento_prazo':'https://www.fap.df.gov.br/documents/ret.pdf'}
+        with patch.object(DeadlineAuditService,'_fetch_text',return_value=('',item['fapdf_documento_prazo'],'timeout_http')) as fetch:
+            result=service._enrich_item(item,'2026-12-02T12:00:00-03:00')
+        self.assertIsNone(result['data_expiracao'])
+        fetch.assert_called_once_with(item['fapdf_documento_prazo'],follow_pdf=False)
+
+
 if __name__ == '__main__':
     unittest.main()
