@@ -1,34 +1,21 @@
 {
-  "generated_at": "2026-12-19T15:59:50.685913-03:00",
+  "generated_at": "2026-12-19T16:29:49.050618-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
-  "total_elegiveis_automaticamente": 2,
+  "total_elegiveis_automaticamente": 0,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-19T16:29:46.327412-03:00",
+    "gerado_em": "2026-12-19T16:30:34.404028-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
-    "publicacoes_feed_hoje": 0,
-    "carrossel_ja_publicado_hoje": false,
-    "capacidade_restante_hoje": 10,
-    "total_ineditos": 2,
-    "previstos_no_horizonte": 2,
+    "publicacoes_feed_hoje": 2,
+    "carrossel_ja_publicado_hoje": true,
+    "capacidade_restante_hoje": 0,
+    "total_ineditos": 0,
+    "previstos_no_horizonte": 0,
     "em_risco_antes_do_vencimento": 0,
     "itens_em_risco": [],
     "fora_do_horizonte": 0,
     "ids_fora_do_horizonte": [],
-    "previsoes": [
-      {
-        "id": "fundacao_de_amparo_a_pesquisa_do_estado__fb4efa9f",
-        "data_prevista": "2026-12-19",
-        "prazo": "2027-01-29",
-        "horario_publicacao_confirmado": false
-      },
-      {
-        "id": "fundacao_de_amparo_a_pesquisa_do_estado__fe0a452e",
-        "data_prevista": "2026-12-19",
-        "prazo": "2027-04-30",
-        "horario_publicacao_confirmado": false
-      }
-    ],
+    "previsoes": [],
     "alerta_gargalo": false,
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
@@ -37,8 +24,8 @@
   "total_bloqueados_ou_sem_prazo": 231,
   "total_encerrados_monitorados": 5,
   "tipo_fila": "fila_2_ja_publicados",
-  "total_ja_publicados": 28,
-  "total_ineditos": 2,
+  "total_ja_publicados": 30,
+  "total_ineditos": 0,
   "itens": [
     {
       "posicao_fila": 1,
@@ -354,6 +341,32 @@
     },
     {
       "posicao_fila": 13,
+      "id": "fundacao_de_amparo_a_pesquisa_do_estado__fb4efa9f",
+      "titulo": "Auxílio à Inovação Regular – Iniciação Tecnológica: Bolsa FAPESP de Iniciação Tecnológica (IT)",
+      "fonte": "FAPESP",
+      "orgao": "Fundação de Amparo à Pesquisa do Estado de Sao Paulo",
+      "prazo": "2027-01-29",
+      "status": "atualizado",
+      "score_editorial": 90,
+      "ultima_postagem": "2026-12-19T16:29:49.050618-03:00",
+      "quantidade_postagens": 1,
+      "instagram_feed_publicado": true,
+      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
+      "repostagem_bloqueada": true,
+      "urgencia_dias": 41,
+      "risco_vencimento": "prazo_futuro_sem_horario",
+      "prazo_com_horario": false,
+      "link": "https://fapesp.br/18570",
+      "caption": "Oportunidade no radar: Auxílio à Inovação Regular – Iniciação Tecnológica: Bolsa FAPESP de Iniciação Tecnológica (IT)\n\nÁrea: inovação.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Pesquisadores, grupos de pesquisa e instituições cientificas\nTipo: Inovacao\nAbertura das inscrições: Não informado\nPrazo final: 29/01/2027\n\nLink oficial do edital:\nhttps://fapesp.br/18570\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Bolsapesquisa #Inovacao #Empreendedorismo",
+      "card_header": "EDITAL FAPESP",
+      "card_title": "Auxílio à Inovação Regular – Iniciação Tecnológica: Bolsa FAPESP de Iniciação",
+      "card_deadline": "PRAZO: 29/01",
+      "card_summary": "Área: inovação.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    },
+    {
+      "posicao_fila": 14,
       "id": "conselho_nacional_das_fundacoes_estaduai_2ec029ee",
       "titulo": "Serrapilheira lança edital com R$ 3 milhões em apoio a cinco jovens cientistas",
       "fonte": "CONFAP",
@@ -379,7 +392,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 14,
+      "posicao_fila": 15,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_3761be4a",
       "titulo": "Chamada Pública Centro de Competência Embrapii nº 02/2026 – Inteligência Artificial para Produtividade Industrial",
       "fonte": "EMBRAPII",
@@ -405,7 +418,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 15,
+      "posicao_fila": 16,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__ee23fe8c",
       "titulo": "Chamada Pesquisa e Desenvolvimento de Plataformas Digitais Baseadas em Software Livre e Protocolos Abertos",
       "fonte": "FAPESP",
@@ -431,7 +444,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 16,
+      "posicao_fila": 17,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__c286716f",
       "titulo": "SPRINT 2026",
       "fonte": "FAPESP",
@@ -457,7 +470,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 17,
+      "posicao_fila": 18,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__09bd0d35",
       "titulo": "Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação",
       "fonte": "FAPESP",
@@ -483,7 +496,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 18,
+      "posicao_fila": 19,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__89a27b18",
       "titulo": "Edital do Programa FICA-SP (Fixação e Incentivo à Carreira Acadêmica em São Paulo)",
       "fonte": "FAPESP",
@@ -509,7 +522,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 19,
+      "posicao_fila": 20,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_4e806dfe",
       "titulo": "Chamada Interna nº 03 para Projetos de Alto Impacto em Descarbonização e Circularidade nos Setores de Aço e Cimento – GIZ/IKI",
       "fonte": "EMBRAPII",
@@ -535,7 +548,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 20,
+      "posicao_fila": 21,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__aff197c3",
       "titulo": "Chamada de Propostas FAPESP e Instituto Pasteur de Montevideo 2026",
       "fonte": "FAPESP",
@@ -561,7 +574,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 21,
+      "posicao_fila": 22,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_8306f6f9",
       "titulo": "Chamada Pública Centro de Competência Embrapii nº 01/2026 – Minerais Críticos para Transição Energética",
       "fonte": "EMBRAPII",
@@ -587,7 +600,33 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 22,
+      "posicao_fila": 23,
+      "id": "fundacao_de_amparo_a_pesquisa_do_estado__fe0a452e",
+      "titulo": "Chamada de Propostas CEPID – Ciências da Saúde, Biológicas, Agronomia e Veterinária",
+      "fonte": "FAPESP",
+      "orgao": "Fundação de Amparo à Pesquisa do Estado de Sao Paulo",
+      "prazo": "2027-04-30",
+      "status": "atualizado",
+      "score_editorial": 90,
+      "ultima_postagem": "2026-12-19T16:29:49.050618-03:00",
+      "quantidade_postagens": 1,
+      "instagram_feed_publicado": true,
+      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
+      "repostagem_bloqueada": true,
+      "urgencia_dias": 132,
+      "risco_vencimento": "prazo_futuro_sem_horario",
+      "prazo_com_horario": false,
+      "link": "https://fapesp.br/18565",
+      "caption": "Oportunidade no radar: Chamada de Propostas CEPID – Ciências da Saúde, Biológicas, Agronomia e Veterinária\n\nÁreas: Ciências da Saúde, Biológicas, Agronomia e Veterinária Tipo: CEPID.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Pesquisadores, grupos de pesquisa e instituições cientificas\nTipo: Pesquisa\nAbertura das inscrições: Não informado\nPrazo final: 30/04/2027\n\nLink oficial do edital:\nhttps://fapesp.br/18565\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Chamadapublica #Pesquisadores #Instituicoesdepesquisa",
+      "card_header": "EDITAL FAPESP",
+      "card_title": "Chamada de Propostas CEPID – Ciências da Saúde, Biológicas, Agronomia e Veterinária",
+      "card_deadline": "PRAZO: 30/04",
+      "card_summary": "Áreas: Ciências da Saúde, Biológicas, Agronomia e Veterinária Tipo: CEPID.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    },
+    {
+      "posicao_fila": 24,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__0ad58335",
       "titulo": "DIRETRIZES ESPECÍFICAS DA FAPEAM - CHAMADA TRANSNACIONAL CONJUNTA TRAJETÓRIAS PARA AS FLORESTAS: CONSTRUINDO CONHECIMENTO E SOLUÇÕES PARA FLORESTAS RESILIENTES E UM FUTURO SUSTENTÁVEL DE BASE FLORESTAL - “CHAMADA FOREST 2026”",
       "fonte": "FAPEAM",
@@ -613,7 +652,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 23,
+      "posicao_fila": 25,
       "id": "fundacao_de_amparo_a_pesquisa_e_inovacao_77bc2ae8",
       "titulo": "EDITAL SUPLEMENTAR FAPESC N.º 66/2025 PROGRAMA HORIZONTE EUROPA (2026–2027)",
       "fonte": "FAPESC",
@@ -639,7 +678,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 24,
+      "posicao_fila": 26,
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_77a2b77d",
       "titulo": "10/2026 -",
       "fonte": "FACEPE",
@@ -665,7 +704,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 25,
+      "posicao_fila": 27,
       "id": "fundacao_de_amparo_a_pesquisa_e_inovacao_8e9b374d",
       "titulo": "EDITAL SUPLEMENTAR DE SUBVENÇÃO ECONÔMICA FAPESC N.º 65/2025 PROGRAMA HORIZONTE EUROPA (2026–2027)",
       "fonte": "FAPESC",
@@ -691,7 +730,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 26,
+      "posicao_fila": 28,
       "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_271e831e",
       "titulo": "Fapern lança edital para vaga remanescente com atuação em Mossoró",
       "fonte": "FAPERN",
@@ -717,7 +756,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 27,
+      "posicao_fila": 29,
       "id": "instituto_de_pesquisa_economica_aplicada_b39f146d",
       "titulo": "Processo Seletivo Simplificado PROCIN 002/2026 -",
       "fonte": "IPEA",
@@ -743,7 +782,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 28,
+      "posicao_fila": 30,
       "id": "instituto_de_pesquisa_economica_aplicada_8f2f8b18",
       "titulo": "Processo Seletivo Simplificado PROCIN 003/2026 -",
       "fonte": "IPEA",
