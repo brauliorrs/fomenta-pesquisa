@@ -1,25 +1,24 @@
 {
-  "gerado_em": "2026-12-18T14:45:33.747247-03:00",
+  "gerado_em": "2026-12-19T14:11:16.954839-03:00",
   "etapa": 2,
   "status_etapa": "EM_ANDAMENTO",
   "metodo": "inventario_todos_sem_prazo_com_diagnostico_sem_promocao_automatica",
   "sumario": {
-    "total_catalogo": 267,
-    "sem_prazo_atuais": 222,
+    "total_catalogo": 262,
+    "sem_prazo_atuais": 210,
     "linha_de_base_historica": 168,
-    "com_auditoria_de_link": 203,
-    "nao_visitados_automaticamente": 19,
+    "com_auditoria_de_link": 188,
+    "nao_visitados_automaticamente": 22,
     "status_por_categoria": {
-      "bloqueio_editorial_a_conferir": 10,
-      "datas_ambiguas": 3,
-      "falha_de_acesso_ou_formato": 77,
+      "bloqueio_editorial_a_conferir": 13,
+      "datas_ambiguas": 2,
+      "falha_de_acesso_ou_formato": 76,
       "inscricoes_encerradas_confirmadas_por_errata": 1,
       "inscricoes_encerradas_confirmadas_por_resultado_final": 1,
-      "nao_extraido_do_link": 63,
+      "nao_extraido_do_link": 59,
       "noticia_institucional_sem_inscricoes": 7,
       "pagina_agregadora_nao_e_edital": 1,
-      "prazo_de_inscricao_encerrado": 57,
-      "prazo_hoje_sem_horario": 1,
+      "prazo_de_inscricao_encerrado": 49,
       "prazo_localizado_revisao_humana": 1
     },
     "confrontos_oficiais_no_catalogo": 2,
@@ -96,42 +95,6 @@
       "publicacao_autorizada": false
     },
     {
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_019fb9e3",
-      "titulo": "Programa de Doutorado-sanduíche no Exterior (PDSE)",
-      "fonte": "CAPES",
-      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
-      "status": "datas_ambiguas",
-      "motivo": "Prazos distintos requerem reconciliacao oficial.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": "2027-03-18",
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Publico-alvo precisa de comprovacao no edital oficial.",
-        "Prazo final nao identificado.",
-        "Publico-alvo nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
-      "evidencia_extrator": [
-        {
-          "data": "2006-02-02",
-          "trecho": "Orientações para Candidatura (Vigente até MAIO DE 2010) (formato SXW, 50kb) 02/02/2006"
-        },
-        {
-          "data": "2026-11-18",
-          "trecho": "Inscrição das candidaturas no sistema da CAPES incluindo preenchimento do formulário de inscrição online e envio da documentação obrigatório De 20 de outubro a 18 de novembro de 2026 até às 17h (horário de Brasília)"
-        },
-        {
-          "data": "2027-03-18",
-          "trecho": "Análise técnica das candidaturas pela CAPES De 22 de fevereiro a 18 de março de 2027"
-        }
-      ],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_06731fa1",
       "titulo": "Estudo analisa critérios de seleção de pautas LGBTI+ no webjornalismo",
       "fonte": "CAPES",
@@ -148,57 +111,6 @@
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
-      "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_18716d9e",
-      "titulo": "Programa de Apoio a Eventos no País (PAEP)",
-      "fonte": "CAPES",
-      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
-      "status": "prazo_de_inscricao_encerrado",
-      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": "2026-10-20",
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Publico-alvo precisa de comprovacao no edital oficial.",
-        "Prazo final nao identificado.",
-        "Publico-alvo nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
-      "evidencia_extrator": [
-        {
-          "data": "2026-10-20",
-          "trecho": "-Inscrições: de 10 de setembro a 20 de outubro de 2026, até as 17h, horário de Brasília."
-        }
-      ],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_277fb150",
-      "titulo": "Projetos de Cooperação entre Instituições para Qualificação de Profissionais de Nível Superior (PCI)",
-      "fonte": "CAPES",
-      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
-      "status": "nao_extraido_do_link",
-      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": null,
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Publico-alvo precisa de comprovacao no edital oficial.",
-        "Prazo final nao identificado.",
-        "Publico-alvo nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -227,82 +139,24 @@
       "publicacao_autorizada": false
     },
     {
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_48cc8eaa",
-      "titulo": "Pé-de-meia Licenciaturas",
-      "fonte": "CAPES",
-      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
-      "status": "prazo_hoje_sem_horario",
-      "motivo": "Nao publicar sem hora de fechamento confirmada.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": "2026-12-18",
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Publico-alvo precisa de comprovacao no edital oficial.",
-        "Prazo final nao identificado.",
-        "Publico-alvo nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
-      "evidencia_extrator": [
-        {
-          "data": "2026-12-18",
-          "trecho": "Cadastramento de currículo e pré-inscrição dos candidatos na Plataforma Freire Fluxo contínuo de 14/12/2026 a 18/12/2026 - fluxo contínuo"
-        }
-      ],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_5f44c97f",
-      "titulo": "Programa OBEDUC-EI - Observatório da Educação Especial Inclusiva",
-      "fonte": "CAPES",
-      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
-      "status": "prazo_de_inscricao_encerrado",
-      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": "2026-10-13",
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Publico-alvo precisa de comprovacao no edital oficial.",
-        "Prazo final nao identificado.",
-        "Publico-alvo nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
-      "evidencia_extrator": [
-        {
-          "data": "2026-10-05",
-          "trecho": "Encerramento do período de submissão de propostas 05/10/2026"
-        },
-        {
-          "data": "2026-10-13",
-          "trecho": "Reabertura do período de submissão de propostas Da data de publicação do Edital de Alteração no Diário Oficial da União até as 17h (horário oficial de Brasília) do dia 13/10/2026"
-        }
-      ],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_6294797f",
       "titulo": "Programa Caminhos Amefricanos",
       "fonte": "CAPES",
       "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
-      "status": "prazo_de_inscricao_encerrado",
-      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Prazo recuperado: revisao editorial de fase e publico pendente.; Edital encerrado.; Publico-alvo nao identificado. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": "2026-07-13",
       "fase": null,
       "pendencias_editoriais_de_origem": [
         "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Edital encerrado.",
         "Prazo final nao identificado.",
         "Publico-alvo nao identificado."
       ],
-      "auditoria_automatica_executada": true,
+      "auditoria_automatica_executada": false,
       "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
       "evidencia_extrator": [
         {
@@ -351,86 +205,22 @@
       "titulo": "Prêmio CAPES de Tese",
       "fonte": "CAPES",
       "link_catalogado": "https://www.gov.br/capes/pt-br/assuntos/premios/premio-capes-de-tese",
-      "status": "nao_extraido_do_link",
-      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Prazo recuperado: revisao editorial de fase e publico pendente.; Edital encerrado.; Publico-alvo nao identificado. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
         "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Edital encerrado.",
         "Prazo final nao identificado.",
         "Publico-alvo nao identificado."
       ],
-      "auditoria_automatica_executada": true,
+      "auditoria_automatica_executada": false,
       "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
       "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_7eeb3dd0",
-      "titulo": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026",
-      "fonte": "CAPES",
-      "link_catalogado": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
-      "status": "prazo_de_inscricao_encerrado",
-      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": "2026-08-24",
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Publico-alvo precisa de comprovacao no edital oficial.",
-        "Resumo curto para postagem automatica.",
-        "Prazo final nao identificado.",
-        "Publico-alvo nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
-      "evidencia_extrator": [
-        {
-          "data": "2026-08-24",
-          "trecho": "A submissão deverá ser feita no período de | 24 de agosto de 2026 até as 18h do dia 18 de",
-          "contexto": "rotulo_fim_cronograma"
-        }
-      ],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_8b1fa085",
-      "titulo": "Programa CAPES/MATH-AMSUD",
-      "fonte": "CAPES",
-      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
-      "status": "prazo_de_inscricao_encerrado",
-      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": "2026-10-29",
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Publico-alvo precisa de comprovacao no edital oficial.",
-        "Prazo final nao identificado.",
-        "Publico-alvo nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
-      "evidencia_extrator": [
-        {
-          "data": "2012-06-08",
-          "trecho": "EDITAL CAPES/MATH AMSUD n° 016/2012– PERÍODO DE INSCRIÇÃO 23/04 a 08/06/2012"
-        },
-        {
-          "data": "2013-05-15",
-          "trecho": "EDITAL CAPES/MATH AMSUD n° 002/2013– PERÍODO DE INSCRIÇÃO 08/01 a 15/05/2013"
-        },
-        {
-          "data": "2014-06-17",
-          "trecho": "EDITAL CAPES/MATH AMSUD n° 027/2014 – PERÍODO DE INSCRIÇÃO 29/05 a 17/06/2014"
-        }
-      ],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
       "publicacao_autorizada": false
@@ -452,29 +242,6 @@
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-11-29T17:42:25.448810-03:00",
-      "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_90383b61",
-      "titulo": "Estudos de Ingressantes das Licenciaturas",
-      "fonte": "CAPES",
-      "link_catalogado": "https://www.gov.br/capes/pt-br/assuntos/premios/estudos-de-ingressantes-das-licenciaturas",
-      "status": "nao_extraido_do_link",
-      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": null,
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Publico-alvo precisa de comprovacao no edital oficial.",
-        "Prazo final nao identificado.",
-        "Publico-alvo nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -503,34 +270,6 @@
       "publicacao_autorizada": false
     },
     {
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_caeabc1a",
-      "titulo": "Plano Nacional de Formação de Professores da Educação Básica (Parfor)",
-      "fonte": "CAPES",
-      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
-      "status": "prazo_de_inscricao_encerrado",
-      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": "2026-11-17",
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Publico-alvo precisa de comprovacao no edital oficial.",
-        "Prazo final nao identificado.",
-        "Publico-alvo nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
-      "evidencia_extrator": [
-        {
-          "data": "2026-11-17",
-          "trecho": "Envio de propostas no SiCapes pelas IES até 17h do dia 17/11/2026 (Horário Oficial de"
-        }
-      ],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_d19e4449",
       "titulo": "CAPES e Supremo Tribunal Federal divulgam resultado de edital para pesquisas jurídicas",
       "fonte": "CAPES",
@@ -549,116 +288,6 @@
       "auditoria_automatica_executada": false,
       "ultima_verificacao_automatica": null,
       "evidencia_extrator": [],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_d6835373",
-      "titulo": "Programa Bolsas para Pesquisa CAPES/Humboldt",
-      "fonte": "CAPES",
-      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
-      "status": "prazo_de_inscricao_encerrado",
-      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": "2026-11-30",
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Publico-alvo precisa de comprovacao no edital oficial.",
-        "Prazo final nao identificado.",
-        "Publico-alvo nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
-      "evidencia_extrator": [
-        {
-          "data": "2022-05-23",
-          "trecho": "Data-limite para solicitação do candidato para cadastramento de instituição brasileira ou estrangeira, caso esta não conste no Sistema de Inscrições da CAPES: | Até às 17:00 do dia 23 de Maio de 2022 (Horário Oficial de Brasília)",
-          "contexto": "rotulo_fim_cronograma"
-        },
-        {
-          "data": "2022-05-31",
-          "trecho": "Inscrição das candidaturas, incluindo preenchimento do formulário de inscrição online e envio da documentação obrigatória: De 07 de Março de 2022 até às 17:00 do dia 31 de Maio de 2022 (Horário Oficial de Brasília)"
-        },
-        {
-          "data": "2022-11-21",
-          "trecho": "Data-limite para solicitação do candidato para cadastramento de instituição brasileira ou estrangeira, caso esta não conste no Sistema de Inscrições da CAPES: | Até às 17:00 do dia 21 de Novembro de 2022 (Horário Oficial de Brasília)",
-          "contexto": "rotulo_fim_cronograma"
-        }
-      ],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_d6839c22",
-      "titulo": "Política de Novação para Bolsistas e Ex-bolsistas no Exterior",
-      "fonte": "CAPES",
-      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
-      "status": "prazo_de_inscricao_encerrado",
-      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": "2026-07-15",
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Publico-alvo precisa de comprovacao no edital oficial.",
-        "Prazo final nao identificado.",
-        "Publico-alvo nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
-      "evidencia_extrator": [
-        {
-          "data": "2026-02-05",
-          "trecho": "https://inscricao.capes.gov.br | Até às 17h do dia 05 de fevereiro de 2026,",
-          "contexto": "rotulo_fim_cronograma"
-        },
-        {
-          "data": "2026-07-15",
-          "trecho": "https://inscricao.capes.gov.br | Até às 17h do dia 15 de julho de 2026,",
-          "contexto": "rotulo_fim_cronograma"
-        }
-      ],
-      "confronto_oficial": false,
-      "revisao_editorial_concluida": false,
-      "publicacao_autorizada": false
-    },
-    {
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_d70a311c",
-      "titulo": "Programa CAPES/Cátedra Chico Mendes (Universidade de Birmingham)",
-      "fonte": "CAPES",
-      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/reino-unido/programa-capes-catedra-chico-mendes-universidade-de-birmingham",
-      "status": "datas_ambiguas",
-      "motivo": "Prazos distintos requerem reconciliacao oficial.",
-      "origem_do_diagnostico": "auditoria_automatica",
-      "fonte_de_evidencia": [],
-      "data_candidata": "2029-02-21",
-      "fase": null,
-      "pendencias_editoriais_de_origem": [
-        "Publico-alvo precisa de comprovacao no edital oficial.",
-        "Prazo final nao identificado.",
-        "Publico-alvo nao identificado."
-      ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
-      "evidencia_extrator": [
-        {
-          "data": "2026-02-19",
-          "trecho": "Prazo para envio de dúvidas sobre o processo de inscrição e acerca do | Até o dia 19 de fevereiro de 2026.",
-          "contexto": "rotulo_fim_cronograma"
-        },
-        {
-          "data": "2027-02-17",
-          "trecho": "inscrição antes de solicitar o cadastramento). Até o dia 17 de fevereiro de 2027"
-        },
-        {
-          "data": "2027-02-22",
-          "trecho": "Prazo para envio de dúvidas sobre o processo de inscrição e acerca do | Até o dia 22 de fevereiro de 2027.",
-          "contexto": "rotulo_fim_cronograma"
-        }
-      ],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
       "publicacao_autorizada": false
@@ -690,18 +319,20 @@
       "titulo": "Programa de Desenvolvimento Acadêmico Indígena (PDAI)",
       "fonte": "CAPES",
       "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
-      "status": "nao_extraido_do_link",
-      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Prazo recuperado: revisao editorial de fase e publico pendente.; Edital encerrado.; Publico-alvo nao identificado. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
         "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Edital encerrado.",
         "Prazo final nao identificado.",
         "Publico-alvo nao identificado."
       ],
-      "auditoria_automatica_executada": true,
+      "auditoria_automatica_executada": false,
       "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
@@ -765,7 +396,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [
         {
           "data": "2026-12-21",
@@ -903,7 +534,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -968,7 +599,7 @@
       "fonte": "CONFAP",
       "link_catalogado": "https://drive.rn.gov.br/index.php/s/dYdrcTiSC5kxFbt",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: falha_conexao_http.",
+      "motivo": "Coleta nao concluiu: timeout_http.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -977,7 +608,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1020,7 +651,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-10T00:19:47.816232-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1614,7 +1245,7 @@
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/05/Edital_FACEPE_09_2026_PBPP_Int_2026___Resultado_da_Etapa_I__enquadramento_.pdf",
       "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
+      "motivo": "Coleta nao concluiu: falha_http_403.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
@@ -1623,7 +1254,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2046,7 +1677,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T09:31:05.264285-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [
         {
           "data": "2025-03-21",
@@ -2459,7 +2090,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2480,7 +2111,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2501,7 +2132,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2522,7 +2153,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2543,7 +2174,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2564,7 +2195,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2670,7 +2301,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2692,7 +2323,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2736,7 +2367,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2758,7 +2389,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2780,7 +2411,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2802,7 +2433,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2824,7 +2455,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2868,7 +2499,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2890,7 +2521,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2912,7 +2543,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2979,7 +2610,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3001,7 +2632,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-11-27T09:35:50.699219-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3023,7 +2654,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3045,7 +2676,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3067,7 +2698,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3089,7 +2720,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3111,7 +2742,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3178,7 +2809,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3200,7 +2831,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3223,7 +2854,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3245,7 +2876,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3334,7 +2965,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3380,7 +3011,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3424,7 +3055,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3446,7 +3077,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3468,7 +3099,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3490,7 +3121,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3814,7 +3445,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3881,7 +3512,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3903,7 +3534,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-16T03:00:09.737183-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3925,7 +3556,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3991,7 +3622,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -4014,7 +3645,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -4036,7 +3667,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -4103,7 +3734,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -4892,19 +4523,28 @@
       "titulo": "10ª chamada pública de apoio à ciência",
       "fonte": "SERRAPILHEIRA",
       "link_catalogado": "https://serrapilheira.org/ano/chamada-publica-no-10-2026-ciencia/",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: timeout_http.",
+      "status": "datas_ambiguas",
+      "motivo": "Prazos distintos requerem reconciliacao oficial.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
-      "data_candidata": null,
+      "data_candidata": "2027-04-16",
       "fase": null,
       "pendencias_editoriais_de_origem": [
         "Prazo final nao identificado.",
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
-      "evidencia_extrator": [],
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2027-02-15",
+          "trecho": "Inscrições de 10 de dezembro de 2026 a 15 de fevereiro de 2027"
+        },
+        {
+          "data": "2027-04-16",
+          "trecho": "Prazo de submissão das propostas completas 16 de abril de 2027 às 15h (horário de Brasília)"
+        }
+      ],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
       "publicacao_autorizada": false
@@ -5181,7 +4821,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-14T00:51:51.624475-03:00",
+      "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [
         {
           "data": "2025-02-04",
@@ -5353,5 +4993,5 @@
       "publicacao_autorizada": false
     }
   ],
-  "catalogo_sha256": "77ccd35ac7e9c37e4ee186d25d3d866147913444958c3ef94c897fd4428808a8"
+  "catalogo_sha256": "122a3b18b70414db785e63646af9965f76915587a984cbc6be799f53daa91f71"
 }
