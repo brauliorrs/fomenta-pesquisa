@@ -11,6 +11,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 import requests
 from bs4 import BeautifulSoup
 
+from src.services.state_review import folder_digest
 from src.services.deadline_evidence import extract_registration_deadlines
 
 from src.sources.base_source import BaseSource, SourceParseError
@@ -87,7 +88,8 @@ class FAPERNSource(BaseSource):
                             uf=self.config.uf, categoria=self._infer_categoria(title, ''),
                             link=link, resumo=title + (f' — documento de fase posterior: {final}' if final else ''),
                             publico_alvo='Público-alvo não confirmado no edital oficial',
-                            data_abertura=None, data_expiracao=None, status="pendente_revalidacao", bloqueio_recuperacao_prazo=True), None
+                            data_abertura=None, data_expiracao=None, status="pendente_revalidacao", bloqueio_recuperacao_prazo=True,
+                            _state_listing_sha=folder_digest(soup, response.url)), None
             except (requests.RequestException, SourceParseError) as exc:
                 return None, f'FAPERN: {link}: {exc}'
         with ThreadPoolExecutor(max_workers=6) as pool:

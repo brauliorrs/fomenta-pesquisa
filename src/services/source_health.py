@@ -4,7 +4,7 @@ from __future__ import annotations
 from typing import Any
 
 HEALTHY = {'operacional', 'sem_oportunidades'}
-PRIORITY = {'CAPES', 'CNPQ'}
+PRIORITY = {'CAPES', 'CNPQ', 'FACEPE', 'FAPERN', 'FAPESQ'}
 
 
 def update_health(previous: dict, observations: dict[str, dict], now: str,

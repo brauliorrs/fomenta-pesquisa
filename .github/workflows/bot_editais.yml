@@ -70,7 +70,9 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_federal_sources.py'
 
       - name: Validate documented editorial releases
-        run: python -m unittest discover -s tests -p 'test_editorial_release.py'
+        run: |
+          python -m unittest discover -s tests -p 'test_editorial_release.py'
+          python -m unittest discover -s tests -p 'test_state_review.py'
 
       - name: Validate published editorial holds
         run: python -m unittest discover -s tests -p 'test_published_editorial_guard.py'
