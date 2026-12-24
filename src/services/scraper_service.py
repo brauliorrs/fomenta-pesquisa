@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 import io
 import logging
@@ -266,6 +266,9 @@ class ScraperService:
             return item
 
         source = self.normalize_service.clean_text(item.get('fonte')).upper()
+        if source in {'FACEPE', 'FAPERN'} and item.get('bloqueio_recuperacao_prazo'):
+            # O diretório comprova existência, não inscrição ou elegibilidade.
+            return item
         response = self._request(link)
         if source == 'CAPES':
             decision = review(link, response, self._request, self._parse_collected_at(collected_at), self._capes_rules)
@@ -733,7 +736,7 @@ class ScraperService:
             'data_abertura': self.normalize_service.normalize_date(item.get('data_abertura')),
             'data_expiracao': self.normalize_service.normalize_date(item.get('data_expiracao')),
             'data_ultima_coleta': collected_at,
-            'status': 'novo',
+            'status': 'pendente_revalidacao' if item.get('status') == 'pendente_revalidacao' else 'novo',
             'pronto_para_postagem': False,
             'motivo_bloqueio_postagem': '',
             'instagram_feed_publicado': False,

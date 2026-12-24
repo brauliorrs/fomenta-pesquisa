@@ -7,6 +7,7 @@ from src.config import settings
 from src.models import Edital, PublicationResult
 from src.services.history_service import prune_history_rows
 from src.services.instagram_service import InstagramService
+from src.services.editorial_release import apply_releases, read_releases
 from src.services.opportunity_guard import opportunity_gate
 from src.services.published_editorial_guard import published_repost_block_reason
 from src.services.publication_queue_service import PublicationQueueService, published_feed_ids
@@ -371,6 +372,7 @@ def main() -> None:
     for edital in editais:
         if str(edital.get('id') or '') in prior_feed_ids:
             edital['instagram_feed_publicado'] = True
+    logger.info("Revalidação editorial antes da postagem: %s", apply_releases(editais, read_releases(), now, recheck_only=True))
     positions = queue_positions(storage)
     publish_targets = normalized_targets(settings.instagram_publish_target, settings.instagram_publish_stories)
     repost_targets = normalized_targets(settings.instagram_repost_target, settings.instagram_publish_stories)

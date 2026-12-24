@@ -7,6 +7,7 @@ from zoneinfo import ZoneInfo
 from typing import Any
 
 from src.config import settings
+from src.services.editorial_release import read_releases
 from src.services.opportunity_guard import opportunity_gate, _parse
 from src.services.published_editorial_guard import published_repost_block_reason
 from src.services.continuous_audit import run_continuous_audit
@@ -48,6 +49,7 @@ class PublicationQueueService:
         self.storage = storage
         self.queue_path = queue_path
         self.monitoring_path = monitoring_path or settings.fila_ja_publicados_path
+        self.editorial_releases = read_releases()
 
     def export(
         self, editais: list[dict[str, Any]], generated_at: str,
@@ -142,6 +144,13 @@ class PublicationQueueService:
                 'Auditoria continua falhou; filas exportadas: %s', type(error).__name__
             )
 
+    def _reviewed(self, item):
+        rule = self.editorial_releases.get(item.get("id"), {})
+        return (rule.get("decisao") == "APROVADO" and item.get("bloqueio_recuperacao_prazo") is False
+                and item.get("pronto_para_postagem") and item.get("link") == rule.get("link")
+                and item.get("data_expiracao") == rule.get("prazo") and item.get("resumo") == rule.get("resumo")
+                and item.get("publico_alvo") == rule.get("publico_alvo"))
+
     def _to_queue_item(
         self, item: dict[str, Any], position: int, published: bool,
         reference_now: datetime | None = None,
@@ -162,7 +171,7 @@ class PublicationQueueService:
                 'HOLD_editorial_repostagem_suspensa'
                 if published and published_repost_block_reason(item)
                 else ('monitoramento_historico_nao_autoriza_repostagem'
-                      if published else 'triagem_automatica_sem_homologacao_do_prazo_oficial')
+                      if published else ('aprovado_editorialmente_revalidar_antes_da_postagem' if self._reviewed(item) else 'triagem_automatica_sem_homologacao_do_prazo_oficial'))
             ),
             'repostagem_bloqueada': bool(
                 published and published_repost_block_reason(item)

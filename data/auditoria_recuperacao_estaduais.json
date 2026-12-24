@@ -1,0 +1,1932 @@
+{
+  "auditado_em": "2026-12-24T09:33:39.600500-03:00",
+  "escopo": "Auditoria documental dirigida; não representa coleta integral de todas as fontes.",
+  "fontes": {
+    "FACEPE": {
+      "url": "https://www2.facepe.br/editais/todos/?c=aberto",
+      "status": "cobertura_parcial",
+      "cards": 63,
+      "registros": [
+        {
+          "titulo": "40/2026 - Edital Facepe Nº 40/2026 Programa de Bolsas Pernambucanas de Produtividade: Interiorização",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_40_2026_PBPP_Interior_2027-1.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Cronograma contraditório: disponibilização do formulário 08/01/2026, antes da publicação 23/12/2026"
+        },
+        {
+          "titulo": "39/2026 - Edital Facepe nº 39/2026 Programa de Bolsas de Incentivo Acadêmico(BIA 2027)",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf",
+          "anexos": [],
+          "estado": "aprovado",
+          "motivo": "Envio institucional até 15/02/2027 23h59"
+        },
+        {
+          "titulo": "36/2026 - Edital Facepe nº36/2026 – Ciência, Tecnologia e Inovação nos Museus de Pernambuco",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/11/36_2026_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2027.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/12/ERRATA-AO-EDITAL-FACEPE-No-36-2026-Museus-2027.pdf",
+              "titulo": "Errata ao edital Nº 36/2026 – Facepe – Ciência, Tecnologia e Inovação nos Museus de Pernambuco (23 de dezembro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/12/36_2026_EDITAL_FACEPE_CT_I_nos_Museus_de_PE_2027-1.pdf",
+              "titulo": "Prorrogação Edital nº 36/2026 Ciência, Tecnologia e Inovação nos Museus de Pernambuco (18 de dezembro de 2026)"
+            }
+          ],
+          "estado": "aprovado",
+          "motivo": "Prazo retificado 27/12/2026 23h59"
+        },
+        {
+          "titulo": "35/2026 - 35/2026 – Edital Facepe nº 35/2026 Programa de Concessão Bolsas de Pós-Graduação (1º Semestre/2027)",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_35_2026_PBPG_2027.1.pdf",
+          "anexos": [],
+          "estado": "ja_publicado",
+          "motivo": "Prazo 11/01/2027; publicação no feed de 23/10/2026, sem republicação"
+        },
+        {
+          "titulo": "33/2026 - Lançamento Edital 33/2026 Pró-Startups Operação (ATUALIZADO)",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Pro-Startups-Operacao-Atualizado.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/11/Prorrogacao-Cronograma-Pro-Startups-Operacao.docx.pdf",
+              "titulo": "Prorrogação de Submissão Edital 33/2026 Pró-startups Operação com novo cronograma (23 de novembro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Pro-Startups-Operacao-Errata-1.pdf",
+              "titulo": "Errata nº 01 ao Edital Nº 33/2026 Pró-Startups Operação (22 de outubro de 2026)"
+            }
+          ],
+          "estado": "encerrado_para_novos",
+          "motivo": "Primeira inscrição em 21/12/2026; demais fases condicionadas"
+        },
+        {
+          "titulo": "32/2026 - Edital 32/2026 Desafios.Gov (ATUALIZADO)",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-DesafiosGov-Atualizado.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.19_Edital_32.2026___Desafios.GOV___Prorrogacao.pdf",
+              "titulo": "Prorrogação de submissão do Edital 32/2026 Desafios.Gov (23 de novembro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-DesafiosGov-Errata.pdf",
+              "titulo": "Errata nº 01 ao Edital nº 32/2026 Desafios.Gov (22 de outubro de 2026)"
+            }
+          ],
+          "estado": "encerrado_para_novos",
+          "motivo": "Primeira inscrição em 14/12/2026"
+        },
+        {
+          "titulo": "31/2026 - 31/2026 – Edital nº31/2026 Ciência no Governo: Programa Cientista Arretado (ATUALIZADO)",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Cientista-Arretado-Atualizado.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.09.30-Cientista-Arretado.pdf",
+              "titulo": "Edital nº31/2026 Ciência no Governo: Programa Cientista Arretado (1 de outubro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.19_Adendo_01___2__Prorrogacao.pdf",
+              "titulo": "Prorrogação de submissão do Edital nº 31/2026-Facepe – Programa Cientista Arretado (Adendo nº 01 da 22ª Rodada- Monitoramento Geotécnico e Hidrometeorológico (23 de novembro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.03-Adendo-01-Prorrogacao.pdf",
+              "titulo": "Prorrogação de submissões do Edital nº 31/2026 Programa Cientista Arretado- 22ª Rodada de submissões (Monitoramento Geotécnico e hidrometeorológico) (3 de novembro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Cientista-Arretado-Errata.pdf",
+              "titulo": "Errata nº 01 ao Edital nº 31/2026 Ciência no Governo: Programa Cientista Arretado (22 de outubro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.09.30-Cientista-Arretado-Adendo-01-Monitoramento-Geotecnico-e-Hidrometeorologico.pdf",
+              "titulo": "Adendo nº01 da 22ª Rodada do Programa Cientista Arretado (Monitoramento Geotécnico e Hidrometeorológico) SEPDEC/SDS-PE (1 de outubro de 2026)"
+            }
+          ],
+          "estado": "encerrado_para_novos",
+          "motivo": "Primeira inscrição em 14/12/2026; demais fases condicionadas"
+        },
+        {
+          "titulo": "30/2026 - Lançamento Edital nº 30/2026 Programa de Desenvolvimento da Pós-Graduação – Redes Nordeste (PDPG Redes)",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/09/Edital_30_2026_Redes__CAPES-1.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_30-2026-PDPG-Redes-CAPES-ADENDO_01-1.pdf",
+              "titulo": "Adendo n.° 01/2026 ao Edital nº 30/2026 – Programa de Desenvolvimento da Pós-Graduação (PDPG) Redes (1 de outubro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/09/Errata_01_EditalPDPG.pdf",
+              "titulo": "Errata nº 01/2026 ao Edital nº30/2026 Programa de Desenvolvimento da Pós-Graduação (PDPG) Redes (24 de setembro de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "28/2026 - Lançamento Edital nº28/2026 – Facepe APQ – Universal (Auxílio a Projetos de Pesquisa)",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/08/Edital_FACEPE___28_2026___APQ_Universal_Final__2_.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/09/ATENCAO-Prorrogacao-do-prazo-de-submissao-APQ-Universal.pdf",
+              "titulo": "Novo prazo de submissão do Edital nº 28/2026 – APQ Universal (15 de setembro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/09/Errata-Edital-APQ-Universal-2026-1-1.pdf",
+              "titulo": "Errata 02/2026 ao Edital Facepe nº 28/2026 – APQ Universal (9 de setembro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/08/ERRATA_AO_EDITAL_FACEPE_N__28_2026_Versao_final.pdf",
+              "titulo": "Errata do Edital 28/2026 – APQ-Universal (28 de agosto de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "27/2026 - Lançamento do Edital nº27/2026 Facepe Estudos Étnico-Raciais Solano Trindade",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.27-Solano-Trindade.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/09/2026.09.21-Solano-Trindade-Atualizado.pdf",
+              "titulo": "Prorrogação de submissão Edital nº 27/2026-Facepe Estudos Étnicos-Raciais Solano Trindade (21 de setembro de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "26/2026 - Lançamento Edital nº 26/2026-Facepe Global.PE: Portugal",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.24-Global-PE-Portugal.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "25/2026 - Lançamento do Edital nº 25/2026-Facepe Projetos Orientados a Missões: Pesquisas em Planejamento",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.15-POM-SEPLAG-3.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.05_Edital_25.2026_Missoes.SEPLAG___Prorrogacao-1.pdf",
+              "titulo": "Prorrogação para submissões do Edital nº 25/2026-Facepe Projetos Orientados a Missões: Pesquisas em Planejamento (6 de novembro de 2026)"
+            }
+          ],
+          "estado": "encerrado_para_novos",
+          "motivo": "Primeira inscrição em 30/11/2026; etapas posteriores condicionadas"
+        },
+        {
+          "titulo": "23/2026 - Lançamento Edital Inovação Aberta para Desafios Digitais (nº 23/2026)",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/07/2026.07.01-Desafios-Digitais-1.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.07-Desafios-Digitais-Ajustado-1.pdf",
+              "titulo": "Edital 23/2026 -Facepe Inovação Aberta para Desafios Digitais (atualizado 07.08.2026) (7 de agosto de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "22/2026 - Lançamento Edital Global.PE: Espanha (nº 22/2026) atualizado em 17.07.2026",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/07/2026.07.15-Global-PE-Espanha-Ajustado.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/07/Errata-15_07_2026.pdf",
+              "titulo": "Errata: Ajustes sobre o Edital Facepe nº 22/2026 – Global.PE: Espanha (17 de julho de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "20/2026 - Edital 20/2026 – Lançamento Edital Programa de Apoio à Fixação de Doutores no Brasil – Conhecimento Brasil (Profix-CB)",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/06/PROFIX_20_2026.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "19/2026 - Lançamento Edital de Apoio aos Espaços de Criatividade, Inovação e Aprendizagem  Espaços CRIA – nº 19/2026",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/06/2026.06.07-Espacos-CRIA-1.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/06/2026.06.19-Espacos-CRIA-Anexo-I-Atualizado.pdf",
+              "titulo": "Relação de Escolas Elegíveis (atualização) (19 de junho de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "18/2026 - Lançamento Edital Facepe nº 18/2026 – Apoio à Popularização da Ciência na Semana Nacional de Ciência e Tecnologia",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/06/Edital_FACEPE_SNCT-2026.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "17/2026 - Lançamento Edital nº 17/2026 Compet Médio-Tec: Habilidades de Futuro para o Ensino Médio e Técnico",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.05.27-Compet-Medio.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "16/2026 - Edital 16/2026 – Mães Cientistas de Pernambuco",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/05/Edital-FACEPE-16-2026-APQ-Maes-Cientistas-Pernambucanas_FINAL.docx-1.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/08/Edital_FACEPE_16-2026-APQ-Maes-Cientistas-Pernambucanas-PRORROGACAO-1.pdf",
+              "titulo": "Prorrogação Edital nº 16/2026 – APQ Mães Cientistas Pernambucanas (31 de agosto de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/06/Errata_Edital_Maes.pdf",
+              "titulo": "ERRATA Nº 01/2026 AO EDITAL FACEPE Nº 16/2026 – Mães Cientistas de Pernambuco (19 de junho de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "15/2026 - Lançamento Edital Facepe/Fapesp Tecnologias Quânticas e Transição Energética (nº 15/2026)",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/07/Edital-15-2026-FACEPE-FAPESP-Final-1.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "14/2026 - Lançamento Edital 14/2026 – Compet Superior",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.04.28-Compet-Superior.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/08/Resultado-Preliminar-do-Edital-FACEPE-n°-14_2026-–-COMPET-SUPERIOR.pdf",
+              "titulo": "Resultado Preliminar do Edital 14/2026 – COMPET SUPERIOR (18 de agosto de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/07/Prorrogacao-de-submissao-do-Edital-14.2026-COMPET-Superior-1.pdf",
+              "titulo": "Prorrogação de submissão Compet Superior (Edital 14/2026) (13 de julho de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "13/2026 - Lançamento do Edital 13/2026 Programa de Bolsas de Pós-Graduação – 2026.2",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/04/Edital-13_2026_PBPG_2026.2.docx-2.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/08/Edital_FACEPE_13-2026_PBPG_2026.2-Resultado-Complementar-Convocacao-da-Lista-de-Espera-Setembro.pdf",
+              "titulo": "Lista de Espera do Edital 13/2026 (PBPG 2026.2) (25 de agosto de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "12/2026 - Lançamento Edital nº 12/2026 do Programa de Bolsas de Fixação de Pesquisadores (PBFP 2026.2)",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/03/Edital-12-2026-BFP_2026-03-30FNAL-1.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "11/2026 - Lançamento Edital Global.PE em parceria com o Consulado do Reino Unido",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/04/2026.04.06_Global_PE_UK.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/05/Global-PE-UK_Enquadramento-da-Inscricao.docx-Google-Docs-1.pdf",
+              "titulo": "Lista de projetos enquadrados no edital Global.PE 11/2026 (27 de abril de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "10/2026 - Lançamento Edital Facepe nº 10/2026 – Cátedras Franco-Brasileiras em Pernambuco",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_Catedras__FACEPE.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "09/2026 - Abertura do Edital Nº10/2026 Programa de Bolsas Pernambucanas de Produtividade: Interiorização",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_PBPP_09_2026-2.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/08/Edital-FACEPE-09-2026-PBPP-Int-Convocacao-da-Lista-de-Espera.pdf",
+              "titulo": "Resultado Complementar  Edital 09/2026 PBPP (31 de julho de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/05/Edital_FACEPE_09_2026_PBPP_Int_2026___Resultado_da_Etapa_I__enquadramento_-1.pdf",
+              "titulo": "Enquadrados no edital do Programa de Bolsas Pernambucanas de Produtividade – Interiorização (nº 09/2026) (12 de maio de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "08/2026 - Lançamento Edital nº 08/2026 Compet Mulheres",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Compet-Mulheres-31.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/05/Prorrogacao-Cronograma-_-Edital-08_2026-Compet-Mulheres.docx-CORRETO.pdf",
+              "titulo": "Prorrogação do prazo para inscrições no edital Compet Mulheres (nº 08/2026) (4 de maio de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "07/2026 - Lançamento Edital nº 07/2026 – Pró-Startups: Mulheres que Inovam",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pró-Startups-Mulheres-2.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/05/Prorrogacao-Cronograma-_-Edital-07_2026-Pro-Startups-Mulheres-que-Inovam.docx-Google-Docs.pdf",
+              "titulo": "Prorrogação do edital Mulheres que Inovam (nº 07/2026) (27 de abril de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "06/2026 - Lançamento Edital Nº 06/2026-Facepe Pernambucanas Inovadoras",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pernambucanas-Inovadoras-5.pdf",
+          "anexos": [
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/05/Enquadramento____Modelo__Resultado_Preliminar___Edital___4_-1.pdf",
+              "titulo": "Relação dos projetos enquadrados no Edital nº 06/2026 – Facepe Pernambucanas Inovadoras. (15 de maio de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "04/2026 - Edital nº 04/2026 – Conexão Pernambuco–Sichuan: Caminhos para o Futuro",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_04_2026_Conexão-PE-Sichuan-1.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/04/Resultado-Final-Edital-04-2026-Conexão-PE-Sichuan-Rodada-1-1.pdf",
+              "titulo": "Resultado final do Edital nº04/2026 – Conexão PE-Sichuan Rodada 1 (22 de abril de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/02/Rodada-1-Edital-04-2026-Conexão-PE-Sichuan.pdf",
+              "titulo": "Rodada 1: Sichuan Agricultural University (11 de fevereiro de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "03/2026 - Edital 03/2026 Jornada de Iniciação Científica da Facepe Prêmio Ricardo Ferreira ao Talento Jovem Cientista (Fluxo Contínuo)",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_FACEPE_03_2026_JornadaPIBIC_e_PRF.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "02/2026 - Edital nº 02/2026 – Prêmio  Facepe/Confap de Ciência, Tecnologia e Inovação  “Professora Niède Guidon”.",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/02/FACEPE_Premio_CONFAP_2026_02.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/02/ERRATA-EDITAL-02_2026-1.pdf",
+              "titulo": "ERRATA Edital nº 02/2026 – Prêmio  Facepe/Confap de Ciência, Tecnologia e Inovação  “Professora Niède Guidon”. (4 de fevereiro de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "01/2026 - Lançamento Edital 1 Programa Institucional de Bolsas de Iniciação Científica (Pibic) 2026 .",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/01/Edital_FACEPE_01_2026_PIBIC_2026.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/04/Edital_FACEPE_01_2026_PIBIC_2026___Resultado_da_Etapa_I__Enquadramento_.pdf",
+              "titulo": "Resultados da primeira etapa de análise de enquadramento dos processos submetidos Pibic (7 de abril de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "42/2025 - Lançamento do Edital nº 42/2025 – Compet Soluções",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/11/2025.11.28-Compet-Soluções.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/02/Enquadramento_Edital-42-2025.docx-Google-Docs.pdf",
+              "titulo": "Enquadramento do Edital nº 42/2025 – COMPET Soluções. (20 de fevereiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/Edital-42-2025-Compet-Soluções_Prorrogação-Cronograma.docx.pdf",
+              "titulo": "Prorrogação Compet Soluções (26 de janeiro de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "41/2025 - Lista de candidaturas homologadas para o processo eleitoral que definirá novos membros do Conselho Superior da Facepe (Fluxo Contínuo)",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/02/HOMOLOGAÇÃO-DAS-INSCRIÇÕES-EDITAL-41-2025-ELEIÇÃO-MCS.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/11/EDITAL_FACEPE_2025_ELEICAO_MEMBROS_CONSELHO_SUPERIOR_CEE-CBS-atualizada-1.pdf",
+              "titulo": "Edital nº 41/2025 para membros do Conselho Superior da Facepe (18 de novembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/02/Relação-de-Programas-e-docentes-votantes-Edital-41-2025-1.pdf",
+              "titulo": "Lista dos docentes permanentes habilitados a participar da Eleição de Membros do Conselho Superior da Facepe, (25 de fevereiro de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "40/2025 - Enquadramento do edital de Bolsa de Incentivo Acadêmico (BIA 2026) (Fluxo Contínuo)",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/02/Enquadramento_BIA40_2025-1.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/12/Edital_FACEPE_40-2025_BIA_-_Bolsa_de_Incentivo_Academico.pdf",
+              "titulo": "EDITAL FACEPE 40/2025 PROGRAMA DE BOLSAS DE INCENTIVO ACADÊMICO  (BIA 2026) (5 de dezembro de 2025)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.05.05-Resultado-Preliminar-da-2a-Fase-da-19a-Rodada-Cientista-Arretado.pdf",
+              "titulo": "Resultado Preliminar Programa Cientista Arretado- 2ª fase da 19ª Rodada na temática do monitoramento de tubarões no litoral de PE (5 de maio de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.05.05-Resultado-Preliminar-da-2a-Fase-da-20a-Rodada-Cientista-Arretado1.pdf",
+              "titulo": "Resultado preliminar da 2ª fase da 20ª rodada do Programa Cientista Arretado (Edital 40/2024 – Adendo nº 09) Suape (5 de maio de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "39/2025 - Ciência, Tecnologia e Inovação nos Museus",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/10/39_2025_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2026-1.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/02/Resultado_Final_39_2025_CTI-nos-Museus-de-PE-2026.pdf",
+              "titulo": "Resultado Final do Edital no 39/2025-FACEPE – Ciência, Tecnologia e Inovação nos Museus de Pernambuco. (2 de fevereiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/Resultado_Preliminar_39_2025_CTI-nos-Museus-de-PE-2026.pdf",
+              "titulo": "Resultado Preliminar (27 de janeiro de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "38/2025 - Resultado complementar edital do PBPG 2026.1",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_FACEPE_38_2025_PBPG_2026.1___Resultado_Complementar___Convocacao_da_Lista_de_Espera__23_03_2026_.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "37/2025 - Prêmio Naíde Teodósio de Estudos de Gênero Ano XV",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/10/EDITAL_PNT_ANO_XV___03.11.2025-DEFINITIVO1.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/04/LISTA-PARCIAL-PREMIADOS-PNT-XV-1.pdf",
+              "titulo": "Lista preliminar dos trabalhos selecionados Edital 37/2025 Prêmio Naíde Teodósio de Estudos de Gênero Ano XV (6 de abril de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/RETIFICAÇÃO-2-PNT-ANO-XIV.docx.pdf",
+              "titulo": "Retificação (22 de janeiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/RETIFICAÇÃO-PNT-ANO-XIV-1-1.pdf",
+              "titulo": "Prorrogação Inscrições Naíde Teodósio (2 de janeiro de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "34/2025 - Resultado Preliminar- Desafios Gov",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/11/Resultaado_Preliminar_Desafios_Gov.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/2025.09.22-Desafios-Gov-1.pdf",
+              "titulo": "Edital nº 34/2025 – Desafios.Gov (22 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/12/2025.12.05-Desafios_Gov-Homologação-Resultado.pdf",
+              "titulo": "Resultado do Edital 34/2025 – Desafios.GOV (5 de dezembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/2025.10.27-Desafios-Gov-Cronograma-Ajustado.pdf",
+              "titulo": "Prorrogação de Submissões- Desafios.gov _ SEE (27 de outubro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/2025.10.10-Desafios-Gov-ERRATA.pdf",
+              "titulo": "Publicação de ERRATA do Edital n°34/2025 – DESAFIOS.GOV (10 de outubro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/2025.10.10-Desafios-Gov-ERRATA1.pdf",
+              "titulo": "Errata do Edital Desafios.Gov (10 de outubro de 2025)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "33/2025 - Cronograma Edital 33/2025 Desafios Sociais",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/12/Cronograma-após-a-prorrogação_Edital-N-33_2025-Inovacao-Aberta-para-Desafios-Sociais.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/2025.09.22-Desafios-Sociais-1.pdf",
+              "titulo": "Edital nº 33/2025: Inovação Aberta para Desafios Sociais (22 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/03/Convocação-de-Lista-de-Espera-do-Edital-33.2025-Desafios-Sociais-1.pdf",
+              "titulo": "lista de espera do Edital nº 33/2025 – Inovação Aberta para Desafios Sociais (25 de março de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/02/2026.01.29-Resultado-Final-do-Edital-33.2025-Desafios-Sociais.pdf",
+              "titulo": "Resultado Final do Edital nº 33/2025 – Inovação Aberta para Desafios Sociais (2 de fevereiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/2026.01.19-Resultado-Preliminar-do-Edital-33.2025-Desafios-Sociais-2.pdf",
+              "titulo": "RESULTADO PRELIMINAR (20 de janeiro de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "32/2025 - Programa Centelha 3 Pernambuco Prorrogação",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/12/2.12_Edital_CENTELHA-PE-3_FACEPE_Prorrogacao-Fase1__assinado-1.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/12/2.14_Cronograma_CENTELHA-PE-3_Facepe_Prorrogacao-Fase1_assinado.pdf",
+              "titulo": "Programa Centelha 3 Novo Cronograma Prorrogação (15 de dezembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/2.12-Edital-Centelha-3_FACEPE_Versao-30Outubro2025-1.pdf",
+              "titulo": "Programa Centelha 3 PE (30 de outubro de 2025)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.11_2.12_Edital_Centelha_PE_3_FACEPE_Prorrogacao2_Contratacao_Pendente_Aprovacao_Finep-Certi_assinado_assinado.pdf",
+              "titulo": "Prorrogação Edital Facepe nº 32/2025 – Programa Centelha PE 3 (17 de novembro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.11_2.14_Cronograma_29_-_FACEPE_3_Prorrogacao2_Contratacao_Pendente_Aprovacao_Finep-Certi_assinado_assinado.pdf",
+              "titulo": "Novo Cronograma CENTELHA PE 3 (17 de novembro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/09/Aviso_de_contratar_Dispensa-Licitacao_Centelha-PE-3_prorrogacao.pdf",
+              "titulo": "Prazo de envio de propostas prorrogado até o dia 25 de setembro de 2026- Dispensa Eletrônica nº0227-09/26 – Contratação de Consultoria e Mentoria para Suporte à Execução do Programa Centelha PE (23 de setembro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/09/Aviso_de_contratar_Dispensa-Licitacao_Centelha-PE-3.docx.pdf",
+              "titulo": "Chamada para fornecedores para apresentação de propostas no âmbito da Dispensa Eletrônica nº0227-09/26 – Contratação de Consultoria e Mentoria para Suporte à Execução do Programa Centelha PE (14 de setembro de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/08/Cronograma_3_Fase___Edital_18.3_2025___Pro_Startups_Operacao.pdf",
+              "titulo": "Novo Cronograma do Edital Nº 18/2025-Facepe  3ª fase do Pró-Startups Operação (7 de agosto de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/05/0_Centelha-PE-3_Lista-Final-de-Aprovadas-da-Fase-2_28.05.2026.docx-Google-Docs-1.pdf",
+              "titulo": "Resultado preliminar da segunda fase do edital nº 32/2025 Programa Centelha PE (29 de maio de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/05/2.14_Cronograma_Edital_-_FACEPE_-_Proposta_Prorrogacao_05Maio2026.docx_-_Google_Docs_assinado_assinado.pdf",
+              "titulo": "Atualização do cronograma do edital nº 32/2025 Programa Centelha 3 Pernambuco (6 de maio de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/03/0_Centelha-PE-3_Lista-Final-de-Aprovadas-da-Fase-1_24.03.2026-11.pdf",
+              "titulo": "Resultado Fase 1 Programa Centelha 3 Pernambuco (24 de março de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/02/0_Centelha-PE-3_Lista-Preliminar-de-Aprovadas-da-Fase-1_26.02.2026-1.pdf",
+              "titulo": "Resultado preliminar da Fase 1 Centelha 3 Pernambuco (26 de fevereiro de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "30/2025 - PROGRAMA JOVEM CIENTISTA DA PESCA ARTESANAL (PIBIC JÚNIOR – 2ª EDIÇÃO)",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/11/Edital_FACEPE_30-2025_Programa_Jovem_Pesca_Artesanal-4.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "25/2025 - Espaços CRIA – Atualizado em 03/06/2025",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.26-Espaços-Cria-Atualizado-em-2025.06.03.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "23/2025 - Segunda Rodada Transforma PE Adendo nº 02",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/11/2025.10.31_Transforma_PE_Adendo_2.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/ENQUADRAMENTO_Transforma-PE.pdf",
+              "titulo": "Resultado do enquadramento das propostas submetidas à 1ª fase – Transforma PE (10 de outubro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.27-Transforma-PE-Atualizado-em-2025.06.03.pdf",
+              "titulo": "Transforma PE – Atualizado em 03/06/2025 (28 de maio de 2025)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/07/Prorrogacao_Cronograma_Rodada_3___Edita.025___Transforma_PE.pdf",
+              "titulo": "Prorrogação de prazo de submissão do Transforma PE- Rodada 3 (29 de julho de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/05/Transforma_PE_Adendo_3_Final-1.pdf",
+              "titulo": "3ª Rodada de Submissões ao Edital Transforma PE (nº 23/2025) (30 de abril de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/Edital-N-23.2-2025-Transforma-PE-2-Adendo_Resultado-Preliminar_27.01.2026.pdf",
+              "titulo": "Resultado Preliminar (29 de janeiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/Transforma_PE_2_Rodada_Enquadramento_da_Inscricao_.pdf",
+              "titulo": "Enquadramento – Transforma PE | 2ª rodada (7 de janeiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/2025-12-12.pdf",
+              "titulo": "Segunda Rodada Transforma PE Adendo nº 02 (3 de novembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/DOC-20251030-WA0113..pdf",
+              "titulo": "23/2025 – Resultado do enquadramento das propostas submetidas à 1ª fase – Transforma PE ( RESULTADO ATUALIZADO) (30 de outubro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/ENQUADRAMENTO_Transforma-PE.pdf",
+              "titulo": "Resultado do enquadramento das propostas submetidas à 1ª fase – Transforma PE (10 de outubro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/08/prorrogação-transforma-pe.pdf",
+              "titulo": "Prorrogado o prazo de submissões à 1ª fase do Transforma PE (15 de agosto de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/06/2025.06.03-Transforma-PE-Adendo-1.pdf",
+              "titulo": "Transforma PE – 1a Rodada (4 de junho de 2025)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "21/2025 - Lançamento Edital PBPG 2025/2",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/05/Edital_FACEPE_21-2025_PBPG_2025.22.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "20/2025 - PIBITI-PE",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.13-PIBITI-PE1.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "19/2025 - Compet Médio-Tec",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.22-Compet-Médio1.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/08/2025.08.11_Resultado_final_edital_19.2025_Compet_Medio_tec.pdf",
+              "titulo": "homologação do resultado do Edital nº 19/2025 – Compet Médio-Tec: Habilidades de Futuro para o Ensino Médio e Técnico (11 de agosto de 2025)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "18/2025 - Pró-Startups Operação",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/04/2025.04.29-Pró-Startups-Operação.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/03/Resultado-Final-_-Edital-18_2025-Pró-Startups-Operação-2-Fase.pdf",
+              "titulo": "Resultado final da 2ª fase  Pró-Startups Operação (23 de março de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/03/Resultado-Preliminar-_-Edital-18_2025-_-Pró-Startups-Operação.docx-Google-Docs.pdf",
+              "titulo": "Pró-Startups Operação: Resultado preliminar da 2ª fase (10 de março de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/02/Resultado-Enquadramento_Preliminar-_-Edital-18_2025_2-Fase-Google-Docs-1.pdf",
+              "titulo": "Resultado do enquadramento do Edital nº 18/2025 – Pró-Startups Operação 2ª fase. (11 de fevereiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/2025.12.29_Pro_Startups_Operacao___Novo_cronograma.pdf",
+              "titulo": "Novo Cronograma Pró-startups Operação (5 de janeiro de 2026)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "12/2025 - Homologação – Resultado Final",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/09/2025.07.22-PE-Inovadoras-Resultado.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/06/Resultado-Preliminar-PE-Inovadoras.pdf",
+              "titulo": "Pernambucanas Inovadoras – Resultado Preliminar (27 de junho de 2025)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "05/2025 - Global PE – Edital",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/01/2025.01.22-Global-PE-UK1.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "03/2025 - Edital CONFAP-FACEPE Marie Sklodowska-Curie Intercâmbio de Pessoal 2024",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/01/2025.01.03-Marie-Curie.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "01/2025 - Terceiro Resultado Complementar de Convocação da Lista de Espera do Edital 01/2025 – Programa Institucional de Bolsas de Iniciação Científica (Pibic) 2025 (Fluxo Contínuo)",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_FACEPE_01_2025_PIBIC_2025___Resultado_Complementar___Convocacao_da_Lista_de_Espera___Janeiro_2026.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "40/2024 - Resultado preliminar da 1ª fase da 21ª Rodada do Programa Cientista Arretado (Balanço Energético) SDEC-PE",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.05.08-Resultado-preliminar-da-1°-Fase-da-21°-Rodada.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/04/2026.04.13-Cientista-Arretado-Novo-cronograma-Adendo-09-Mitigação-de-Resíduos-Portuários.pdf",
+              "titulo": "Prorrogação  2ª fase da 20ª rodada do Cientista Arretado, Adendo nº 9 do Edital nº 40/2024 (Suape) (13 de abril de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.19_Cientista_Arretado___Adendo_10_Balanco_Energetico_Estadual.pdf",
+              "titulo": "Lançamento do adendo da 21ª rodada de submissão de propostas Programa Cientista Arretado – Temática:Balanço Energético Estadual (19 de março de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/12/Prorrogação-Cientista-15.pdf",
+              "titulo": "Prorrogação 2ª fase da 15ª rodada do Cientista Arretado – SJDH-PE –  temática de Monitoramento de Conflitos Agrários (29 de dezembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/12/Prorrogacao_da_2__fase_da_18__Rodada__Adendo_07__do_CIENTISTA_ARRETADO___11.12.2025.pdf",
+              "titulo": "Prorrogação Cientista Arretado,  Adendo nº 07 – ARPE (15 de dezembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/11/2025.11.28_Resultado_Preliminar_18_Fase_1.pdf",
+              "titulo": "Resultado preliminar da 1ª fase da 18ª rodada do Programa Cientista Arretado, na temática de Regulação de Serviços Públicos(Arpe) (28 de novembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/11/Prorrogacao_da_2__fase_da_16__Rodada__Adendo_05__do_CIENTISTA_ARRETADO___28.11.2025-1.pdf",
+              "titulo": "2ª fase da 16ª rodada do Cientista Arretado, aberta pelo Adendo nº 05 SEFAZ (28 de novembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/11/2025.11.03_Resultado_Preliminar_16_Fase_1.pdf",
+              "titulo": "Resultado Preliminar 6.ª rodada do Programa Cientista Arretado 1.ª fase da chamada aberta pelo Adendo n.º 05 SEFAZ (11 de novembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/11/Resultado_Final_da_2__fase_da_13__Rodada__Adendo_02__do_CIENTISTA_ARRETADO.pdf",
+              "titulo": "Homologação de Resultado  13ª rodada- Programa Cientista Arretado – 2ª fase  Adendo nº 02 –  (PCPE/SDS-PE) (4 de novembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/11/Resultado_Final_da_1__fase_da_14__Rodada__Adendo_03__do_CIENTISTA_ARRETADO-1.pdf",
+              "titulo": "Homologação de Resultado – Cientista Arretado – 1ª Fase 14ª Rodada ATI/SAD-PE (3 de novembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/12/2024.12.20-Cientista-Arretado.pdf",
+              "titulo": "Ciência no governo: Programa Cientista Arretado – edital (20 de dezembro de 2024)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.05.11-Resultado-Final-da-2a-Fase-da-19a-Rodada-Cientista-Arretado1.pdf",
+              "titulo": "Resultado final da 2ª Fase da 19ª Rodada do Cientista Arretado -Edital 40/2024 – Adendo nº 08 (SEMAS) (14 de maio de 2026)"
+            },
+            {
+              "url": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.05.11-Resultado-Final-da-2a-Fase-da-20a-Rodada-Cientista-Arretado.pdf",
+              "titulo": "Resultado final da 2ª Fase da 20ª Rodada do Cientista Arretado-Edital 40/2024 – Adendo nº 09 – Suape (14 de maio de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/03/Resultado_Final_da_1__Fase_da_19__Rodada_do_Edital_40.2024.pdf",
+              "titulo": "Resultado Final Programa Cientista Arretado  – 1ª Fase da 19ª Rodada ´temática de monitoramento de tubarões no litoral pernambucano (27 de março de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/03/Resultado_Final_da_1__Fase_da_20__Rodada_do_Edital_40.2024.pdf",
+              "titulo": "Resultado final – 1ª fase da 20ª rodada Cientista Arretado – Mitigação de resíduos portuários (Suape) (27 de março de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/03/2026.04.10-Cientista-Arretado-Adendo-10-Balanço-Energético-Estadual-Retificado-2.pdf",
+              "titulo": "Resultado Preliminar da 1ª Fase da 20° Rodada do Programa Cientista Arretado- Suape (19 de março de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/02/2026.02.19_Resultado_Preliminar_da_2__Fase_da_15__Rodada_Cientista_Arretado.pdf",
+              "titulo": "Resultado preliminar da 2ª fase da 15ª rodada do Edital nº 40/2024 Cientista Arretado-temática de Monitoramento de Conflitos Agrários SJDH-PE (23 de fevereiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/02/2026.01.30_Resultado_Preliminar_da_2__Fase_da_18__Rodada_Cientista_Arretado.pdf",
+              "titulo": "Resultado Preliminar – 2ª Fase da 18ª Rodada (2 de fevereiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/2026.01.19-2ª-FASE-da-17ª-Rodada-do-CIENTISTA-ARRETADO-Resultado-Final-1.pdf",
+              "titulo": "RESULTADO FINAL DA 2ª FASE DA 17ª RODADA DE SUBMISSÃO (20 de janeiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/2026.01.16-Resultado-Preliminar-da-16ª-Rodada-Cientista-Arretado-2.pdf",
+              "titulo": "Resultado preliminar da 16ª rodada do Programa Cientista Arretado 2ª fase da chamada  Adendo nº 05 SEFAZ-PE (16 de janeiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/2026.01.09_Resultado_Preliminar_da_17__Rodada_Cientista_Arretado.pdf",
+              "titulo": "Resultado preliminar da 17ª rodada do Programa Cientista Arretado, 2ª fase da chamada aberta pelo Adendo nº 06 -SES (9 de janeiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/2026.01.09-Cientista-Arretado-Adendo-08-Monitoramento-de-Tubarões1.pdf",
+              "titulo": "Lançamento do adendo da 19ª rodada de submissão de propostas ao programa Cientista Arretado – Monitoramento de Tubarões no Litoral Pernambucano (9 de janeiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/2026.01.09-Cientista-Arretado-Adendo-09-Mitigação-de-Resíduos-Portuários-1.pdf",
+              "titulo": "Adendo  vigésima rodada de submissão Programa Cientista Arretado: Mitigação de Resíduos Portuários. (9 de janeiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/2026.01.05-Resultado-Final-da-1ª-fase-da-15ª-Rodada-Adendo-04-do-CIENTISTA-ARRETADO.pdf",
+              "titulo": "Resultado Final 1ª Fase da 15ª Rodada do Programa Cientista Arretado – Conflitos Agrários (SJDH-PE) (5 de janeiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2026/01/2026.01.05-2ª-FASE-da-14ª-Rodada-do-CIENTISTA-ARRETADO-Resultado-Final.pdf",
+              "titulo": "Resultado Final 2ª fase da 14ª rodada-Programa Cientista Arretado- Combate às Ameaças Cibernéticas (ATI/SAD) (5 de janeiro de 2026)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/Prorrogacao_da_1__fase_da_15__Rodada__Adendo_04__do_CIENTISTA_ARRETADO___31.10.2025.pdf",
+              "titulo": "Prorrogação da 1.ª fase da 15.ª rodada do Programa Cientista Arretado, Adendo nº 04- Desafio da SJDH-PE (31 de outubro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/2025.10.28-Resultado-Preliminar-13-Fase-2-1.pdf",
+              "titulo": "resultado preliminar da 2ª fase da 13ª rodada – Cientista Arretado- Temática de Investigação Criminal (PCPE/SDS-PE) (28 de outubro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/Prorrogação-1ª-Fase-da-17ª-Rodada-Cientista-Arretado-2.pdf",
+              "titulo": "Rodada 17 – Cientista Arretado – Novo Cronograma (1ª Fase) – SES‑PE (20 de outubro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/Prorrogação-1ª-Fase-da-18ª-Rodada-Cientista-Arretado.pdf",
+              "titulo": "Rodada 18 – Cientista Arretado – Novo Cronograma (1ª Fase) Arpe (20 de outubro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/Prorrogação-da-1ª-fase-da-15ª-Rodada-Adendo-04-do-CIENTISTA-ARRETADO-retificado.pdf",
+              "titulo": "Prorrogação de submissão 15ª rodada do Programa Cientista Arretado Adendo nº 04 ao Edital nº 40/2024 – Desafio da SJDH-PE (10 de outubro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/Prorrogação-da-1ª-fase-da-14ª-Rodada-Adendo-03-do-CIENTISTA-ARRETADO-retificado.pdf",
+              "titulo": "Prazo de submissões da 1ª fase da 14ª rodada (Adendo 03) -Programa Cientista Arretado-ATI (8 de outubro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/10/Prorrogação-da-2ª-fase-da-13ª-Rodada-Adendo-02-do-CIENTISTA-ARRETADO.pdf",
+              "titulo": "Prazo de submissões da 2ª fase da 13ª rodada (Adendo 02)- Programa Cientista Arretado- Polícia Civil (8 de outubro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/Prorrogação-da-2ª-fase-da-13ª-Rodada-Adendo-02-do-CIENTISTA-ARRETADO-4.pdf",
+              "titulo": "Prorrogação submissões da 2ª fase da 13ª rodada (Adendo 02) -Programa Cientista Arretado-Polícia Civil (29 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/Prorrogação-da-1ª-fase-da-14ª-Rodada-Adendo-03-do-CIENTISTA-ARRETADO-3.pdf",
+              "titulo": "Prorrogação de submissões da 1ª fase da 14ª rodada (Adendo 03)-Programa Cientista Arretado – ATI (29 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/2025.09.23-Homologação-de-Resultado-12ª-Rodada-Cientista-Arretado.pdf",
+              "titulo": "Homologação do resultado -Programa Cientista Arretado -12ª rodada sobre Gestão de Resíduos em Estações de Tratamento de Água (23 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/2025.09.19-Cientista-Arretado-Adendo-06-Transformação-Digital-na-Jornada-Materno-Infantil.pdf",
+              "titulo": "17ª rodada do Programa Cientista Arretado, referente ao Adendo nº 06 ao Edital nº 40/2024 (22 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/2025.09.19-Cientista-Arretado-Adendo-07-Regulação-de-Serviços-Públicos-1.pdf",
+              "titulo": "18ª rodada do Programa Cientista Arretado, ARPE (22 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/2025.09.15-Resultado-Preliminar-13-Fase-1-1.pdf",
+              "titulo": "Resultado Preliminar – Cientista Arretado – 1ª fase da 13ª rodada (17 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/2025.09.10-Cientista-Arretado-Adendo-04-Conflitos-Agrários-2.pdf",
+              "titulo": "15ª rodada – Programa Cientista Arretado – Adendo nº4 com desafio da SJDH-PE (10 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/Preliminar-Cientista-12-2ª-fase.pdf",
+              "titulo": "Resultado Preliminar- Cientista Arretado –  2ª  fase da 12ª rodada (Gestão de Resíduos em ETAs) (9 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/08/2025.08.28-Cientista-Arretado-Adendo-03-Combate-às-Ameaças-Cibernéticas.pdf",
+              "titulo": "14ª rodada com desafio da ATI sobre combate às ameaças cibernéticas (28 de agosto de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/07/2025.07.27-Resultado-Preliminar-12-Fase-1-1.pdf",
+              "titulo": "Resultado Preliminar – Cientista Arretado – 1ª fase da 12ª rodada (28 de julho de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/07/2025.07.27-Resultado-Preliminar-12-Fase-1-1.pdf",
+              "titulo": "Resultado Preliminar – Cientista Arretado – 1ª fase da 12ª rodada (28 de julho de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/07/2025.07.14-Cientista-Arretado-Adendo-02-Investiga%C3%A7%C3%A3o-Criminal.pdf",
+              "titulo": "13ª rodada do Programa Cientista Arretado da SDS (15 de julho de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/06/2025.06.03-Cientista-Arretado-Adendo-01-Gestão-de-Resíduos-em-ETAs.pdf",
+              "titulo": "Cientista Arretado – Adendo I (3 de junho de 2025)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "37/2024 - Compet Soluções – Edital",
+          "documento": "https://www.facepe.br/wp-content/uploads/2024/11/2024.11.28-Compet-Soluções.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "33/2024 - Compet Superior – Edital",
+          "documento": "https://www.facepe.br/wp-content/uploads/2024/11/2024.11.22-Compet-Superior.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "30/2024 - Water4All 2024 (Chamada transnacional conjunta Water for Circular Economy 2024) –  Requisitos da  FACEPE",
+          "documento": "https://www.facepe.br/wp-content/uploads/2024/10/Minuta-finalizada-Edital-FACEPE-30-2024-Water4All-2024.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "28/2024 - Confederação do Equador: Pernambuco conta uma história de 200 anos – Edital",
+          "documento": "https://www.facepe.br/wp-content/uploads/2024/10/2024.10.03-Bicentenário-Confederação.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "27/2024 - Chamada CONFAP & MAECI 2024: Pesquisa Brasil-Itália",
+          "documento": "https://www.facepe.br/wp-content/uploads/2024/10/Edital_FACEPE_27_2024___Chamada_CONFAP__0_MAECI_2024_final.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "25/2024 - Pró-Startups Incubadoras",
+          "documento": "https://www.facepe.br/wp-content/uploads/2024/10/2024.10.31-Pró-Incubadoras.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "23/2024 - Tecnova III",
+          "documento": "https://www.facepe.br/wp-content/uploads/2024/07/2024.07.04-Tecnova-III.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/09/FAQ-Tecnova-III-PE.pdf",
+              "titulo": "Tecnova III – FAQ (30 de setembro de 2024)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/09/PRORROGAÇÃO-SUBMISSÕES-TECNOVA-3.pdf",
+              "titulo": "Tecnova III – Prorrogação de inscrições (10 de setembro de 2024)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/09/fac-smile-23_2024.pdf",
+              "titulo": "Tecnova III – Exemplo de Formulário de Submissão (2 de setembro de 2024)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/07/2024.08.20-Tecnova-III-Ajustado1.pdf",
+              "titulo": "Tecnova III – Versão ajustada do edital (21 de agosto de 2024)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/07/2024.08.20-Tecnova-III-Adendo-01.pdf",
+              "titulo": "Tecnova III – Adendo nº 01 (21 de agosto de 2024)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/07/Anexo_I_._minuta_de_T.O.pdf",
+              "titulo": "Tecnova III –  Anexo I – Minuta do T.O (11 de julho de 2024)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/07/Anexo_III.DeclaracaoAmbiental__1_.pdf",
+              "titulo": "Tecnova III – Anexo III – Modelo de Declaração Ambiental e Outros Aspectos (11 de julho de 2024)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/07/Anexo_II.AcoesColetivas__1_.pdf",
+              "titulo": "Tecnova III –  Anexo II –  Modelo de Declaração de Ações Coletivas (11 de julho de 2024)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "14/2024 - Cientista Arretado – Edital",
+          "documento": "https://www.facepe.br/wp-content/uploads/2024/05/2024.05.17-Cientista-Arretado.pdf",
+          "anexos": [
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/2025.09.23-Homologação-de-Resultado-10ª-Rodada-Cientista-Arretado.pdf",
+              "titulo": "Homologação de Resultado -10ª rodada do Programa Cientista Arretado -2ª fase – Adendo nº 10 (23 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/2025.09.23-Homologação-de-Resultado-11ª-Rodada-Cientista-Arretado-1.pdf",
+              "titulo": "Homologação do resultado da 11ª rodada sobre temática de Sustentabilidade Hídrica (23 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/Preliminar-Cientista-10-2ª-fase.pdf",
+              "titulo": "Resultado Preliminar – Cientista Arretado – 2ª fase da 10ª Rodada (Gestão de Recursos Hídricos) (9 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/09/Preliminar-Cientista-11-2ª-fase-1.pdf",
+              "titulo": "Resultado Preliminar- Cientista Arretado- 2ª fase da 11ª rodada Compesa (9 de setembro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/07/2025.07.27-Resultado-Preliminar-11-Fase-1.pdf",
+              "titulo": "Resultado Preliminar – Cientista Arretado – 1ª fase da 11ª rodada Compesa (28 de julho de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/07/2025.07.27-Resultado-Preliminar-11-Fase-1.pdf",
+              "titulo": "Resultado Preliminar – Cientista Arretado – 1ª fase da 11ª rodada Compesa (28 de julho de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/07/2025.07.24_Resultado_Preliminar_10_Fase_1.pdf",
+              "titulo": "Resultado Preliminar – Cientista Arretado – 1.ª fase da 10.ª rodada APAC (24 de julho de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/07/2025.07.24_Resultado_Preliminar_10_Fase_1.pdf",
+              "titulo": "Resultado Preliminar – Cientista Arretado – 1.ª fase da 10.ª rodada APAC (24 de julho de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/07/2025.07.22-Cientista-Arretado-Resultado-09-Fase-2.pdf",
+              "titulo": "Homologação do resultado da 9ª rodada Sefaz (23 de julho de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/07/2025.07.08-Resultado-Preliminar-09-Fase-21.pdf",
+              "titulo": "Resultado Preliminar – Cientista Arretado – 2ª fase da 9ª rodada (9 de julho de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/06/2025.06.30-Cientista-Arretado-10-Novo-Cronograma.pdf",
+              "titulo": "Prorrogação do prazo de submissões da 1ª fase da 10ª rodada (30 de junho de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/06/Prorrogação-Rodada-9-Fase-2.pdf",
+              "titulo": "Cientista Arretado – Adendo 9 – Novo Cronograma (2 de junho de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/06/2025.06.02-Cientista-Arretado-Adendo-11-Supressão-da-Evaporação-em-Reservatórios-do-Semiárido.pdf",
+              "titulo": "Cientista Arretado – Adendo 11 – Supressão da Evaporação em Reservatórios do Semiárido (2 de junho de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.30-Cientista-Arretado-Adendo-10-Gestão-de-Recursos-Hídricos-Atualizado-em-2025.06.11.pdf",
+              "titulo": "Cientista Arretado – Apac – Adendo 10 (30 de maio de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/05/2025.04.28-Resultado-Preliminar-09-Fase-1-Atualizado-em-09.05.2025.pdf",
+              "titulo": "Cientista Arretado – Resultado Preliminar (9 de maio de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/04/2025-04.25-Resultado-Preliminar-07-Fase-2.pdf",
+              "titulo": "Cientista Arretado – Resultado Preliminar da 2ª fase da 7ª Rodada (25 de abril de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/02/2025.02.24-Resultado-Preliminar-07-Fase-1.pdf",
+              "titulo": "Cientista Arretado – Resultado Preliminar – 1ª Fase da 7ª Rodada (24 de fevereiro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/02/2025.02.14-Cientista-Arretado-Adendo-09-Conformidade-Tributária.pdf",
+              "titulo": "Cientista Arretado – 9ª Rodada de Submissão do programa Cientista Arretado – Conformidade Tributária (14 de fevereiro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/02/2025.02.14-Cientista-Arretado-Adendo-09-Conformidade-Tributária.pdf",
+              "titulo": "Cientista Arretado – 9ª Rodada de Submissão do programa Cientista Arretado – Conformidade Tributária (14 de fevereiro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/02/Resultado_Final_03_Fase_1-2024.12.05.pdf",
+              "titulo": "Cientista Arretado – Resultado Preliminar – Fase 2, Terceira Rodada (7 de fevereiro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/02/2025.02.07-Resultado-Preliminar-05-Fase-21.pdf",
+              "titulo": "Cientista Arretado Resultado Preliminar – Segunda fase, Quinta Rodada (7 de fevereiro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/01/2025.01.06-Prorrogação-Adendo-07.pdf",
+              "titulo": "Ciência no Governo: Programa Cientista Arretado – Prorrogação do prazo de submissão de propostas à 7ª Rodada do edital – Adendo 07 (6 de janeiro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2025/01/2025.01.06-Prorrogação-Adendo-08.pdf",
+              "titulo": "Ciência no Governo: Programa Cientista Arretado – Prorrogação do prazo de submissão de propostas à 8ª Rodada do edital – Adendo 08 (6 de janeiro de 2025)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/12/2024.12.16-Cientista-Arretado-Adendo-07-Gestão-do-Conhecimento-em-Ouvidoria.pdf",
+              "titulo": "Cientista Arretado – Sétima rodada de Submissão ao Programa Cientista Arretado – Gestão do Conhecimento em Ouvidoria (Adendo 07) (16 de dezembro de 2024)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/12/2024.12.16-Cientista-Arretado-Adendo-08-Otimização-de-Plataforma-Corporativa.pdf",
+              "titulo": "Cientista Arretado – Oitava rodada de submissão ao Programa Cientista Arretado – Otimização de Plataforma Corporativa (Adendo 08) (16 de dezembro de 2024)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/11/2024.11.28_Cientista_Arretado___Adendo_06_Investigacao_Financeira.pdf",
+              "titulo": "Cientista Arretado – Sexta rodada de submissão ao Programa Cientista Arretado (Investigação Financeira) – Adendo 06 (28 de novembro de 2024)"
+            },
+            {
+              "url": "https://www.facepe.br/wp-content/uploads/2024/11/Prorrogação-submissões-para-a-1ª-Fase-da-4ª-Rodada-do-CIENTISTA-ARRETADO.pdf",
+              "titulo": "Cientista Arretado – Prorrogação de prazo (18 de novembro de 2024)"
+            }
+          ],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        },
+        {
+          "titulo": "15/2023 - Resultado Complementar PDCTR 2025 (Fluxo Contínuo)",
+          "documento": "https://www.facepe.br/wp-content/uploads/2025/12/Edital_FACEPE_15.2_2023_PDCTR___Resultado_Complementar___27_11_2025.pdf",
+          "anexos": [],
+          "estado": "hold",
+          "motivo": "Documento ainda exige revisão específica de inscrições, público e retificações."
+        }
+      ]
+    },
+    "FAPERN": {
+      "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/",
+      "status": "cobertura_parcial",
+      "pastas_2026": 21,
+      "registros": [
+        {
+          "edital": "01/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2001-2026%20SEMI%C3%81RIDO%20MAIS%20CIENT%C3%8DFICO/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "Notificação.pdf",
+            "DOE - Portaria de Comissão.pdf",
+            "DOE - Termo de Convocação de Suplente Aprovado.pdf",
+            "Termo de Convocação de Suplente Aprovado.pdf",
+            "DOE - Termo de Homologação e Convocação.pdf",
+            "Termo de Homologação e Convocação.pdf",
+            "Resultado Preliminar Final.pdf",
+            "Resultado Após Recurso Etapa IV.pdf",
+            "Resultado Preliminar Etapa IV.pdf",
+            "Resultado Após Recurso Etapa III.pdf",
+            "Resultado Preliminar Etapa III.pdf",
+            "Resultado Pós Recurso Etapa II.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "Resultado Pós Recurso Etapa I .pdf",
+            "Resultado Preliminar Etapa I.PDF",
+            "Portaria de Comissão Edital 01.PDF",
+            "Edital de Abertura.PDF"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "02/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2002-2026%20RN%20MAIS%20CIENT%C3%8DFICO/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "DOE - Termo de Homologação de Resultado Final e Convocação dos Candidatos Classificados e Aprovados .pdf",
+            "Termo de Homologação de Resultado Final Convocação dos Candidatos Classificados e Aprovados.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Após-Recurso da Etapa IV.pdf",
+            "Resultado Preliminar da Etapa IV – Entrevista.pdf",
+            "Resultado Após Recurso Etapa III.pdf",
+            "Resultado Preliminar e Cadastro de Reserva Etapa III.pdf",
+            "Resultado Cadastro de Reserva  II  02 2026.PDF",
+            "Resultado Preliminar Etapa II 2026.PDF",
+            "Resultado Cadastro de Reserva.PDF",
+            "Resultado Preliminar I Edital 02-2026.PDF",
+            "Portaria n° 55 Edital 02.PDF",
+            "Edital 02-2026.PDF"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "03/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2003-2026%20PROFUNDET/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "DOE - Portaria de Comissão.pdf",
+            "Portaria de Comissão n°172.pdf",
+            "DOE - Termo de Homologação de Resultado Final e  Convocação .pdf",
+            "Termo de Homologação de Resultado Final e Convocação.Pdf",
+            "Termo de Retificação II.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Após Recurso  Etapa IV.pdf",
+            "Resultado Preliminar Etapa IV.pdf",
+            "Resultado Após Recurso Etapa III.pdf",
+            "Resultado Preliminar Etapa III.pdf",
+            "Resultado Etapa II Após Recurso.pdf",
+            "Resultado Etapa I Após Recurso (republicado por incorreção).pdf",
+            "Resultado Preliminar Etapa I.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "Resultado Etapa I Após Recurso.pdf",
+            "Portaria de Comissão n°44.PDF",
+            "Termo de Retificação I edital 03 2026.PDF",
+            "Edital de Abertura.pdf"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "04/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2004-2026%20PRO-INFRA%20RN/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "Versão DOE - Termo de Homologação e Convocação.pdf",
+            "Termo de Homogação de Resultado Final e Convocação dos Classificados.pdf",
+            "Resultado Final Após Recursos.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Após Recursos  da Etapa IV.pdf",
+            "Resultado Preliminar Após Recurso Etapa I.pdf",
+            "Resultado Preliminar Etapa IV - Entrevista.pdf",
+            "Retificação Plano de Trabalho.pdf",
+            "Retificação Cronograma.pdf",
+            "Versão DOE - Retificação ACT SIN-FAPERN.pdf",
+            "Versão DOE - Retificação Cronograma.pdf",
+            "Versão DOE - Retificação Plano de Trabalho.pdf",
+            "Retificação ACT SIN-FAPERN.pdf",
+            "Etapa IV Cronograma de Entrevista.pdf",
+            "Resultado Após Recurso Etapa III e Cronograma de Entrevista.pdf",
+            "Resultado Preliminar Etapa III.pdf",
+            "Resultado Etapa II Após Recurso.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "Resultado Após Recurso Etapa I.pdf",
+            "Resultado Preliminar Etapa I.pdf",
+            "Versão DOE - Portaria Conjunta n°02.pdf",
+            "Termo de Retificação.pdf",
+            "Portaria Conjunta n°02 - Membros da Comissão.pdf",
+            "Edital 04 2026.PDF"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "05/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2005-2026%20CI%C3%8ANCIA%20EDUCA%C3%87%C3%83O%20B%C3%81SICA%20-%20PROPIN/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "Versão DOE - Termo de Homologação e Convocação.pdf",
+            "Termo de Homologação e Convocação.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Após Recurso Etapa IV.pdf",
+            "Resultado Preliminar da Etapa IV.pdf",
+            "Resultado Após Recurso Resultado Etapa III.pdf",
+            "Resultado Prelimininar Etapa III.pdf",
+            "Resultado Preliminar Após Recurso Etapa II.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "Resultado Após Recurso Etapa I.pdf",
+            "Resultado Preliminar Etapa I.pdf",
+            "Termo de Retificação - DOE.pdf",
+            "Termo de Retificação.pdf",
+            "Portaria de Comissão nº75 - DOE.pdf",
+            "Portaria de Comissão n°75.pdf",
+            "Edital  de Abertura - DOE.pdf",
+            "Edital de Abertura.PDF"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "06/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2006-2026%20PROF.%20VISITANTE%20-%20INSTITUTO%20DE%20F%C3%8DSICA/",
+          "estado": "hold",
+          "motivo": "Retificação I examinada: alteração de orçamento, não reabertura.",
+          "documentos_listados_primeira_pagina": [
+            "Versão DOE - Termo de Retificação I.pdf",
+            "Versão DOE - Edital de Abertura.pdf",
+            "Termo de Retificação I.pdf",
+            "Versão DOE - Termo de Convocação de Suplente Aprovado.pdf",
+            "Versão DOE - Portaria de Comissão n°76.pdf",
+            "Termo de Convocação de Suplente.pdf",
+            "Versão DOE - Termo de Homologação e Convocação.pdf",
+            "Termo de Homologação e Convocação.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Etapa IV Após Recursos.pdf",
+            "Resultado Preliminar Etapa IV.pdf",
+            "Resultado Etapas II e III Após Recurso e Cronograma de Entrevistas.pdf",
+            "Resultado Preliminar das Etapas II e III.pdf",
+            "Resultado Após Recurso Etapa I.pdf",
+            "Resultado Preliminar Etapa I.pdf",
+            "Portaria de Comissão n°76.pdf",
+            "Edital de Abertura.pdf"
+          ],
+          "evidencias_pdf": [
+            {
+              "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2006-2026%20PROF.%20VISITANTE%20-%20INSTITUTO%20DE%20F%C3%8DSICA%2FTermo%20de%20Retifica%C3%A7%C3%A3o%20I.pdf",
+              "sha256": "2688f39c98228f6a5327222e0cb2762dcb64835b522d2dd68de926665cd3db62"
+            }
+          ]
+        },
+        {
+          "edital": "07/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2007-2026%20PESQUISADORES%20EMPARN-FAPERN/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "Termo de Homologação de Resultado Final e Convocação dos Classificados.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Após Recursos Etapa IV.pdf",
+            "Resultado Preliminar Etapa IV.pdf",
+            "Resultado da Etapa III Após recursos e Cronograma de Entrevistas.pdf",
+            "Resultado Preliminar Etapa III.pdf",
+            "Resultado Após Recurso Etapa II.pdf",
+            "Resultado Preliminar - Etapa II.pdf",
+            "DOE - Retificação I.pdf",
+            "Resutado Após Recurso Etapa I.pdf",
+            "Termo de Retificação.pdf",
+            "Resultado Preliminar Etapa I.pdf",
+            "Versão DOE Edital 07-2026.pdf",
+            "Portaria Conjunta n°01 - Comisssão.pdf",
+            "Edital de Abertura - 2026.pdf"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "08/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2008-2026%20RAIZES%20DA%20INOVA%C3%87%C3%83O/",
+          "estado": "hold",
+          "motivo": "Retificações examinadas: fases de avaliação e cronogramas anteriores, sem nova inscrição confirmada.",
+          "documentos_listados_primeira_pagina": [
+            "DOE - Termo de Convocação de Suplente.pdf",
+            "Termo de Convocação.pdf",
+            "DOE - Termo de Retificação edital III.pdf",
+            "Termo de Retificação III.pdf",
+            "DOE - Termo de Homologação e Convocação.pdf",
+            "Termo de Homologação e Convocação dos Aprovados.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Após Recurso Etapa IV.pdf",
+            "DOE - Termo de Retificação II.pdf",
+            "Resultado Preliminar Etapa IV.pdf",
+            "Termo de Retificação II.pdf",
+            "Retificação Cronograma de Entrevista.pdf",
+            "Resultado Após Recursos Etapa III.pdf",
+            "DOE - Portaria n°116.pdf",
+            "Resultado Preliminar Etapa III.pdf",
+            "Resultado Após Recursos Etapa II.pdf",
+            "Portaria n°116 - Comissão.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "DOE - Termo de Retificação.pdf",
+            "Resultado Após Recursos Etapa I.pdf",
+            "Termo de Retificação.pdf",
+            "Resultado Preliminar Etapa I.pdf",
+            "DOE - Edital.pdf",
+            "DOE - Portaria n°98.pdf",
+            "Portaria n°98 - Comissão.pdf"
+          ],
+          "evidencias_pdf": [
+            {
+              "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2008-2026%20RAIZES%20DA%20INOVA%C3%87%C3%83O%2FTermo%20de%20Retifica%C3%A7%C3%A3o%20II.pdf",
+              "sha256": "3d3d89328ebde4b95aaf274570aac4dbe0a4c53313ea7ae444351fbe7ec50020"
+            },
+            {
+              "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2008-2026%20RAIZES%20DA%20INOVA%C3%87%C3%83O%2FRetifica%C3%A7%C3%A3o%20Cronograma%20de%20Entrevista.pdf",
+              "sha256": "9e97da2f59d59978ed10680afc7c5d0cae2d5625dfb24b3a753d6e9fbb25b43f"
+            },
+            {
+              "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2008-2026%20RAIZES%20DA%20INOVA%C3%87%C3%83O%2FTermo%20de%20Retifica%C3%A7%C3%A3o.pdf",
+              "sha256": "b8af8353ad6e0a0f2b8085e477ae2ab86ecb9811578c75b2ff71a14705e63446"
+            },
+            {
+              "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2008-2026%20RAIZES%20DA%20INOVA%C3%87%C3%83O%2FTermo%20de%20Retifica%C3%A7%C3%A3o%20III.pdf",
+              "sha256": "959207ebbf5a57af533957e874cdcf54deeb21f5e603a1278c88ac77547bcf40"
+            }
+          ]
+        },
+        {
+          "edital": "09/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2009-2026%20SEAP/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "DOE- Termo de Convocação.pdf",
+            "Termo de Convocação.pdf",
+            "Versão DOE - Termo de Homologação e Convocação.pdf",
+            "Termo de Homologação e Convocação dos Aprovados.pdf",
+            "Resultado Final Preliminar .pdf",
+            "Resultado Após Recursos Etapa IV - Entrevistas.pdf",
+            "Resultado Preliminar Etapa IV - Entrevistas.pdf",
+            "Cronograma de Entrevista Etapa IV.pdf",
+            "Resultado Após Recursos Etapa III.pdf",
+            "Resultado Preliminar Etapa III.pdf",
+            "Resultado Etapa II Após Recurso.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "Resultado Após Recurso Etapa I.pdf",
+            "Versão DOE - Termo de Retificação.pdf",
+            "Resultado Preliminar Etapa I.pdf",
+            "Termo de Retificação.pdf",
+            "DOE - Portaria de comissão n°1.pdf",
+            "DOE -  Edital 09-2026.pdf",
+            "Portaria Conjunta nº1 - Comissão.pdf",
+            "Edital de Abertura.pdf"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "10/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2010-2026%20PROREG/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "DOE - Termo de Convocação  Edital 10-2026 e 23-2025.pdf",
+            "Termo de Convocação de Suplente III.pdf",
+            "DOE - Termo de Homologação e Convocação Eixo 3 e 4.pdf",
+            "Termo de Convocação de Suplente.pdf",
+            "DOE - Termo de Homologação e Convocação I.pdf",
+            "DOE - Termo de Convocação II.pdf",
+            "Termo de Convocação II.pdf",
+            "DOE - Termo de Convocação Coordenadora Técnica do Eixo 4.pdf",
+            "Termo de Convocação Coordenadora Técnica do Eixo 4.pdf",
+            "DOE - Termo de Homologação Retificado II.pdf",
+            "Termo de Retificação e Homologação.pdf",
+            "Termo de Homologação e Convocação I.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Após Recursos Etapa IV.pdf",
+            "Resultado Preliminar Etapa IV.pdf",
+            "DOE - Termo de Retificação I.pdf",
+            "Resultado Após Recurso Etapa III.pdf",
+            "Resultado Após Recurso Etapa II.pdf",
+            "Resultado Preiminar Etapa III.pdf",
+            "Termo de Retificação I.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "Resultado Após Recursos Etapa I.pdf",
+            "Resultado Preliminar Etapa I.pdf",
+            "Versão DOE - Edital de Abertura.pdf",
+            "Portaria n°107- Comissão de Seleção.pdf"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "11/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2011-2026%20SEMI%C3%81RIDO%20-%20Chamada%20P%C3%BAblica/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "DOE  - Termo de Convocação de Suplente II.pdf",
+            "Termo de Convocação de Suplente II.pdf",
+            "DOE - Termo de Convocação de Suplente.pdf",
+            "Termo de Convocação de Suplente.pdf",
+            "DOE - Termo de Homologação.pdf",
+            "Termo de Homologação.pdf",
+            "COMUNICADO RESULTADO.pdf",
+            "Resultado Final Preliminar .pdf",
+            "Resultado Etapa IV Após Recursos.pdf",
+            "Resultado Preliminar Etapa IV.pdf",
+            "Cronograma de Entrevista.pdf",
+            "Resultado Após Recursos Etapa II.pdf",
+            "Resultado Após Recursos Etapa III.pdf",
+            "Resultado Preliminar Etapa III.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "Resultado Após Recurso Etapa I.PDF",
+            "Resultado Preliminar Etapa I.pdf",
+            "DOE - Edital n°11.pdf",
+            "DOE - Termo de Retificação.pdf",
+            "DOE - Portaria de Comissão n°125.pdf",
+            "Termo de Retificação.pdf",
+            "Portaria de Comissão n°125.pdf",
+            "Comunicado - Prazo para Impugnação.pdf",
+            "Edital de Abertura.pdf"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "12/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2012-2026%20FIERN%20-%20SEBRAE/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "DOE - Termo de Homologação e Convocação dos Classificados.pdf",
+            "Termo de Homologação e Convocação dos Classificados.pdf",
+            "Termo de Homologação e Convocação.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Após Recursos Etapa III.pdf",
+            "Resultado Preliminar Etapa III 122025.pdf",
+            "Resultado Preliminar Etapa III.pdf",
+            "Resultado Preliminar Etapa III (restaurado 2).pdf",
+            "Resultado Preliminar Etapa III (restaurado).pdf",
+            "Resultado Após Recurso Etapa II.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "Resultado Após Recursos Etapa I.pdf",
+            "DOE -  Portaria de Comissão n° 154.pdf",
+            "Resultado Preliminar  Etapa I.pdf",
+            "Portaria de Comissão.pdf",
+            "DOE - Edital de Abertura.pdf",
+            "Edital de Abertura.pdf",
+            "Edital de Abertura Vagas Remanescentes.pdf"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "13/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2013-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20CAPES%20-%20Rede%20Nordeste/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "DOE - Termo de Homologação do Resultado Final.pdf",
+            "Termo de Homologação do Resultado Final.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Após Recursos Etapa II.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "Resultado Após Recursos Etapa I.pdf",
+            "Resultado Preliminar Etapa I.pdf",
+            "DOE - Termo de Retificação Edital.pdf",
+            "Termo de Retificação.pdf",
+            "Portaria de Comissão n°166.pdf",
+            "DOE - Edital de Abertura.pdf",
+            "Edital de Abertura.pdf"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "14/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2014-2026%20-%20PROFUNDET%20-%20VAGAS%20REMANESCENTES%20E%20FORMA%C3%87%C3%83O%20DE%20CADASTRO%20RESERVA%20EDITAL%2024-2024/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "Termo de Convocacão de Suplente.pdf",
+            "DOE - Cronograma de Desembolso.pdf",
+            "Termo de Homologação e Convocação dos Candidatos Aprovados e Classificados.pdf",
+            "Resultado Final Após Recursos.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Após Recursos Etapa IV.pdf",
+            "Resultado Preliminar Etapa IV.pdf",
+            "Resultado Após Recurso Etapa III e Cronograma de Entrevista.pdf",
+            "Resultado Preliminar Etapa III.pdf",
+            "Resultado Após Recurso Etapa II.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "Resultado Após Recurso Etapa I.pdf",
+            "Resultado Preliminar Etapa I.pdf",
+            "DOE -  EDITAL 14.pdf",
+            "Edital de Abertura.pdf"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "15/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2015-2026%20-%20POL%C3%8DCIA%20CIVIL%20RN/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "DOE - Termo de Homologação e Convocação.pdf",
+            "DOE - Portaria Conjunta n°17.pdf",
+            "Terrmo de Homologação.pdf",
+            "Resultado Final Após Recursos.pdf",
+            "Portaria Conjunta n°17.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Após Recursos Etapa IV.pdf",
+            "Resultado Preliminar Etapa IV.pdf",
+            "Resultado Após Recursos Etapa III.pdf",
+            "Resultado Preliminar Etapa III.pdf",
+            "Resultado Após Recursos Etapa II.pdf",
+            "Resultado Preliminar II.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "Resultado Após Recursos Etapa I.pdf",
+            "Resultado Preliminar Etapa I.pdf",
+            "DOE - Edital de Abertura.pdf",
+            "Edital de Abertura.pdf"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "16/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2016-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20Semi%C3%A1rido%20Mais%20Cient%C3%ADfico/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "DOE - Termo de Homologação e Convocação.pdf",
+            "Termo de Homologação e Convocação.pdf",
+            "Resultado Final Após Recurso.pdf",
+            "Resultado Final Preliminar.pdf",
+            "Resultado Após Recursos Etapa IV.pdf",
+            "Termo de Retificação Após Recursos Etapa III Após Recursos.pdf",
+            "Resultado Preliminar Etapa IV.pdf",
+            "Resultado Etapa IV - Cronograma de Entrevistas Etapa IV.pdf",
+            "Resultado Etapa III Após Recursos.pdf",
+            "Resultado Etapa II Após Recursos .pdf",
+            "DOE - Termo de Retificação do Cronograma.pdf",
+            "Resultado Etapa IV - Cronograma de Entrevista .pdf",
+            "Resultado Após Recursos Etapa III.pdf",
+            "Resultado Após Recursos Etapa II.pdf",
+            "Termo de Retificação do Cronograma.pdf",
+            "Resultado Preliminar Etapa III - Análise de Currículo.pdf",
+            "Resultado Preliminar Etapa II.pdf",
+            "DOE - Termo de Retificação II.pdf",
+            "DOE - Portaria de Comissão n°203.pdf",
+            "Resultado Após Recursos Etapa I.pdf",
+            "Resultado Preliminar Etapa I.pdf",
+            "Portaria de Comissão n°203.pdf",
+            "Termo de Retificação II.pdf",
+            "DOE - Termo de Retificação I.pdf",
+            "Termo de Retificação I.pdf"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "17/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2017-2026%20-%20EDITAL%20%20DE%20%20CONVOCA%C3%87%C3%83O%20%20DE%20%20PLANOS%20%20DE%20%20TRABALHO%20%20EM%20%20ATENDIMENTO%20%20%C3%80%20%20META%20%20DO%20%20EIXO%20%202%20%20DOPROGRAMA%20SEMI%C3%81RIDO%20MAIS%20CIENT%C3%8DFICO/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "DOE - Termo de Homogação e Convocação.pdf",
+            "Termo de Homologação e Convocação.pdf",
+            "Resultado Final.pdf",
+            "Resultado Final Preliminar.pdf",
+            "DOE - Edital de Abertura.pdf",
+            "DOE - Portaria de Comissão n°210.pdf",
+            "Portaria de Comissão n°210.pdf",
+            "Edital de Abertura.pdf"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "18/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2018-2026%20-%20ASS%C3%9A%20MAIS%20CIENT%C3%8DFICO/",
+          "estado": "hold",
+          "motivo": "Há documentos de etapas posteriores no diretório; a existência de uma homologação não exclui eventual reabertura. Aguardando revisão integral dos documentos.",
+          "documentos_listados_primeira_pagina": [
+            "DOE - Termo de Homologação.pdf",
+            "Termo de Homologação e Convocação.pdf",
+            "Resultado - Planos de Trabalho Aprovados.pdf",
+            "DOE - Termo de Retificação.pdf",
+            "Termo de Retificação.pdf",
+            "DOE - Edital de Abertura.pdf",
+            "DOE -  Portaria de Comissão n°213.pdf",
+            "Edital de Abertura.pdf",
+            "Portaria de Comissão n°213.pdf"
+          ],
+          "evidencias_pdf": []
+        },
+        {
+          "edital": "19/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2019-2026%20-%20META%201%20RN%20%2B%20P%C3%93S%20GRADUA%C3%87%C3%83O%20PROGRAMA%20RN%20MAIS%20CIENT%C3%8DFICO/",
+          "estado": "fase_posterior_confirmada",
+          "motivo": "Resultado final e homologação: prorrogação de bolsas vigentes.",
+          "documentos_listados_primeira_pagina": [
+            "Termo de Homologação e Convocação.pdf",
+            "Resultado final 19-2026.pdf",
+            "Portaria de Comissão n°232.pdf",
+            "DOE - Edital de Abertura.pdf",
+            "Edital de Abertura.pdf"
+          ],
+          "evidencias_pdf": [
+            {
+              "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2019-2026%20-%20META%201%20RN%20%2B%20P%C3%93S%20GRADUA%C3%87%C3%83O%20PROGRAMA%20RN%20MAIS%20CIENT%C3%8DFICO%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+              "sha256": "a8bf41dde3cbedc9b2dc6cc3e0b6b47a841ccb80399fec26cab34fa81e1c220f"
+            },
+            {
+              "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2019-2026%20-%20META%201%20RN%20%2B%20P%C3%93S%20GRADUA%C3%87%C3%83O%20PROGRAMA%20RN%20MAIS%20CIENT%C3%8DFICO%2FResultado%20final%2019-2026.pdf",
+              "sha256": "12295358d2604c9f635679f9674bdf22e174e9df07e685e3ade1979a8dabc5a9"
+            }
+          ]
+        },
+        {
+          "edital": "20/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2020-2026%20-%20META%203%20RN%20%2B%20GEST%C3%83O%20E%20INOVA%C3%87%C3%83O/",
+          "estado": "fase_posterior_confirmada",
+          "motivo": "Resultado final e homologação: prorrogação de bolsas vigentes.",
+          "documentos_listados_primeira_pagina": [
+            "Termo de Homologação e Convocação dos Aprovados.pdf",
+            "Resultado final.pdf",
+            "Portaria de Comissão n°232.pdf",
+            "DOE - Edital de Abertura.pdf",
+            "Termo de Retificação.pdf",
+            "Edital de Abertura.pdf"
+          ],
+          "evidencias_pdf": [
+            {
+              "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2020-2026%20-%20META%203%20RN%20%2B%20GEST%C3%83O%20E%20INOVA%C3%87%C3%83O%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o%20dos%20Aprovados.pdf",
+              "sha256": "34b78b783a3e0effbbb9cccd2a70b4b7770ffe457fc353905cf9c302dd9ea4ba"
+            },
+            {
+              "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2020-2026%20-%20META%203%20RN%20%2B%20GEST%C3%83O%20E%20INOVA%C3%87%C3%83O%2FResultado%20final.pdf",
+              "sha256": "45632b20238093865cfb01730d8ca525713e3cff00e1f1f59b6f83d2d1240479"
+            }
+          ]
+        },
+        {
+          "edital": "21/2026",
+          "url": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2021-2026%20-%20%20META%204%20RN%20%2B%20COORDENA%C3%87%C3%83O/",
+          "estado": "fase_posterior_confirmada",
+          "motivo": "Resultado final e homologação: prorrogação de bolsas vigentes.",
+          "documentos_listados_primeira_pagina": [
+            "Termo de Homologação e Convocação.pdf",
+            "Resultado final.pdf",
+            "Portaria de Comissão n°232.pdf",
+            "DOE - Edital de Abertura.pdf",
+            "Edital de Abertura.pdf"
+          ],
+          "evidencias_pdf": [
+            {
+              "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2021-2026%20-%20%20META%204%20RN%20%2B%20COORDENA%C3%87%C3%83O%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+              "sha256": "0476e19a0c90df29e453769d615dbb91ddb7b07200846f75c00ea6f2ddf72674"
+            },
+            {
+              "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2021-2026%20-%20%20META%204%20RN%20%2B%20COORDENA%C3%87%C3%83O%2FResultado%20final.pdf",
+              "sha256": "abf0d75461599725afea76bbcd73458d7d6618ee23316312d1e96ff1c1f99c30"
+            }
+          ]
+        }
+      ],
+      "limite": "2025 não auditado documentalmente nesta rodada; nenhuma nova inscrição aprovada."
+    }
+  },
+  "backlog_fontes_degradadas": {
+    "origem_snapshot": "2026-12-19T15:59:50.685913-03:00",
+    "observacao": "Não são verificações atuais; ordem prioriza falha de acesso, depois ausência inconclusiva e cobertura parcial.",
+    "fontes": [
+      {
+        "fonte": "EMBRAPA",
+        "status_anterior": "falha_acesso",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPDF",
+        "status_anterior": "falha_acesso",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPEAP",
+        "status_anterior": "falha_acesso",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPEMIG",
+        "status_anterior": "falha_acesso",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPESB",
+        "status_anterior": "falha_acesso",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPESQ",
+        "status_anterior": "falha_acesso",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPITEC",
+        "status_anterior": "falha_acesso",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPT",
+        "status_anterior": "falha_acesso",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "BASA",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "DECIT",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPEAM",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPEG",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPEMA",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPEMAT",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPEPI",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPERGS",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPERO",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FAPES",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FINEP",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FUNCAP",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FUNDECI",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "FUNDECT",
+        "status_anterior": "zero_nao_confirmado",
+        "encontrados_anterior": 0,
+        "sem_prazo_anterior": 0
+      },
+      {
+        "fonte": "ANP",
+        "status_anterior": "cobertura_parcial",
+        "encontrados_anterior": 1,
+        "sem_prazo_anterior": 1
+      },
+      {
+        "fonte": "BNDES",
+        "status_anterior": "cobertura_parcial",
+        "encontrados_anterior": 8,
+        "sem_prazo_anterior": 7
+      },
+      {
+        "fonte": "CONFAP",
+        "status_anterior": "cobertura_parcial",
+        "encontrados_anterior": 8,
+        "sem_prazo_anterior": 5
+      },
+      {
+        "fonte": "EMBRAPII",
+        "status_anterior": "cobertura_parcial",
+        "encontrados_anterior": 13,
+        "sem_prazo_anterior": 1
+      },
+      {
+        "fonte": "FAPAC",
+        "status_anterior": "cobertura_parcial",
+        "encontrados_anterior": 28,
+        "sem_prazo_anterior": 15
+      },
+      {
+        "fonte": "FAPEAL",
+        "status_anterior": "cobertura_parcial",
+        "encontrados_anterior": 3,
+        "sem_prazo_anterior": 3
+      },
+      {
+        "fonte": "FAPESC",
+        "status_anterior": "cobertura_parcial",
+        "encontrados_anterior": 3,
+        "sem_prazo_anterior": 2
+      },
+      {
+        "fonte": "FAPESPA",
+        "status_anterior": "cobertura_parcial",
+        "encontrados_anterior": 21,
+        "sem_prazo_anterior": 21
+      },
+      {
+        "fonte": "FAPPR",
+        "status_anterior": "cobertura_parcial",
+        "encontrados_anterior": 3,
+        "sem_prazo_anterior": 3
+      },
+      {
+        "fonte": "IPEA",
+        "status_anterior": "cobertura_parcial",
+        "encontrados_anterior": 10,
+        "sem_prazo_anterior": 3
+      },
+      {
+        "fonte": "SERRAPILHEIRA",
+        "status_anterior": "cobertura_parcial",
+        "encontrados_anterior": 19,
+        "sem_prazo_anterior": 14
+      }
+    ]
+  }
+}

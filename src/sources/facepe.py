@@ -6,7 +6,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 from bs4 import NavigableString, Tag
 
-from src.sources.base_source import BaseSource
+from src.sources.base_source import BaseSource, SourceParseError
 
 
 class FACEPESource(BaseSource):
@@ -25,10 +25,41 @@ class FACEPESource(BaseSource):
         'rodada 1',
     )
 
+    def fetch(self) -> str:
+        return self.request('GET', self.config.pagina_editais, allow_insecure=False).text
+
     def parse(self, raw_content: str) -> list[dict[str, Any]]:
         soup = self.soup(raw_content)
         items: list[dict[str, Any]] = []
         seen: set[str] = set()
+
+        cards = soup.select('.card-edital-grupo')
+        if cards:
+            for card in cards:
+                heading = card.select_one('h4.titulo-pai')
+                anchor = card.select_one('a.btn-download-principal[href]')
+                if not heading or not anchor:
+                    self.diagnostics.append('Card FACEPE incompleto; verificar estrutura.')
+                    continue
+                link = urljoin(self.config.pagina_editais, anchor['href'])
+                if urlsplit(link).hostname not in {'www.facepe.br', 'www2.facepe.br', 'facepe.br'} or link in seen:
+                    continue
+                title = heading.get_text(' ', strip=True)
+                number = re.search(r'(\d{1,3}/\d{4})', title)
+                rest = re.sub(r'^.*?Edital\s+Facepe\s*n[º°o]?\s*\d{1,3}/\d{4}\s*[-–—:]?\s*', '', title, flags=re.I)
+                if number and rest != title:
+                    title = f'Edital nº {number.group(1)} — {rest}'
+                seen.add(link)
+                items.append(dict(titulo=title, orgao=self.config.nome, fonte=self.config.sigla,
+                                  uf=self.config.uf, categoria=self._infer_categoria(title), link=link,
+                                  resumo=title, publico_alvo='Público-alvo não confirmado no edital oficial',
+                                  data_abertura=None, data_expiracao=None, status="pendente_revalidacao", bloqueio_recuperacao_prazo=True))
+            if not items:
+                raise SourceParseError('FACEPE: nenhum card oficial reconhecido')
+            self.diagnostics.append('Diretório: inscrições e retificações exigem validação documental por edital.')
+            return items
+        if not soup.select('h5 a[href]'):
+            raise SourceParseError('FACEPE: estrutura do diretório não reconhecida')
 
         for heading in soup.select('h5 a[href]'):
             title = heading.get_text(' ', strip=True)
@@ -66,7 +97,9 @@ class FACEPESource(BaseSource):
                     'categoria': self._infer_categoria(title),
                     'link': full_href,
                     'resumo': title,
-                    'publico_alvo': self._infer_publico_alvo(title),
+                    'publico_alvo': 'Público-alvo não confirmado no edital oficial',
+                    'bloqueio_recuperacao_prazo': True,
+                    'status': 'pendente_revalidacao',
                     'data_abertura': publication,
                     'data_expiracao': None,
                 }

@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 from pathlib import Path
 
@@ -15,6 +15,7 @@ from src.services.normalize_service import NormalizeService
 from src.services.publication_queue_service import PublicationQueueService, published_feed_ids
 from src.services.render_service import RenderService
 from src.services.capes_review import apply_decisions
+from src.services.editorial_release import apply_releases, read_releases
 from src.services.recovered_deadlines import read_documented_deadlines, reconcile_documented_deadlines
 from src.services.repost_service import RepostService
 from src.services.scraper_service import ScraperService
@@ -326,6 +327,7 @@ def main() -> None:
     for item in merged_payload:
         if str(item.get('id') or '') in known_feed_ids:
             item['instagram_feed_publicado'] = True
+    logger.info("Revisões editoriais de vigência: %s", apply_releases(merged_payload, read_releases(), now))
     rebuild_captions(merged_payload, render_service)
     expired_count = mark_expired(merged_payload, today)
     active_payload, expired_payload = prune_expired_editais(merged_payload, today)

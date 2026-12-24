@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 import re
 from collections.abc import Iterable
@@ -23,7 +23,21 @@ class DedupService:
         by_id = existing.get('by_id', {})
         by_alias = existing.get('by_alias', {})
 
+        published_facepe_paths = {
+            urlsplit(row.get('link') or '').path: row['id']
+            for row in by_id.values()
+            if row.get('fonte') == 'FACEPE' and (row.get('instagram_feed_publicado') or row.get('instagram_feed_media_id'))
+            and urlsplit(row.get('link') or '').hostname in {'www.facepe.br', 'www2.facepe.br', 'facepe.br'}
+        }
         for edital in incoming:
+            facepe_url = urlsplit(edital.link)
+            if edital.fonte == 'FACEPE' and facepe_url.hostname in {'www.facepe.br', 'www2.facepe.br', 'facepe.br'}:
+                old_id = published_facepe_paths.get(facepe_url.path)
+                if old_id and old_id != edital.id:
+                    # Keep the original published record and history. Never
+                    # create a new feed candidate for a mirror of the same PDF.
+                    counters['deduplicados_por_chave'] += 1
+                    continue
             previous = by_id.get(edital.id)
             matched_by_alias = False
 

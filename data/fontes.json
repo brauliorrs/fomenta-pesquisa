@@ -199,12 +199,12 @@
     "sigla": "FACEPE",
     "uf": "PE",
     "site_oficial": "https://www.facepe.br",
-    "pagina_editais": "https://www2.facepe.br/editais/todos/",
+    "pagina_editais": "https://www2.facepe.br/editais/todos/?c=aberto",
     "tipo_coleta": "html",
     "ativo": true,
     "parser": "generic",
     "selectors": {
-      "item": "h5 a"
+      "item": ".card-edital-grupo"
     }
   },
   {
@@ -446,12 +446,12 @@
     "sigla": "FAPERN",
     "uf": "RN",
     "site_oficial": "https://www.fapern.rn.gov.br",
-    "pagina_editais": "https://www.fapern.rn.gov.br/",
-    "tipo_coleta": "api",
+    "pagina_editais": "https://www.fapern.rn.gov.br/documentos/Editais/",
+    "tipo_coleta": "html",
     "ativo": true,
     "parser": "generic",
     "selectors": {
-      "item": "wp-json materia"
+      "item": "a.document-link"
     }
   },
   {
