@@ -327,18 +327,49 @@ class TestOpportunityGuard(unittest.TestCase):
         self.assertTrue(opportunity_gate(record,NOW)[0])
 
     def test_game_dev_quest_cadastro_quarentenado_e_historico_preservado(self):
+        import csv
         import json
         from pathlib import Path
-        data=json.loads((Path(__file__).resolve().parents[1] /
-                         'data/editais.json').read_text(encoding='utf-8'))
-        row=next(x for x in data if x['id']=='fundacao_de_apoio_a_pesquisa_do_estado_d_3b688abf')
-        self.assertTrue(row['instagram_feed_publicado'])
-        self.assertTrue(row['instagram_feed_media_id'])
-        self.assertFalse(row['pronto_para_postagem'])
-        self.assertTrue(row['revisao_humana_obrigatoria'])
-        self.assertEqual(row['categoria'],'inovacao')
-        self.assertIn('não confirmado',row['publico_alvo'])
-        self.assertFalse(opportunity_gate(row,NOW)[0])
+        from src.main import prune_expired_editais
+        from src.services.history_service import prune_history_rows
+        from src.services.published_editorial_guard import published_repost_block_reason
+        from src.publish_pending import eligible_for_publication
+        root = Path(__file__).resolve().parents[1]
+        key = 'fundacao_de_apoio_a_pesquisa_do_estado_d_3b688abf'
+        # Snapshot do estado documentado em bef7955 (18/12/2026).
+        # A ausência no catálogo ativo após o vencimento é esperada.
+        historical = {
+            'id': key, 'titulo': 'Governo da Paraíba abre inscrições para a 3ª edição do Game Dev Quest',
+            'fonte': 'FAPESQ', 'categoria': 'inovacao',
+            'publico_alvo': 'Público-alvo não confirmado no edital oficial',
+            'data_expiracao': '2026-12-18', 'status': 'atualizado',
+            'instagram_feed_publicado': True, 'instagram_feed_media_id': '18074234120505453',
+            'pronto_para_postagem': False, 'revisao_humana_obrigatoria': True,
+        }
+        data = json.loads((root / 'data/editais.json').read_text(encoding='utf-8-sig'))
+        row = next((x for x in data if x['id'] == key), None)
+        if row is not None:
+            self.assertTrue(row['instagram_feed_publicado'])
+            self.assertTrue(row['instagram_feed_media_id'])
+            self.assertFalse(row['pronto_para_postagem'])
+            self.assertTrue(row['revisao_humana_obrigatoria'])
+            self.assertEqual(row['categoria'], 'inovacao')
+            self.assertIn('não confirmado', row['publico_alvo'])
+        with (root / 'data/historico_postagens.csv').open(encoding='utf-8-sig', newline='') as f:
+            history = list(csv.DictReader(f))
+        self.assertTrue(any(x['edital_id'] == key and x['status'] == 'success'
+                            and x['feed_media_id'] == historical['instagram_feed_media_id']
+                            for x in history))
+        active, expired = prune_expired_editais([historical], '2026-12-19')
+        self.assertEqual(active, [])
+        self.assertEqual([x['id'] for x in expired], [key])
+        self.assertEqual(prune_history_rows(history, active), history)
+        # Mesmo reintroduzido com prazo futuro e flag indevida, não publicar.
+        future = {**historical, 'status': 'novo', 'data_expiracao': '2099-12-31',
+                  'pronto_para_postagem': True}
+        self.assertFalse(opportunity_gate(future, NOW)[0])
+        self.assertTrue(published_repost_block_reason(future))
+        self.assertFalse(eligible_for_publication(future))
 
 
 

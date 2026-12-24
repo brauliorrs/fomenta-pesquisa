@@ -48,7 +48,7 @@ class PublishedEditorialGuardTests(unittest.TestCase):
         self.assertTrue(all(not x['liberar_repostagem'] for x in rows.values()))
         self.assertTrue(all(x['motivo'] and x['fonte'] for x in rows.values()))
         self.assertTrue(set(rows).issubset(self.historical_by_id))
-        self.assertTrue(set(self.by_id).intersection(rows))
+        # Registros históricos podem sair integralmente do catálogo ativo.
         self.assertTrue(all(
             self.historical_by_id[key]['publicado_feed'] for key in rows
         ))
