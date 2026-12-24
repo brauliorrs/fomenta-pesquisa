@@ -1,10 +1,10 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-19T14:11:16.954839-03:00",
+  "gerado_em": "2026-12-24T15:56:26.545048-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
-  "catalogo_total": 262,
-  "sem_prazo": 210,
+  "catalogo_total": 264,
+  "sem_prazo": 211,
   "elegiveis_para_visita": 189,
   "visitados_elegiveis": 188,
   "pendentes_de_visita_elegiveis": 1,
@@ -12,18 +12,18 @@
     "fundacao_de_amparo_a_ciencia_e_tecnologi_d96f3a3d"
   ],
   "excluidos_da_visita_por_filtro_editorial": {
-    "bloqueio_editorial_a_conferir": 13,
+    "bloqueio_editorial_a_conferir": 14,
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
-  "novos_links_visitados_nesta_execucao": 0,
-  "ids_primeira_visita": [],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 1,
-  "ids_acesso_recuperado": [
-    "instituto_serrapilheira_10a_chamada_publ_888e0d67"
+  "novos_links_visitados_nesta_execucao": 1,
+  "ids_primeira_visita": [
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_51cf0f5e"
   ],
-  "erros_de_acesso_ou_formato_atuais": 76,
-  "fontes_sem_prazo_extraivel_atuais": 59,
+  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
+  "ids_acesso_recuperado": [],
+  "erros_de_acesso_ou_formato_atuais": 74,
+  "fontes_sem_prazo_extraivel_atuais": 60,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -39,11 +39,11 @@
       "visitados": 2
     },
     "CAPES": {
-      "elegiveis_para_visita": 6,
+      "elegiveis_para_visita": 7,
       "excluidos_da_auditoria": 4,
-      "sem_prazo": 10,
-      "sem_prazo_extraivel": 6,
-      "visitados": 6
+      "sem_prazo": 11,
+      "sem_prazo_extraivel": 7,
+      "visitados": 7
     },
     "CONFAP": {
       "elegiveis_para_visita": 23,
@@ -59,7 +59,9 @@
       "ainda_nao_visitados": 1,
       "elegiveis_para_visita": 18,
       "excluidos_da_auditoria": 1,
-      "falha_de_acesso_ou_formato": 17,
+      "falha_de_acesso_ou_formato": 16,
+      "outra_classificacao": 1,
+      "primeira_visita_nesta_execucao": 1,
       "sem_prazo": 19,
       "visitados": 17
     },
@@ -96,11 +98,11 @@
       "visitados": 2
     },
     "FAPERN": {
-      "elegiveis_para_visita": 28,
-      "excluidos_da_auditoria": 10,
-      "falha_de_acesso_ou_formato": 28,
+      "elegiveis_para_visita": 27,
+      "excluidos_da_auditoria": 11,
+      "falha_de_acesso_ou_formato": 27,
       "sem_prazo": 38,
-      "visitados": 28
+      "visitados": 27
     },
     "FAPESB": {
       "elegiveis_para_visita": 12,
@@ -158,7 +160,6 @@
       "visitados": 23
     },
     "SERRAPILHEIRA": {
-      "acesso_recuperado_na_execucao": 1,
       "elegiveis_para_visita": 15,
       "outra_classificacao": 1,
       "prazo_encerrado": 10,
@@ -168,5 +169,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "122a3b18b70414db785e63646af9965f76915587a984cbc6be799f53daa91f71"
+  "catalogo_sha256": "11bb7916ae02344d995d4f1f470a416ce9dfa5e8d4119464242a3137935f87bc"
 }

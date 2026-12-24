@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "gerado_em": "2026-12-19T14:11:16.954839-03:00",
+  "gerado_em": "2026-12-24T15:56:26.545048-03:00",
   "sumario": {
-    "candidatos_para_validacao": 1,
+    "candidatos_para_validacao": 2,
     "rejeitados_por_ambiguidade": {},
     "publicacoes_autorizadas": 0
   },
@@ -26,8 +26,28 @@
       ],
       "publicacao_autorizada": false,
       "alteracao_do_catalogo_autorizada": false
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_51cf0f5e": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_51cf0f5e",
+      "fonte": "FACEPE",
+      "titulo": "Edital nº 40/2026 — Programa de Bolsas Pernambucanas de Produtividade: Interiorização",
+      "link_catalogado": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_40_2026_PBPP_Interior_2027-1.pdf",
+      "documento_consultado": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_40_2026_PBPP_Interior_2027-1.pdf",
+      "prazo_candidato": "2027-02-12",
+      "fase_inferida_a_conferir": "submissao_proposta",
+      "trecho_documental": "Limite para submissão (Sistema AgilFAP) 12/02/2027",
+      "ultima_verificacao": "2026-12-24T15:56:26.545048-03:00",
+      "decisao": "AGUARDANDO_CONFIRMACAO_EDITORIAL",
+      "pendencias": [
+        "comprovar_edital_e_fase",
+        "verificar_erratas_e_ultima_versao",
+        "identificar_publico_alvo",
+        "confirmar_hora_e_fuso"
+      ],
+      "publicacao_autorizada": false,
+      "alteracao_do_catalogo_autorizada": false
     }
   },
   "observacao": "Candidato não é prazo oficial confirmado. Apenas o ledger documental aprovado é reconciliado sob HOLD.",
-  "catalogo_sha256": "122a3b18b70414db785e63646af9965f76915587a984cbc6be799f53daa91f71"
+  "catalogo_sha256": "11bb7916ae02344d995d4f1f470a416ce9dfa5e8d4119464242a3137935f87bc"
 }
