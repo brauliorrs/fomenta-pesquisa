@@ -1,5 +1,5 @@
 {
-  "auditado_em": "2026-12-24T09:33:39.600500-03:00",
+  "auditado_em": "2026-12-24T09:52:42.382896-03:00",
   "escopo": "Auditoria documental dirigida; não representa coleta integral de todas as fontes.",
   "fontes": {
     "FACEPE": {
@@ -1928,5 +1928,53 @@
         "sem_prazo_anterior": 14
       }
     ]
+  },
+  "triagem_permanente_2026": {
+    "arquivo": "data/triagem_estadual_documentada.json",
+    "FACEPE": {
+      "cards_total": 63,
+      "cards_2026": 33,
+      "encerrados_para_novas_inscricoes": 29,
+      "aprovados_novos": 2,
+      "ja_publicado_vigente": 1,
+      "pendente": 1,
+      "observacao": "Edital 40/2026 com ano de abertura contraditório. Demais 30 cards de anos anteriores permanecem em revisão."
+    },
+    "FAPERN": {
+      "pastas_total": 43,
+      "pastas_2026": 21,
+      "encerrados_para_novas_inscricoes": 19,
+      "pendentes_2026": [
+        "10/2026: convocação conjunta; confirmar termos específicos",
+        "12/2026: mais de um documento de abertura; confirmar todas as rodadas"
+      ],
+      "pastas_2025_pendentes": 22,
+      "observacao": "Resultados de 2025 consultados em parte; não equivalem à revisão integral de anexos e retificações."
+    },
+    "FAPESQ": {
+      "url_anterior": "https://fapesq.rpp.br/noticias/@@electoral_period_blocked",
+      "url": "https://fapesq.rpp.br/noticias/editais-com-prazo-de-submissao-de-propostas-aberto",
+      "status": "cobertura_parcial",
+      "chamadas_com_titulo": 4,
+      "links_sem_titulo": 13,
+      "classificacoes": [
+        {
+          "edital": "FOREST 2026",
+          "estado": "fase posterior; pré-propostas até 02/12/2026, propostas completas até 02/06/2027"
+        },
+        {
+          "edital": "72/2026",
+          "estado": "encerrado; retificação de 18/12 mantém prazo de inscrições 18/12/2026 às 17h"
+        },
+        {
+          "edital": "71/2026",
+          "estado": "fase 1 encerrada; fase 2 agendada 01/04–30/04/2027 às 17h"
+        },
+        {
+          "edital": "33/2026",
+          "estado": "aprovado para publicação; prazo 11/01/2027 17h, retificação 08/10/2026; público restrito a equipes de unidades prisionais da PB"
+        }
+      ]
+    }
   }
 }

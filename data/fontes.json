@@ -329,7 +329,7 @@
     "sigla": "FAPESQ",
     "uf": "PB",
     "site_oficial": "https://fapesq.rpp.br",
-    "pagina_editais": "https://fapesq.rpp.br/noticias/@@electoral_period_blocked",
+    "pagina_editais": "https://fapesq.rpp.br/noticias/editais-com-prazo-de-submissao-de-propostas-aberto",
     "tipo_coleta": "html",
     "ativo": true,
     "parser": "generic",

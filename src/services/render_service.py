@@ -18,6 +18,9 @@ class RenderService:
         self.normalize_service = NormalizeService()
 
     def build_caption(self, edital: Edital) -> str:
+        if edital.status == 'encerrado' and edital.bloqueio_recuperacao_prazo:
+            return (f'Inscrições encerradas: {self._preferred_title(edital)}\n\n'
+                    f'Documento oficial: {edital.prazo_fonte_documental or edital.link}')
         prazo = self._format_date(edital.data_expiracao)
         abertura = self._format_date(edital.data_abertura)
         urgency = self._build_urgency_label(edital.data_expiracao)
@@ -85,11 +88,12 @@ class RenderService:
         return '\n'.join(lines)
 
     def build_card_fields(self, edital: Edital) -> dict[str, str]:
+        closed = edital.status == 'encerrado' and edital.bloqueio_recuperacao_prazo
         return {
             'card_header': self._build_card_header(edital),
             'card_title': self._build_card_title(edital),
-            'card_deadline': self._build_card_deadline(edital.data_expiracao),
-            'card_summary': self._build_card_summary(edital),
+            'card_deadline': 'INSCRIÇÕES ENCERRADAS' if closed else self._build_card_deadline(edital.data_expiracao),
+            'card_summary': 'Consulte o documento oficial para acompanhar a seleção.' if closed else self._build_card_summary(edital),
             'card_handle': '@editais.pesquisa',
             'card_footer_note': 'Link do edital e detalhes abaixo.',
         }

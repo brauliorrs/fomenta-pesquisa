@@ -17,6 +17,7 @@ from src.models import Edital, SourceConfig
 from src.services.normalize_service import NormalizeService
 from src.services.opportunity_guard import is_listing_page
 from src.services.deadline_evidence import extract_registration_deadlines
+from src.services.state_review import read_reviews as read_state_reviews, review_items
 from src.services.capes_review import pending, read_reviews, review
 from src.services.federal_opportunities import enrich_federal, cnpq_primary_pdf_link, recover_cnpq_pdf
 from src.utils.dates import parse_date
@@ -108,6 +109,7 @@ class ScraperService:
         self.source_health: dict[str, dict[str, Any]] = {}
         self._detail_errors: list[str] = []
         self._capes_rules = read_reviews()
+        self._state_rules = read_state_reviews()
         self._capes_decisions: list[dict] = []
 
     def _build_source(self, config: SourceConfig):
@@ -186,6 +188,11 @@ class ScraperService:
                 health['encontrados'] = len(raw_items)
                 health['diagnosticos'] = list(getattr(source, 'diagnostics', []))
                 self.logger.info('Fonte %s retornou %s itens', config.sigla, len(raw_items))
+                if config.sigla in {'FAPERN', 'FACEPE'}:
+                    raw_items, decisions = review_items(config.sigla, raw_items, self._state_rules, current_date)
+                    health['classificacoes_estaduais'] = decisions
+                    health['encerrados_documentados'] = sum(d['estado'] == 'encerrado' for d in decisions)
+                    health['diagnosticos'].extend(d['motivo'] for d in decisions if d['estado'] == 'pendente_revalidacao')
                 for item in raw_items:
                     if is_listing_page(item.get('titulo'), item.get('link')):
                         self.logger.info('Listagem ignorada como edital: %s', item.get('titulo'))
@@ -209,7 +216,7 @@ class ScraperService:
                     health['sem_prazo'] += int(not edital.data_expiracao)
                     if edital.bloqueio_recuperacao_prazo and edital.prazo_fonte_documental:
                         health['recuperados_documentalmente'].append({'link': edital.link, 'documento': edital.prazo_fonte_documental, 'prazo': edital.data_expiracao})
-                if not raw_items:
+                if not health['encontrados']:
                     # Nos parsers federais, zero somente com mensagem oficial
                     # explicita de ausencia. Nos demais, zero e inconclusivo.
                     health['status'] = ('sem_oportunidades' if config.sigla in {'CAPES', 'CNPQ'}
@@ -222,6 +229,9 @@ class ScraperService:
                                     else 'falha_extracao')
                 health['erro'] = str(exc)[:500]
                 errors.append({'fonte': config.sigla, 'erro': str(exc)})
+            if config.sigla in {'FACEPE', 'FAPERN'} and 'classificacoes_estaduais' not in health:
+                _, decisions = review_items(config.sigla, [], self._state_rules, current_date)
+                health['classificacoes_estaduais'] = decisions
             if config.sigla == 'CAPES':
                 # Uma chamada auditada com janelas não deve manter data antiga
                 # se desaparecer do diretório (ou se o acesso falhar).
@@ -266,7 +276,7 @@ class ScraperService:
             return item
 
         source = self.normalize_service.clean_text(item.get('fonte')).upper()
-        if source in {'FACEPE', 'FAPERN'} and item.get('bloqueio_recuperacao_prazo'):
+        if source in {'FACEPE', 'FAPERN', 'FAPESQ'} and item.get('bloqueio_recuperacao_prazo'):
             # O diretório comprova existência, não inscrição ou elegibilidade.
             return item
         response = self._request(link)

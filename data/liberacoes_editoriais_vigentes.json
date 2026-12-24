@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "auditado_em": "2026-12-24T09:32:36.665844-03:00",
+  "auditado_em": "2026-12-24T09:51:25.101495-03:00",
   "registros": {
     "conselho_nacional_de_desenvolvimento_cie_648e9f22": {
       "decisao": "APROVADO",
@@ -572,6 +572,31 @@
         }
       ],
       "id_historico": "fundacao_de_amparo_a_ciencia_e_tecnologi_e3276423"
+    },
+    "fundacao_de_apoio_a_pesquisa_do_estado_d_d0266329": {
+      "decisao": "APROVADO",
+      "fonte": "FAPESQ",
+      "link": "https://fapesq.rpp.br/editais/2026/edital-no-33-2026-selecao-de-equipes-para-o-programa-celso-furtado-de-inovacao-educacional-e-desenvolvimento-regional-no-sistema-prisional",
+      "inicio": "2026-06-29",
+      "prazo": "2027-01-11T17:00:00-03:00",
+      "fase": "Inscrição de equipes de pesquisa",
+      "publico_alvo": "Equipes vinculadas a unidades prisionais da Paraíba: 4 a 6 reeducandos matriculados na EJA (ciclos IV a VI), um professor mentor atuante na unidade e indicação de um suplente. O mentor inscreve a equipe; observam-se os itens 3 a 5.",
+      "resumo": "Seleção de 10 equipes com projetos de pesquisa e inovação educacional no sistema prisional, em cinco eixos temáticos do Programa Celso Furtado. Inscrições gratuitas pelo SIGFAPESQ até 11/01/2027 às 17h, conforme retificação de 08/10/2026.",
+      "documento": "https://fapesq.rpp.br/editais/editais-2026/08_10_26-edital-no-33-2026-processo-de-selecao-de-equipes-para-o-programa-celso-furtado-no-sistema-prisional-retificado-em-08-10-2026.pdf",
+      "evidencias": [
+        {
+          "url": "https://fapesq.rpp.br/noticias/editais-com-prazo-de-submissao-de-propostas-aberto",
+          "sha256": "553f3e3a96a61f85f89afb8fee907ca969ccdeed82919434f2c4cf09a160ee85"
+        },
+        {
+          "url": "https://fapesq.rpp.br/editais/2026/edital-no-33-2026-selecao-de-equipes-para-o-programa-celso-furtado-de-inovacao-educacional-e-desenvolvimento-regional-no-sistema-prisional",
+          "sha256": "84f57b3e257991ad8650b5590a094a905c39bbf417f6a63b24e40dd0fcd19d42"
+        },
+        {
+          "url": "https://fapesq.rpp.br/editais/editais-2026/08_10_26-edital-no-33-2026-processo-de-selecao-de-equipes-para-o-programa-celso-furtado-no-sistema-prisional-retificado-em-08-10-2026.pdf",
+          "sha256": "684ae751ab8507fb274573c032f891684b81aad23062ac5de09acdc0e0685042"
+        }
+      ]
     }
   }
 }

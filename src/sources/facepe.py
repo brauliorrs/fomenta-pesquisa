@@ -6,6 +6,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 from bs4 import NavigableString, Tag
 
+from src.services.state_review import card_digest
 from src.sources.base_source import BaseSource, SourceParseError
 
 
@@ -53,7 +54,8 @@ class FACEPESource(BaseSource):
                 items.append(dict(titulo=title, orgao=self.config.nome, fonte=self.config.sigla,
                                   uf=self.config.uf, categoria=self._infer_categoria(title), link=link,
                                   resumo=title, publico_alvo='Público-alvo não confirmado no edital oficial',
-                                  data_abertura=None, data_expiracao=None, status="pendente_revalidacao", bloqueio_recuperacao_prazo=True))
+                                  data_abertura=None, data_expiracao=None, status="pendente_revalidacao", bloqueio_recuperacao_prazo=True,
+                                  _state_listing_sha=card_digest(card, self.config.pagina_editais)))
             if not items:
                 raise SourceParseError('FACEPE: nenhum card oficial reconhecido')
             self.diagnostics.append('Diretório: inscrições e retificações exigem validação documental por edital.')

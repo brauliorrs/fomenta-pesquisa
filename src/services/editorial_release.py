@@ -41,6 +41,8 @@ def official(source, url):
         return p.hostname == 'www.gov.br' and p.path.startswith('/' + source.lower() + '/pt-br/')
     if source == 'FACEPE':
         return p.hostname in {'www.facepe.br', 'www2.facepe.br', 'facepe.br'}
+    if source == 'FAPESQ':
+        return p.hostname == 'fapesq.rpp.br' and (p.path.startswith('/editais/') or p.path == '/noticias/editais-com-prazo-de-submissao-de-propostas-aberto')
     if source == 'FAPERN':
         return p.hostname in {'www.fapern.rn.gov.br', 'fapern.rn.gov.br'}
     return False

@@ -1,0 +1,1010 @@
+{
+  "schema_version": 1,
+  "auditado_em": "2026-12-24",
+  "escopo": "Novas inscrições no diretório consultado; não confundir vigência ou etapa posterior com candidatura.",
+  "registros": [
+    {
+      "fonte": "FACEPE",
+      "edital": "01/2026",
+      "link": "https://www.facepe.br/wp-content/uploads/2026/01/Edital_FACEPE_01_2026_PIBIC_2026.pdf",
+      "aliases": [],
+      "lista_sha256": "3149d6f6e5f2209176d0aadd126ed0307553ebfaec72b02893b4e95d18a085c5",
+      "prazo": "2026-03-13",
+      "documento": "https://www.facepe.br/wp-content/uploads/2026/01/Edital_FACEPE_01_2026_PIBIC_2026.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/01/Edital_FACEPE_01_2026_PIBIC_2026.pdf",
+          "tipo": "pdf",
+          "sha256": "45780d22eb4e9474330045bd75a66dda095047c15efb81d98b69cda55d30008e"
+        },
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/04/Edital_FACEPE_01_2026_PIBIC_2026___Resultado_da_Etapa_I__Enquadramento_.pdf",
+          "tipo": "pdf",
+          "sha256": "477863d21e549a52e82eb652da0a9a865b02c0db1d71008a5a0be830f200e555"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "02/2026",
+      "link": "https://www.facepe.br/wp-content/uploads/2026/02/FACEPE_Premio_CONFAP_2026_02.pdf",
+      "aliases": [],
+      "lista_sha256": "9097485255ba9e4f7850d4e0a5bafad8505eae49cd01121e9eaacc5748324dc9",
+      "prazo": "2026-03-06",
+      "documento": "https://www.facepe.br/wp-content/uploads/2026/02/ERRATA-EDITAL-02_2026-1.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/02/FACEPE_Premio_CONFAP_2026_02.pdf",
+          "tipo": "pdf",
+          "sha256": "ef1fef55efa7cddae31d0a273c13c2b28e0a3d0148dfe332127237f8592bddfa"
+        },
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/02/ERRATA-EDITAL-02_2026-1.pdf",
+          "tipo": "pdf",
+          "sha256": "9c3891fa15a8697969125edb79db664e68b33c8f0503ddeb97c66bada76f6341"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "03/2026",
+      "link": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_FACEPE_03_2026_JornadaPIBIC_e_PRF.pdf",
+      "aliases": [],
+      "lista_sha256": "e7610f2b5c35779952862b14eb484b6010541094033d665e68fcce5061a47c1f",
+      "prazo": "2026-04-30",
+      "documento": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_FACEPE_03_2026_JornadaPIBIC_e_PRF.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_FACEPE_03_2026_JornadaPIBIC_e_PRF.pdf",
+          "tipo": "pdf",
+          "sha256": "72edcdbe92cf9bcfd90e752b661062cde10a14d992c33c23ce91958c9ef7f3a0"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "04/2026",
+      "link": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_04_2026_Conexão-PE-Sichuan-1.pdf",
+      "aliases": [],
+      "lista_sha256": "29cb991627e7031d0a685956c142a7ae5fd947f3451caa458e1874f24e3babd8",
+      "prazo": "2026-04-12",
+      "documento": "https://www.facepe.br/wp-content/uploads/2026/02/Rodada-1-Edital-04-2026-Conexão-PE-Sichuan.pdf",
+      "motivo": "Inscrição inicial/rodada documentada encerrada; fase posterior não constitui nova oportunidade para candidatos. Nova rodada independente exige revisão.",
+      "evidencias": [
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_04_2026_Conexão-PE-Sichuan-1.pdf",
+          "tipo": "pdf",
+          "sha256": "0dfc807ec46ce1627b620c77b23b237fb42b016dcb0c8a5a6c67dc72809cfb0b"
+        },
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/04/Resultado-Final-Edital-04-2026-Conexão-PE-Sichuan-Rodada-1-1.pdf",
+          "tipo": "pdf",
+          "sha256": "d758bca4b076a16581f2cff6fe1857e15112a2524ac855c64805e7791682c5aa"
+        },
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/02/Rodada-1-Edital-04-2026-Conexão-PE-Sichuan.pdf",
+          "tipo": "pdf",
+          "sha256": "a05060b2875155444d4680b3b278e436793e13c9d7852370100c044389c99d20"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "06/2026",
+      "link": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pernambucanas-Inovadoras-5.pdf",
+      "aliases": [],
+      "lista_sha256": "4ae1b5d0eeed637f5810ba3152e01bcc6ddeb22440ee35978cf7fd550da7d177",
+      "prazo": "2026-05-11",
+      "documento": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pernambucanas-Inovadoras-5.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pernambucanas-Inovadoras-5.pdf",
+          "tipo": "pdf",
+          "sha256": "e7640c93dbc751fa16aca30297ab3d8d97f94c48bc102ae277b3bbd55e89425d"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/05/Enquadramento____Modelo__Resultado_Preliminar___Edital___4_-1.pdf",
+          "tipo": "pdf",
+          "sha256": "380a01eb3f9cf6e63a6cd41ffa22e3716007aa7c7ee274ff5b7afb882f0dae73"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "07/2026",
+      "link": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pró-Startups-Mulheres-2.pdf",
+      "aliases": [],
+      "lista_sha256": "1093d8351354949dc75721d08f1c0f510f9f48fd4a97d6d3b67594be14151c63",
+      "prazo": "2026-06-01",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/05/Prorrogacao-Cronograma-_-Edital-07_2026-Pro-Startups-Mulheres-que-Inovam.docx-Google-Docs.pdf",
+      "motivo": "Inscrição inicial/rodada documentada encerrada; fase posterior não constitui nova oportunidade para candidatos. Nova rodada independente exige revisão.",
+      "evidencias": [
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pró-Startups-Mulheres-2.pdf",
+          "tipo": "pdf",
+          "sha256": "ac99ab40437482c9b6fa374e386a797bfc08561993905a263ee19f48a0d24ff9"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/05/Prorrogacao-Cronograma-_-Edital-07_2026-Pro-Startups-Mulheres-que-Inovam.docx-Google-Docs.pdf",
+          "tipo": "pdf",
+          "sha256": "05dd898d161ea885aed2429228538ccdb2851ec94155de866d3f0ae9ef33c5cf"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "08/2026",
+      "link": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Compet-Mulheres-31.pdf",
+      "aliases": [],
+      "lista_sha256": "56f53944a0fc4767126f01e21dda9788a80e091d287963e21417a4a7d7547d5a",
+      "prazo": "2026-06-08",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/05/Prorrogacao-Cronograma-_-Edital-08_2026-Compet-Mulheres.docx-CORRETO.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Compet-Mulheres-31.pdf",
+          "tipo": "pdf",
+          "sha256": "e4fe6fcc4ea4cdb222bd6d1da75427eb3a25aeb66f7d502a7d41ef7b769550ee"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/05/Prorrogacao-Cronograma-_-Edital-08_2026-Compet-Mulheres.docx-CORRETO.pdf",
+          "tipo": "pdf",
+          "sha256": "f0fd2642b5a36e1070c1b81a742b69b7321c374710c5447317eb09d330c45e6e"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "09/2026",
+      "link": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_PBPP_09_2026-2.pdf",
+      "aliases": [],
+      "lista_sha256": "03efe8df93e4c5cec27d6d39be49c1e0f09fee696e4f5c463e736f9d5e154685",
+      "prazo": "2026-05-01",
+      "documento": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_PBPP_09_2026-2.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_PBPP_09_2026-2.pdf",
+          "tipo": "pdf",
+          "sha256": "d98b30b47db374ed8e273df4822ef081965379313c7c0085ec394c14fecf848f"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/08/Edital-FACEPE-09-2026-PBPP-Int-Convocacao-da-Lista-de-Espera.pdf",
+          "tipo": "pdf",
+          "sha256": "591128b79c15899526e4e80cd85e0a7957ec2b19a5a144193c53cdef4901e946"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/05/Edital_FACEPE_09_2026_PBPP_Int_2026___Resultado_da_Etapa_I__enquadramento_-1.pdf",
+          "tipo": "pdf",
+          "sha256": "56c72fdb83e8c5ad3ef9f45357b482891e510724f75d15ff095a4690a24efb53"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "10/2026",
+      "link": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_Catedras__FACEPE.pdf",
+      "aliases": [],
+      "lista_sha256": "2571545851fba785eb66ea129f9ac874434a24e2b2ffcc176080e6c7a3a7d038",
+      "prazo": "2026-05-15",
+      "documento": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_Catedras__FACEPE.pdf",
+      "motivo": "Cátedras franco-brasileiras: prazo de inscrição 15/05/2026; vigência do projeto não é prazo de inscrição.",
+      "evidencias": [
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_Catedras__FACEPE.pdf",
+          "tipo": "pdf",
+          "sha256": "5938c269415463eef508944f514245349c1a4ced5b70cd6f5036ed8e35ed1398"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "11/2026",
+      "link": "https://www.facepe.br/wp-content/uploads/2026/04/2026.04.06_Global_PE_UK.pdf",
+      "aliases": [],
+      "lista_sha256": "69f29c29f115b99053d73f5190fe1a1fad0ad53e3f0f84b1be06c06280c5e091",
+      "prazo": "2026-04-22",
+      "documento": "https://www.facepe.br/wp-content/uploads/2026/04/2026.04.06_Global_PE_UK.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/04/2026.04.06_Global_PE_UK.pdf",
+          "tipo": "pdf",
+          "sha256": "94aa013b0c3e1bf4fcf5f79f56aa6c1a47b06898dcde6b05f697df1b188cce4b"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/05/Global-PE-UK_Enquadramento-da-Inscricao.docx-Google-Docs-1.pdf",
+          "tipo": "pdf",
+          "sha256": "eead4c854467868e22a1098c2383969b922a556b229a254fca3f83b2eb5af281"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "12/2026",
+      "link": "https://www.facepe.br/wp-content/uploads/2026/03/Edital-12-2026-BFP_2026-03-30FNAL-1.pdf",
+      "aliases": [],
+      "lista_sha256": "8dd0caa0765cd4262f3341747600fb0967c77514769ceb8c41ae6207bb38138e",
+      "prazo": "2026-05-31",
+      "documento": "https://www.facepe.br/wp-content/uploads/2026/03/Edital-12-2026-BFP_2026-03-30FNAL-1.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/03/Edital-12-2026-BFP_2026-03-30FNAL-1.pdf",
+          "tipo": "pdf",
+          "sha256": "39eaa1d2a9a4533780b3d1b4005390e286aad3661681834771591dc36dec75db"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "13/2026",
+      "link": "https://www.facepe.br/wp-content/uploads/2026/04/Edital-13_2026_PBPG_2026.2.docx-2.pdf",
+      "aliases": [],
+      "lista_sha256": "99dc997c82ed923bc1402c3e816d6dcaeb9dfaac45c007029048d36a31ca4fc8",
+      "prazo": "2026-05-29",
+      "documento": "https://www.facepe.br/wp-content/uploads/2026/04/Edital-13_2026_PBPG_2026.2.docx-2.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www.facepe.br/wp-content/uploads/2026/04/Edital-13_2026_PBPG_2026.2.docx-2.pdf",
+          "tipo": "pdf",
+          "sha256": "4d1575ff6e4f946ad63b888f094e5ce1779a933af88dbe880b3424643692737b"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/08/Edital_FACEPE_13-2026_PBPG_2026.2-Resultado-Complementar-Convocacao-da-Lista-de-Espera-Setembro.pdf",
+          "tipo": "pdf",
+          "sha256": "35ac8ef16db510296b6538fc4b26337bcde210c5efb3325ffa6045a5b42400e3"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "14/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.04.28-Compet-Superior.pdf",
+      "aliases": [],
+      "lista_sha256": "a1b69985db4612912be0ec9f16a4eaa2924facb5b735391b400522379a4479f4",
+      "prazo": "2026-07-27",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/07/Prorrogacao-de-submissao-do-Edital-14.2026-COMPET-Superior-1.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.04.28-Compet-Superior.pdf",
+          "tipo": "pdf",
+          "sha256": "91d52f5c1a6846d87fef961c84ee49f93a5fbead8f77395452f0adadc6ed2f06"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/08/Resultado-Preliminar-do-Edital-FACEPE-n°-14_2026-–-COMPET-SUPERIOR.pdf",
+          "tipo": "pdf",
+          "sha256": "06f5d9bedfea67536b4cc833f26505509fa3bd550080ef4e2c21fc99af6bba68"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/07/Prorrogacao-de-submissao-do-Edital-14.2026-COMPET-Superior-1.pdf",
+          "tipo": "pdf",
+          "sha256": "b832f2db87307558df2ffb97da153630ddfd575fe6c80bcfaffe9ef948cb0575"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "15/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/07/Edital-15-2026-FACEPE-FAPESP-Final-1.pdf",
+      "aliases": [],
+      "lista_sha256": "37f06b51b6f873b6f282b40caa74cb99a004a3ee4ee987df446d4efb634c1676",
+      "prazo": "2026-08-31",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/07/Edital-15-2026-FACEPE-FAPESP-Final-1.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/07/Edital-15-2026-FACEPE-FAPESP-Final-1.pdf",
+          "tipo": "pdf",
+          "sha256": "8c7be59da7d0d836decae7a2abcc274ca945a28aecf052f631561b985ba4077f"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "16/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/05/Edital-FACEPE-16-2026-APQ-Maes-Cientistas-Pernambucanas_FINAL.docx-1.pdf",
+      "aliases": [],
+      "lista_sha256": "91bd242c2a8bc30565117b9c7bb6d2d4c13d7fa219de4dfa4d7d0c349d003026",
+      "prazo": "2026-09-01",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/08/Edital_FACEPE_16-2026-APQ-Maes-Cientistas-Pernambucanas-PRORROGACAO-1.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/05/Edital-FACEPE-16-2026-APQ-Maes-Cientistas-Pernambucanas_FINAL.docx-1.pdf",
+          "tipo": "pdf",
+          "sha256": "b4e23ef22ca6a85319b649421727d4f7f2b37bc08676a1e14ab23644bdb34a63"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/08/Edital_FACEPE_16-2026-APQ-Maes-Cientistas-Pernambucanas-PRORROGACAO-1.pdf",
+          "tipo": "pdf",
+          "sha256": "5ab5130623929c8596bb72972567fd3eedcc2d70a2c28a7d65610292a9f119a9"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/06/Errata_Edital_Maes.pdf",
+          "tipo": "pdf",
+          "sha256": "c52de98d4116e28a5f121f85bf1c7fd3d79ff58974b76ee49bbeb8541aaadfc7"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "17/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.05.27-Compet-Medio.pdf",
+      "aliases": [],
+      "lista_sha256": "ed2ab8b98e25db21a33af516ce79a7dcb821f1d7d1b263953588702851333b82",
+      "prazo": "2026-06-19",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.05.27-Compet-Medio.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.05.27-Compet-Medio.pdf",
+          "tipo": "pdf",
+          "sha256": "04d10cfed674b1c6c276f5b3af7b7deb052a85d860f0c94270fd17cef5507e03"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "18/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/06/Edital_FACEPE_SNCT-2026.pdf",
+      "aliases": [],
+      "lista_sha256": "c957bba8e2d20209842f76599f5dd7486bdfb09a113c23ce9c40529eac280aff",
+      "prazo": "2026-07-10",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/06/Edital_FACEPE_SNCT-2026.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/06/Edital_FACEPE_SNCT-2026.pdf",
+          "tipo": "pdf",
+          "sha256": "f3fb47d372d553e90d69069abe0605c95e9981e06a5977d99fa81e1ac6904b18"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "19/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/06/2026.06.07-Espacos-CRIA-1.pdf",
+      "aliases": [],
+      "lista_sha256": "fba185f4110316b2fece8c844416a278ee7f757e3210a43f1cd46098b04566e2",
+      "prazo": "2026-06-29",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/06/2026.06.07-Espacos-CRIA-1.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/06/2026.06.07-Espacos-CRIA-1.pdf",
+          "tipo": "pdf",
+          "sha256": "cb7c83060a7935802a56d2fce2765eb9a28135e984be4426661dfc6b07e6bfdf"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/06/2026.06.19-Espacos-CRIA-Anexo-I-Atualizado.pdf",
+          "tipo": "pdf",
+          "sha256": "b39641e3746a3c9a759ccc49c204edf2dc717826c99bd1b9be294b0a437d181d"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "20/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/06/PROFIX_20_2026.pdf",
+      "aliases": [],
+      "lista_sha256": "6952213908ebe6d1fceb125030ae31af7cf5c461063abb705bddb9d1d068f38d",
+      "prazo": "2026-08-23",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/06/PROFIX_20_2026.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/06/PROFIX_20_2026.pdf",
+          "tipo": "pdf",
+          "sha256": "f265b321bdeb39edee477702a611c10352f2bbacd2a2cdd22439fe285662ed61"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "22/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/07/2026.07.15-Global-PE-Espanha-Ajustado.pdf",
+      "aliases": [],
+      "lista_sha256": "4d8d742dd7db4ca92288b497a2a49d0e301621df21eec5baccbf9941c933d73e",
+      "prazo": "2026-07-27",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/07/2026.07.15-Global-PE-Espanha-Ajustado.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/07/2026.07.15-Global-PE-Espanha-Ajustado.pdf",
+          "tipo": "pdf",
+          "sha256": "101cb01ec3686f27d341c84ad8f0af9c76821c263b28e294ba0658111ba8f2af"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/07/Errata-15_07_2026.pdf",
+          "tipo": "pdf",
+          "sha256": "ebffeddeace956566a96fdf1109dc3f20007d79543623890a4993f9c920efb9a"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "23/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/07/2026.07.01-Desafios-Digitais-1.pdf",
+      "aliases": [],
+      "lista_sha256": "b358e89a41c87cd1a79d75a084c984a2cf5453d7cfacb5f6224da8a6e623a496",
+      "prazo": "2026-09-21",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.07-Desafios-Digitais-Ajustado-1.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/07/2026.07.01-Desafios-Digitais-1.pdf",
+          "tipo": "pdf",
+          "sha256": "fc4ea09f1251e0b349d2ed74369eff758f4a89832e902bcc7922e2f9998241c0"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.07-Desafios-Digitais-Ajustado-1.pdf",
+          "tipo": "pdf",
+          "sha256": "0bf5beae9a26e8f662b2790b22a99951e3ddd6ff59c41d52728d1891f82392cb"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "25/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.15-POM-SEPLAG-3.pdf",
+      "aliases": [],
+      "lista_sha256": "e9c57b1e37992912ea098578f32d15c07115ee6b2a1796cd20a72b502ba0699a",
+      "prazo": "2026-11-30",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.05_Edital_25.2026_Missoes.SEPLAG___Prorrogacao-1.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.15-POM-SEPLAG-3.pdf",
+          "tipo": "pdf",
+          "sha256": "ab3b791cd31da9ca45e2b66629ec7bbcb5a0e3d32d356765cb45b5106e78024d"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.05_Edital_25.2026_Missoes.SEPLAG___Prorrogacao-1.pdf",
+          "tipo": "pdf",
+          "sha256": "0772932819eea8b077db4b8ff35757934835a3fbb4ae0a3ac9e39198bf09dedb"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "26/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.24-Global-PE-Portugal.pdf",
+      "aliases": [],
+      "lista_sha256": "c3eb7fecfaf5c37d6d7ba04f059316fb234d620b33618a9e7050a6a2020aa086",
+      "prazo": "2026-09-16",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.24-Global-PE-Portugal.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.24-Global-PE-Portugal.pdf",
+          "tipo": "pdf",
+          "sha256": "0c2ffe91a3c5afc8b511e6a33d70273e16eb1a6237ac5f67b4d4af76dc7640c7"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "27/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.27-Solano-Trindade.pdf",
+      "aliases": [],
+      "lista_sha256": "36c78174411dd2972d84134f14884f7c78148a2885c69c3ee752528014944b37",
+      "prazo": "2026-09-28",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/09/2026.09.21-Solano-Trindade-Atualizado.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.27-Solano-Trindade.pdf",
+          "tipo": "pdf",
+          "sha256": "631d848928e0dd6875f75446b40c290951e3d7a6ea1f8ab5dba57de71bb1e944"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/09/2026.09.21-Solano-Trindade-Atualizado.pdf",
+          "tipo": "pdf",
+          "sha256": "0942683e02aff1432fac6b5d2c3e082a79bb5666f287948a287b0e9b6c1f4d3f"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "28/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/08/Edital_FACEPE___28_2026___APQ_Universal_Final__2_.pdf",
+      "aliases": [],
+      "lista_sha256": "c4d72e912efcf71dc4e4673a899e35a44dc5ebd9cc613251df27605b52c32ca5",
+      "prazo": "2026-09-16",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/09/ATENCAO-Prorrogacao-do-prazo-de-submissao-APQ-Universal.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/08/Edital_FACEPE___28_2026___APQ_Universal_Final__2_.pdf",
+          "tipo": "pdf",
+          "sha256": "852e833093869c1514e84fd6c37f1396a32dbd2caa6ec052c6c8d2abea22371b"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/09/ATENCAO-Prorrogacao-do-prazo-de-submissao-APQ-Universal.pdf",
+          "tipo": "pdf",
+          "sha256": "30b9a6c1aa45cc8aeae634168e0a0481f6a6bea31061816b51f58ad7e73ad723"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/09/Errata-Edital-APQ-Universal-2026-1-1.pdf",
+          "tipo": "pdf",
+          "sha256": "bb1f78f44acb454c967295d287b022c98de8cd8354caf5c409c900596cd460fb"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/08/ERRATA_AO_EDITAL_FACEPE_N__28_2026_Versao_final.pdf",
+          "tipo": "pdf",
+          "sha256": "f2c97803fb9fdfb1e1d38b1334750f83f5a93e4c2d912df815330db357c50833"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "30/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/09/Edital_30_2026_Redes__CAPES-1.pdf",
+      "aliases": [],
+      "lista_sha256": "1376e49a76066c631ae7d9c3d0033b12ab37b50f27587d120ef21cf961c31bce",
+      "prazo": "2026-10-13",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_30-2026-PDPG-Redes-CAPES-ADENDO_01-1.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/09/Edital_30_2026_Redes__CAPES-1.pdf",
+          "tipo": "pdf",
+          "sha256": "b25d0cc69611ca9f558e937d1bf6cbc0f272083be6ed3ef194bbc0dd12ad9086"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_30-2026-PDPG-Redes-CAPES-ADENDO_01-1.pdf",
+          "tipo": "pdf",
+          "sha256": "1ca42f8d9b1b96cdc2312dcd4290b89e94d916349e70874f5ecb49467a51e122"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/09/Errata_01_EditalPDPG.pdf",
+          "tipo": "pdf",
+          "sha256": "c4854779eea5e9e723ba948546bde16e4c5b49f03e90725f7431b36b53078648"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "31/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Cientista-Arretado-Atualizado.pdf",
+      "aliases": [],
+      "lista_sha256": "45896c70823dc9d33450dac128a3e92cbf04592b7704c21eb915aad9f2b57b8c",
+      "prazo": "2026-12-14",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.19_Adendo_01___2__Prorrogacao.pdf",
+      "motivo": "Inscrição inicial/rodada documentada encerrada; fase posterior não constitui nova oportunidade para candidatos. Nova rodada independente exige revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Cientista-Arretado-Atualizado.pdf",
+          "tipo": "pdf",
+          "sha256": "4557b2ba0c664e0d0f6a939e18337cd08d7faf6f4c891afca955ec43db3b9bd2"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.09.30-Cientista-Arretado.pdf",
+          "tipo": "pdf",
+          "sha256": "6557fd4879fc1a6f244bf8800eafeb87af4c9cefac71a6c1c5bdd26ed26e4fc8"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.19_Adendo_01___2__Prorrogacao.pdf",
+          "tipo": "pdf",
+          "sha256": "d053b736226c8ae236a8bbe597e9b3dd9b9a0110c3e5ced4234c05595c06f022"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.03-Adendo-01-Prorrogacao.pdf",
+          "tipo": "pdf",
+          "sha256": "0c705212306081028e543624953bb286a42b3ee399056715ec2e6d72ecca77ee"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Cientista-Arretado-Errata.pdf",
+          "tipo": "pdf",
+          "sha256": "b97605d12f033d49c0552b233e6761352352c19a63b994db5dae8317fa098b38"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.09.30-Cientista-Arretado-Adendo-01-Monitoramento-Geotecnico-e-Hidrometeorologico.pdf",
+          "tipo": "pdf",
+          "sha256": "8611b6bd1e295ea014276302b1c3c74045d00d0b12a0151caed52e38bda0844f"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "32/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-DesafiosGov-Atualizado.pdf",
+      "aliases": [],
+      "lista_sha256": "d872efd49cff9c9bf509e2326b3434e6ccf82ef99ef00c23025db8e447c284f9",
+      "prazo": "2026-12-14",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.19_Edital_32.2026___Desafios.GOV___Prorrogacao.pdf",
+      "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-DesafiosGov-Atualizado.pdf",
+          "tipo": "pdf",
+          "sha256": "9d3f179275e6b5cf615f19219af8e42704bb73b010451cfd548d092813c38216"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.19_Edital_32.2026___Desafios.GOV___Prorrogacao.pdf",
+          "tipo": "pdf",
+          "sha256": "6394863a34c388d879fc42198353a6f9738ae5696728075e38a1f05d367d21eb"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-DesafiosGov-Errata.pdf",
+          "tipo": "pdf",
+          "sha256": "778efb2f9670676f58da0340fa2b856b0044d97f4208cc29bf0b6aecf0be4c64"
+        }
+      ]
+    },
+    {
+      "fonte": "FACEPE",
+      "edital": "33/2026",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Pro-Startups-Operacao-Atualizado.pdf",
+      "aliases": [],
+      "lista_sha256": "f64812ee2fb9fd2e87984876506adbf2cb8081731eedbf182906321942e10f9e",
+      "prazo": "2026-12-21",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/11/Prorrogacao-Cronograma-Pro-Startups-Operacao.docx.pdf",
+      "motivo": "Inscrição inicial/rodada documentada encerrada; fase posterior não constitui nova oportunidade para candidatos. Nova rodada independente exige revisão.",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Pro-Startups-Operacao-Atualizado.pdf",
+          "tipo": "pdf",
+          "sha256": "80340cb89ef711d6f4724c2108bd0745385f36ca088f831842da3c1b5669fa3e"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/11/Prorrogacao-Cronograma-Pro-Startups-Operacao.docx.pdf",
+          "tipo": "pdf",
+          "sha256": "c74be0b6aef2b028c2b3b4390f98787fa9fe79be7e7322f5c754104023e92ae2"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Pro-Startups-Operacao-Errata-1.pdf",
+          "tipo": "pdf",
+          "sha256": "a10f17d9f165f78f35565bed3a70cfdd67885de00baf6ba703bf73bae800495f"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "01/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2001-2026%20SEMI%C3%81RIDO%20MAIS%20CIENT%C3%8DFICO/",
+      "aliases": [
+        "https://www.fapern.rn.gov.br/materia/fapern-lanca-edital-para-vaga-remanescente-com-atuacao-em-mossoro/"
+      ],
+      "lista_sha256": "23645c226f3d23fdb6ce20f252a82f4e093b7755b820c88ac10bad46bfb92667",
+      "prazo": "2026-03-23",
+      "documento": "https://www.fapern.rn.gov.br/materia/fapern-lanca-edital-para-vaga-remanescente-com-atuacao-em-mossoro/",
+      "motivo": "Inscrições até 23/03/2026 às 23h59; 31/10/2028 é término da bolsa; seleção homologada em 29/04/2026.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2001-2026%20SEMI%C3%81RIDO%20MAIS%20CIENT%C3%8DFICO%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "e058cb57905aea08da3d0e741963d20759ad6ee48ce76c500f6649fd676b7d4e"
+        },
+        {
+          "url": "https://www.fapern.rn.gov.br/materia/fapern-lanca-edital-para-vaga-remanescente-com-atuacao-em-mossoro/",
+          "tipo": "noticia",
+          "sha256": "bde8ffd5951db7a1d36903112f4eb8dd1cc19ab0c7a9545fbf5eb37e7ec8fd97"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "02/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2002-2026%20RN%20MAIS%20CIENT%C3%8DFICO/",
+      "aliases": [],
+      "lista_sha256": "3210bd4eda196dc1b3f8773cb84565f1f9231e4a99083ae7961dab2e7a488888",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2002-2026%20RN%20MAIS%20CIENT%C3%8DFICO%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20de%20Resultado%20Final%20e%20Convoca%C3%A7%C3%A3o%20dos%20Candidatos%20Classificados%20e%20Aprovados%20.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2002-2026%20RN%20MAIS%20CIENT%C3%8DFICO%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20de%20Resultado%20Final%20e%20Convoca%C3%A7%C3%A3o%20dos%20Candidatos%20Classificados%20e%20Aprovados%20.pdf",
+          "tipo": "pdf",
+          "sha256": "d1c44e60b48e6514e19c2d5ef1a08c64feab40aa45682e82dd46867135d45c31"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "03/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2003-2026%20PROFUNDET/",
+      "aliases": [],
+      "lista_sha256": "6e0fe454e90f5c3ddef4d2a1a2a629b02b0693e2b3b83fd68ad83f87f19814a6",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2003-2026%20PROFUNDET%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20de%20Resultado%20Final%20e%20%20Convoca%C3%A7%C3%A3o%20.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2003-2026%20PROFUNDET%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20de%20Resultado%20Final%20e%20%20Convoca%C3%A7%C3%A3o%20.pdf",
+          "tipo": "pdf",
+          "sha256": "e9af3af441d4edb08c712157f1b015335e22814d524bf02a8811bb22c766be39"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "04/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2004-2026%20PRO-INFRA%20RN/",
+      "aliases": [],
+      "lista_sha256": "8f38205c646ca685121e8b94662fea88addc2bebf2ed2f87ebd8619773ffc4b7",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2004-2026%20PRO-INFRA%20RN%2FVers%C3%A3o%20DOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2004-2026%20PRO-INFRA%20RN%2FVers%C3%A3o%20DOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "6cf8ce84bb6a668eba15aa4e41aa883845ee19b21da782522ed2d24e0fb7f40f"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "05/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2005-2026%20CI%C3%8ANCIA%20EDUCA%C3%87%C3%83O%20B%C3%81SICA%20-%20PROPIN/",
+      "aliases": [],
+      "lista_sha256": "dc07e7555f42b73602872dbe78db26464ff91885f943267bc58ecb02707e0ee9",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2005-2026%20CI%C3%8ANCIA%20EDUCA%C3%87%C3%83O%20B%C3%81SICA%20-%20PROPIN%2FVers%C3%A3o%20DOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2005-2026%20CI%C3%8ANCIA%20EDUCA%C3%87%C3%83O%20B%C3%81SICA%20-%20PROPIN%2FVers%C3%A3o%20DOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "1ba2a5b1d0e8e86fec2b8cd75f974d5d9f4b2939f9af1c9c39ff905a1eb5f863"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "06/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2006-2026%20PROF.%20VISITANTE%20-%20INSTITUTO%20DE%20F%C3%8DSICA/",
+      "aliases": [],
+      "lista_sha256": "92072a78a9ae55ec6b1da5c4327ce56a58492eaf302ce0497f8368b1c301d1af",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2006-2026%20PROF.%20VISITANTE%20-%20INSTITUTO%20DE%20F%C3%8DSICA%2FVers%C3%A3o%20DOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado. Retificação posterior conferida: orçamento/desembolso",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2006-2026%20PROF.%20VISITANTE%20-%20INSTITUTO%20DE%20F%C3%8DSICA%2FVers%C3%A3o%20DOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "15899f96138f09e6d5b096759b149469743b3c4def5772e39720a9add93a3aa5"
+        },
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2006-2026%20PROF.%20VISITANTE%20-%20INSTITUTO%20DE%20F%C3%8DSICA%2FTermo%20de%20Retifica%C3%A7%C3%A3o%20I.pdf",
+          "tipo": "pdf",
+          "sha256": "2688f39c98228f6a5327222e0cb2762dcb64835b522d2dd68de926665cd3db62"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "07/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2007-2026%20PESQUISADORES%20EMPARN-FAPERN/",
+      "aliases": [],
+      "lista_sha256": "9fffe600291ed5f9e0feb7fba97a5135818959ef41903b41e5008fde1af08c6f",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2007-2026%20PESQUISADORES%20EMPARN-FAPERN%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20de%20Resultado%20Final%20e%20Convoca%C3%A7%C3%A3o%20dos%20Classificados.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2007-2026%20PESQUISADORES%20EMPARN-FAPERN%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20de%20Resultado%20Final%20e%20Convoca%C3%A7%C3%A3o%20dos%20Classificados.pdf",
+          "tipo": "pdf",
+          "sha256": "cb55e94fec69a1bc41b57b21cf381edc1bc455a7bdf40a9acc1df12b4c38456e"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "08/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2008-2026%20RAIZES%20DA%20INOVA%C3%87%C3%83O/",
+      "aliases": [],
+      "lista_sha256": "15f29718fcc1cf9b027dcfc8eda5eb0c13feeb6cd80027e000c78238ef583e08",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2008-2026%20RAIZES%20DA%20INOVA%C3%87%C3%83O%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado. Retificação posterior do cronograma conferida; não reabriu inscrições.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2008-2026%20RAIZES%20DA%20INOVA%C3%87%C3%83O%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "43b92126188fe2333ee72127af442a6228b5bda2742cfd442b6dbc35248fab42"
+        },
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2008-2026%20RAIZES%20DA%20INOVA%C3%87%C3%83O%2FTermo%20de%20Retifica%C3%A7%C3%A3o%20III.pdf",
+          "tipo": "pdf",
+          "sha256": "959207ebbf5a57af533957e874cdcf54deeb21f5e603a1278c88ac77547bcf40"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "09/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2009-2026%20SEAP/",
+      "aliases": [],
+      "lista_sha256": "b9c8e41383a08b0a97c9a0ee13e651b2a46ed435d7b1dad00b8c2665225d5cf0",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2009-2026%20SEAP%2FVers%C3%A3o%20DOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2009-2026%20SEAP%2FVers%C3%A3o%20DOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "b7bcc115648785d8f7a78474044da9bcb045ee76d0dd4d41b1308fefde262966"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "11/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2011-2026%20SEMI%C3%81RIDO%20-%20Chamada%20P%C3%BAblica/",
+      "aliases": [],
+      "lista_sha256": "8c6fe89bff66b24639e5ca47b5ac186d50eda62a1f4ffc8e103b75f5c589c238",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2011-2026%20SEMI%C3%81RIDO%20-%20Chamada%20P%C3%BAblica%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2011-2026%20SEMI%C3%81RIDO%20-%20Chamada%20P%C3%BAblica%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "373548bdf17486a540ac3ad5ee63156720e790d567ac66a9f27f79bcd519cf63"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "13/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2013-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20CAPES%20-%20Rede%20Nordeste/",
+      "aliases": [],
+      "lista_sha256": "493c9ba113fe803b58d735e2eb92e42be62a212753197eac4f45dc79bf357718",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2013-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20CAPES%20-%20Rede%20Nordeste%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20do%20Resultado%20Final.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2013-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20CAPES%20-%20Rede%20Nordeste%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20do%20Resultado%20Final.pdf",
+          "tipo": "pdf",
+          "sha256": "8e03a7132191619e8160976976f9c87b08201354745c27bd7688957a0ff954eb"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "14/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2014-2026%20-%20PROFUNDET%20-%20VAGAS%20REMANESCENTES%20E%20FORMA%C3%87%C3%83O%20DE%20CADASTRO%20RESERVA%20EDITAL%2024-2024/",
+      "aliases": [],
+      "lista_sha256": "bfa322c5453ff259f234900f58295c5f67acba4993b6dd8e4608086a46b52486",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2014-2026%20-%20PROFUNDET%20-%20VAGAS%20REMANESCENTES%20E%20FORMA%C3%87%C3%83O%20DE%20CADASTRO%20RESERVA%20EDITAL%2024-2024%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o%20dos%20Candidatos%20Aprovados%20e%20Classificados.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2014-2026%20-%20PROFUNDET%20-%20VAGAS%20REMANESCENTES%20E%20FORMA%C3%87%C3%83O%20DE%20CADASTRO%20RESERVA%20EDITAL%2024-2024%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o%20dos%20Candidatos%20Aprovados%20e%20Classificados.pdf",
+          "tipo": "pdf",
+          "sha256": "fa2d5fbe0ca87222fdd366cca88ad44c58671ccf7fdb28155faaf542f969ed7c"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "15/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2015-2026%20-%20POL%C3%8DCIA%20CIVIL%20RN/",
+      "aliases": [],
+      "lista_sha256": "7766700195e68914fd02afac1c5ea0b2c94adf8e97138eda46b1d98ea2ba4e6d",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2015-2026%20-%20POL%C3%8DCIA%20CIVIL%20RN%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2015-2026%20-%20POL%C3%8DCIA%20CIVIL%20RN%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "a731b7b8ff225f59831d614249cb38fd25ce07d8d3fb5a88a46866cd268708a7"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "16/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2016-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20Semi%C3%A1rido%20Mais%20Cient%C3%ADfico/",
+      "aliases": [],
+      "lista_sha256": "270e68d3c35b15cc8707da31364071ae7af094ca781f7a02ccc1e94ac7292bd3",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2016-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20Semi%C3%A1rido%20Mais%20Cient%C3%ADfico%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2016-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20Semi%C3%A1rido%20Mais%20Cient%C3%ADfico%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "1defc3584a9f40e1d5c6786ce387f4753054573a9a339aad48e73cd8c6b05665"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "17/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2017-2026%20-%20EDITAL%20%20DE%20%20CONVOCA%C3%87%C3%83O%20%20DE%20%20PLANOS%20%20DE%20%20TRABALHO%20%20EM%20%20ATENDIMENTO%20%20%C3%80%20%20META%20%20DO%20%20EIXO%20%202%20%20DOPROGRAMA%20SEMI%C3%81RIDO%20MAIS%20CIENT%C3%8DFICO/",
+      "aliases": [],
+      "lista_sha256": "11af79fe7f2f0e53090b37b78b612e2ab865f63d7c13ddef8a692a3c491ad389",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2017-2026%20-%20EDITAL%20%20DE%20%20CONVOCA%C3%87%C3%83O%20%20DE%20%20PLANOS%20%20DE%20%20TRABALHO%20%20EM%20%20ATENDIMENTO%20%20%C3%80%20%20META%20%20DO%20%20EIXO%20%202%20%20DOPROGRAMA%20SEMI%C3%81RIDO%20MAIS%20CIENT%C3%8DFICO%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2017-2026%20-%20EDITAL%20%20DE%20%20CONVOCA%C3%87%C3%83O%20%20DE%20%20PLANOS%20%20DE%20%20TRABALHO%20%20EM%20%20ATENDIMENTO%20%20%C3%80%20%20META%20%20DO%20%20EIXO%20%202%20%20DOPROGRAMA%20SEMI%C3%81RIDO%20MAIS%20CIENT%C3%8DFICO%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "7a2056462f3c9702fbee7e0607a0e9957d3c79621d258b16af7612a264c08db2"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "18/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2018-2026%20-%20ASS%C3%9A%20MAIS%20CIENT%C3%8DFICO/",
+      "aliases": [],
+      "lista_sha256": "3787fa353713864fe041fa079aadaf870ab0b6291d12e14421bade516a26e0e2",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2018-2026%20-%20ASS%C3%9A%20MAIS%20CIENT%C3%8DFICO%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2018-2026%20-%20ASS%C3%9A%20MAIS%20CIENT%C3%8DFICO%2FDOE%20-%20Termo%20de%20Homologa%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "c8a99f372b9a593ec17a6efe486f4707c3bf027e4c915efcc818a93ae64e7715"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "19/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2019-2026%20-%20META%201%20RN%20%2B%20P%C3%93S%20GRADUA%C3%87%C3%83O%20PROGRAMA%20RN%20MAIS%20CIENT%C3%8DFICO/",
+      "aliases": [],
+      "lista_sha256": "4940a1ab22f8459d0623d612fa55acc13b3b5343f678461c6df9937b38d20086",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2019-2026%20-%20META%201%20RN%20%2B%20P%C3%93S%20GRADUA%C3%87%C3%83O%20PROGRAMA%20RN%20MAIS%20CIENT%C3%8DFICO%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2019-2026%20-%20META%201%20RN%20%2B%20P%C3%93S%20GRADUA%C3%87%C3%83O%20PROGRAMA%20RN%20MAIS%20CIENT%C3%8DFICO%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "a8bf41dde3cbedc9b2dc6cc3e0b6b47a841ccb80399fec26cab34fa81e1c220f"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "20/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2020-2026%20-%20META%203%20RN%20%2B%20GEST%C3%83O%20E%20INOVA%C3%87%C3%83O/",
+      "aliases": [],
+      "lista_sha256": "242ece6c7fbd514144fcfaeeb59b480bb715d442c493383944e3b65257ae4893",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2020-2026%20-%20META%203%20RN%20%2B%20GEST%C3%83O%20E%20INOVA%C3%87%C3%83O%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o%20dos%20Aprovados.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2020-2026%20-%20META%203%20RN%20%2B%20GEST%C3%83O%20E%20INOVA%C3%87%C3%83O%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o%20dos%20Aprovados.pdf",
+          "tipo": "pdf",
+          "sha256": "34b78b783a3e0effbbb9cccd2a70b4b7770ffe457fc353905cf9c302dd9ea4ba"
+        }
+      ]
+    },
+    {
+      "fonte": "FAPERN",
+      "edital": "21/2026",
+      "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2021-2026%20-%20%20META%204%20RN%20%2B%20COORDENA%C3%87%C3%83O/",
+      "aliases": [],
+      "lista_sha256": "cced9ab9111b6f499f63f7e07a7a2a00fca1052dbe1765f8282baa64cdbde748",
+      "prazo": null,
+      "documento": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2021-2026%20-%20%20META%204%20RN%20%2B%20COORDENA%C3%87%C3%83O%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+      "motivo": "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado.",
+      "evidencias": [
+        {
+          "url": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2021-2026%20-%20%20META%204%20RN%20%2B%20COORDENA%C3%87%C3%83O%2FTermo%20de%20Homologa%C3%A7%C3%A3o%20e%20Convoca%C3%A7%C3%A3o.pdf",
+          "tipo": "pdf",
+          "sha256": "0476e19a0c90df29e453769d615dbb91ddb7b07200846f75c00ea6f2ddf72674"
+        }
+      ]
+    }
+  ]
+}

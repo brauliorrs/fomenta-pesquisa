@@ -2,24 +2,62 @@ from __future__ import annotations
 
 import re
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit, urlunsplit
+from posixpath import normpath
 
 from bs4 import BeautifulSoup
 
 from src.services.opportunity_guard import is_listing_page
 from src.services.deadline_evidence import extract_registration_deadlines
-from src.sources.base_source import BaseSource
+from src.sources.base_source import BaseSource, SourceParseError
 
 
 class FAPESQSource(BaseSource):
     INCLUDE_HINTS = ('edital', 'chamada', 'submiss', 'inscri', 'propostas', 'aberto')
     EXCLUDE_HINTS = ('resultado', 'retifica', 'retificação', 'errata', 'homologa', 'encerrad', 'lista final')
 
+    def fetch(self) -> str:
+        response = self.request('GET', self.config.pagina_editais, allow_insecure=False)
+        if urlsplit(response.url).hostname != 'fapesq.rpp.br' or urlsplit(response.url).path != urlsplit(self.config.pagina_editais).path:
+            raise SourceParseError('FAPESQ: redirecionamento fora da listagem de inscrições')
+        return response.text
+
     def parse(self, raw_content: str) -> list[dict[str, Any]]:
         soup = self.soup(raw_content)
         items: list[dict[str, Any]] = []
         seen: set[str] = set()
 
+        root = soup.select_one('#content-core [property="rnews:articleBody"]')
+        if root is not None:
+            unlabeled = 0
+            for anchor in root.select('a[href]'):
+                parsed = urlsplit(urljoin(self.config.pagina_editais, anchor['href']))
+                if parsed.scheme != 'https' or parsed.hostname != 'fapesq.rpp.br' or parsed.username or parsed.password or parsed.port not in (None, 443):
+                    continue
+                link = urlunsplit((parsed.scheme, parsed.netloc, normpath(parsed.path), parsed.query, ''))
+                if not urlsplit(link).path.startswith('/editais/') or link in seen:
+                    continue
+                seen.add(link)
+                title = self._clean_text(anchor.get_text(' ', strip=True))
+                if not title:
+                    unlabeled += 1
+                    continue
+                if not any(hint in title.lower() for hint in ('edital', 'chamada')):
+                    continue
+                # The summary listing includes past and future stages.
+                # Only the operative document may authorize publication.
+                items.append(dict(titulo=title, orgao=self.config.nome, fonte=self.config.sigla,
+                                  uf=self.config.uf, categoria=self._infer_categoria(title, title),
+                                  link=link, resumo=title,
+                                  publico_alvo='Público-alvo não confirmado no edital oficial',
+                                  data_abertura=None, data_expiracao=None, status='pendente_revalidacao',
+                                  bloqueio_recuperacao_prazo=True))
+            if not items:
+                raise SourceParseError('FAPESQ: nenhuma chamada identificada na seção oficial')
+            self.diagnostics.append(f'FAPESQ: {len(items)} chamadas com título; {unlabeled} links sem título exigem conferência no diretório; cronogramas exigem revisão documental.')
+            return items
+        if 'editais-com-prazo-de-submissao-de-propostas-aberto' in self.config.pagina_editais:
+            raise SourceParseError('FAPESQ: estrutura oficial de inscrições não reconhecida')
         containers = soup.select('article, .entry-content, main')
         for container in containers:
             for anchor in container.select('a[href]'):
