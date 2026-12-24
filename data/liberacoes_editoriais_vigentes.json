@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "auditado_em": "2026-12-24T09:32:36.665844-03:00",
+  "registros": {
+    "conselho_nacional_de_desenvolvimento_cie_648e9f22": {
+      "decisao": "APROVADO",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+      "inicio": "2026-11-26",
+      "prazo": "2027-03-02T23:59:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Pesquisadores doutores com currículo Lattes atualizado e vínculo formal com a ICT de execução, responsáveis pela coordenação da proposta; demais requisitos do item 3.",
+      "resumo": "Apoio a projetos de ciência, tecnologia e inovação para enfrentar o feminicídio e as violências contra as mulheres, segundo as linhas da chamada.",
+      "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/Chamada38_2026.pdf",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+          "sha256": "8d19e26bcc94c2b6ee831b378b5cad50486c9725aff0b25bf92b7883ef45c09a"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+          "sha256": "bcd34aaaaf3f8806ad66e3889e447699f306b00e0bf115675696cd7cc276bf72",
+          "ancora": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/Chamada38_2026.pdf",
+          "sha256": "6bbdd705e08ba90ea06a864dbc98ecde355f47224081013074231292fc42f248"
+        }
+      ]
+    },
+    "conselho_nacional_de_desenvolvimento_cie_768de8a0": {
+      "decisao": "APROVADO",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+      "inicio": "2026-10-07",
+      "prazo": "2027-01-07T23:59:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Pesquisadores doutores com currículo Lattes e vínculo formal com instituição de execução, observados os requisitos específicos de cada modalidade (PQ, DT e PQ-Sr) e do comitê assessor.",
+      "resumo": "Seleção para bolsas de produtividade em pesquisa e em desenvolvimento tecnológico e extensão inovadora. Consultar os critérios de julgamento atualizados de cada área.",
+      "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Criterios_versao_09112026.pdf",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+          "sha256": "d59ba685eeeee336c550b6a72aa90af00f051866a8e0f0a71db147b32728f778"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+          "sha256": "03061a9a1791939ec9f278f2aafd7145b691c1ea01eaef66053a723d8456104a",
+          "ancora": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Chamada_Produtividade_33_2026.pdf",
+          "sha256": "c00738c73f1bbef10cbea3a680d9948f04cc39985db2b2d64109664281ab5c92"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Criterios_versao_09112026.pdf",
+          "sha256": "006cf1d3b5e89aae1071574723e2213d7dbfe52446c19b251a94727f19cf02b8"
+        }
+      ]
+    },
+    "conselho_nacional_de_desenvolvimento_cie_14e1e4ae": {
+      "decisao": "APROVADO",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+      "inicio": "2026-12-15",
+      "prazo": "2027-03-31T23:59:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Redes interinstitucionais com pelo menos três pesquisadores doutores vinculados a ICTs distintas da mesma região geográfica; ICT principal com programa de pós-graduação stricto sensu e pelo menos duas ICTs associadas. Coordenação por doutor com vínculo formal e Lattes atualizado, conforme itens 1.2 e 3.2 do edital.",
+      "resumo": "Fomento a redes de pesquisa sobre desinformação digital, regulação e responsabilização social de plataformas digitais.",
+      "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+          "sha256": "ed4dc0695ca1aa436dd65068afd39d9cd8867a087d24e90247f2db0ea32ba140"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+          "sha256": "8476c91ad8262d7282310cccc912dcba03ff05b60914c3d6a93f53cb652ed9cc",
+          "ancora": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+          "sha256": "5b968491eff8a268f145f017fa0453a731ca6d0ab34914b2da46766352366aa0"
+        }
+      ]
+    },
+    "conselho_nacional_de_desenvolvimento_cie_545acf93": {
+      "decisao": "APROVADO",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+      "inicio": "2026-12-04",
+      "prazo": "2027-03-03T18:30:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Pesquisadores doutores com vínculo formal com a instituição de execução e currículo Lattes atualizado; propostas devem cumprir as exigências de equipe e articulação com municípios do edital.",
+      "resumo": "Apoio a pesquisas sobre vulnerabilidades associadas a eventos climáticos extremos. Cronograma retificado: submissão até 3 de março de 2027 às 18h30.",
+      "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Cronograma_Retificado_27_2026.pdf",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+          "sha256": "91b4991c053bf0ee18287b56829b23f43f82ff1003fb12b284fd9601596fe846"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+          "sha256": "7fa5d1f1e2215243dce78305945fbeb8e7582e4d354fe24b713ac01c11d5c274",
+          "ancora": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf",
+          "sha256": "7d479a64c0f919105acc740226f22894a74a2c25693a1d37f9474c57a41df56d"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Cronograma_Retificado_27_2026.pdf",
+          "sha256": "457d1936ef71a17bd674604b2c19e9e253b86f826aa61932f2f4540f8322584f"
+        }
+      ]
+    },
+    "conselho_nacional_de_desenvolvimento_cie_96ed289a": {
+      "decisao": "APROVADO",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/chamada-publica-cnpq-N-22-2026",
+      "inicio": "2026-12-14",
+      "prazo": "2027-02-15T23:59:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Proponentes com titulação mínima de mestre, currículo Lattes e vínculo formal com a instituição de execução, responsáveis pela coordenação do projeto, conforme item 3.",
+      "resumo": "Apoio a ciência e tecnologia para fortalecer o Sistema Nacional de Promoção da Igualdade Racial, nas linhas temáticas do edital.",
+      "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas_final.pdf",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/chamada-publica-cnpq-N-22-2026",
+          "sha256": "f502513c37a74dcb5ec5aaa8f57ce81f5a198ba592b2e867aa0895c6fb01dedf"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+          "sha256": "8f01da181c3a4bedb680ea76798050938fdbc7616e7e135a0b3759c0297bede9",
+          "ancora": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/chamada-publica-cnpq-N-22-2026"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas_final.pdf",
+          "sha256": "6db26ef908e3a73e2a6e31aab19eef9fd23d3aae34f60b5bb3067f92ee5feafc"
+        }
+      ]
+    },
+    "conselho_nacional_de_desenvolvimento_cie_56c23fd2": {
+      "decisao": "APROVADO",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+      "inicio": "2026-11-19",
+      "prazo": "2027-03-01T23:59:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Pesquisadores doutores com currículo Lattes e vínculo formal com instituição de execução, responsáveis pela coordenação da proposta, conforme critérios do edital.",
+      "resumo": "Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais. Submissão de projetos conforme linhas temáticas da chamada.",
+      "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/Chamada_Lelia_Gonzalez_23_2026.pdf",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+          "sha256": "b965abc931aa98149620cb2d5ef4cd15abcbcb995ea1acfe4b1fc4d77c8cfbb7"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=5",
+          "sha256": "673db768de7f79befdf40d060fd9a91b08a89eb024c0083f11c4b7509f7e46cf",
+          "ancora": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/Chamada_Lelia_Gonzalez_23_2026.pdf",
+          "sha256": "2b7977ccfd63d5b47ed58f0a77b4ce4ccc6d1923df8c7148e0d6c7817a7e30f4"
+        }
+      ]
+    },
+    "conselho_nacional_de_desenvolvimento_cie_53a09d36": {
+      "decisao": "APROVADO",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+      "inicio": "2026-12-02",
+      "prazo": "2027-02-12T23:59:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Unidades e Centros de Competência EMBRAPII elegíveis, por seus representantes responsáveis; mestrandos e doutorandos são potenciais beneficiários, não proponentes diretos.",
+      "resumo": "Programa MAI/DAI CNPq/EMBRAPII para formação de mestres e doutores em projetos de inovação com participação do setor produtivo.",
+      "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+          "sha256": "bd21b8366311c647bf8ed42734f13af5b0ceb0924f1ab7f43af4ad3b4d716253"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=5",
+          "sha256": "7b308390024ddb357829a753c4a76bc45014b2366162058d08e00ebbbbd4d66a",
+          "ancora": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf",
+          "sha256": "095ffc814e34c218108c977e2b4a77aecdc21b1cf9671d9e6125d405187d2189"
+        }
+      ]
+    },
+    "conselho_nacional_de_desenvolvimento_cie_58f61a96": {
+      "decisao": "APROVADO",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
+      "inicio": "2026-11-03",
+      "prazo": "2027-02-12",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Pesquisadores e professores brasileiros vinculados formalmente a instituições no Amapá, Amazonas, Pará ou Roraima, em cooperação com parceiros franceses, observados os requisitos retificados.",
+      "resumo": "Apoio à realização de cursos de curta duração em biodiversidade no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica.",
+      "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/Retificao1Chamada36_2026_CFBBA.pdf",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
+          "sha256": "d55721dbc7d17b5f80be0f7d447d986082bf4118126ec4b7e21c705c082f6288"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=5",
+          "sha256": "b493dbd6e61a4f19ab71a8f8c08b606a8350b6d96642abd676cf172e5263c4e0",
+          "ancora": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/copy_of_chamadapublica362026_CFBBA.pdf",
+          "sha256": "4b597f8fb12275dfb5b983d90c9d2dba3f53193ca745e06fde5deb725b063890"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/Retificao1Chamada36_2026_CFBBA.pdf",
+          "sha256": "a17a207a6c51288c51b6740b7ee4a3649a0cbc9af29851b0c94527d5412634d2"
+        }
+      ]
+    },
+    "conselho_nacional_de_desenvolvimento_cie_507fe90e": {
+      "decisao": "APROVADO",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+      "inicio": "2026-10-26",
+      "prazo": "2027-01-15T23:59:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "IES e ICTs elegíveis, por pró-reitor de extensão ou equivalente/designado, conforme item 3; jovens mulheres negras são beneficiárias das ações, não proponentes diretas.",
+      "resumo": "Projeto InspirAÇÃO CNPq/Petrobras: apoio a iniciativas de extensão que ampliem a participação de jovens mulheres negras nas áreas de ciência e tecnologia.",
+      "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/SEI_2862080_Retificao01.pdf",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+          "sha256": "6360c44eadcdb36dee4d8259e1d3c0b04344acbf82ccb5b6ae93552a2f6820ef"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=5",
+          "sha256": "34fc3f5c59a43773c9fab982de176340974f131f295102afb044d716220e9798",
+          "ancora": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf",
+          "sha256": "f04302f6080ea33c12d759e3a46755df6b5945ce1ab401cb01bbdc4b1cc75e93"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/SEI_2862080_Retificao01.pdf",
+          "sha256": "9e82d157b3ca2bc5524ea9c1c8506cd1d8d7a958fa3ef758a630567845189d92"
+        }
+      ]
+    },
+    "conselho_nacional_de_desenvolvimento_cie_cdd4ed91": {
+      "decisao": "APROVADO",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+      "inicio": "2026-09-03",
+      "prazo": "2027-03-31T23:59:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Coordenadores doutores de equipes brasileiras vinculados a instituição de execução elegível, com currículo Lattes, em parceria com equipe francesa elegível junto à ANR.",
+      "resumo": "Chamada conjunta Brasil–França MCTI/CNPq/ANR para apoiar projetos de pesquisa bilaterais nas áreas temáticas especificadas.",
+      "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/ChamadaPblicaANR322026_2766435.pdf",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+          "sha256": "947e2d39350ea5ee91a5faab57dbb51c472a46cc8bcf4e5d5e275062ddb2e518"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=5",
+          "sha256": "51f9f277779d844452e68f305ea7ea07bfb58b249f46b7621f7c3c44752f4227",
+          "ancora": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/ChamadaPblicaANR322026_2766435.pdf",
+          "sha256": "371176d2cd3bbd29a039bcfeab592ae8f6e5fa294f4cd20e1cf326230931feed"
+        }
+      ]
+    },
+    "conselho_nacional_de_desenvolvimento_cie_7eedb51d": {
+      "decisao": "APROVADO",
+      "fonte": "CNPQ",
+      "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
+      "inicio": "2026-11-11",
+      "prazo": "2027-03-12T23:59:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Doutorandos matriculados em programa de doutorado no Brasil (SWE) e pesquisadores doutores (PDE), brasileiros ou estrangeiros com residência permanente, nas áreas e condições da chamada.",
+      "resumo": "Bolsas de doutorado sanduíche e pós-doutorado no exterior em cooperação Brasil–Suécia, nos temas definidos pelo edital.",
+      "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamadapublica372026_2829991.pdf",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
+          "sha256": "0f8d1b3593f48e1c4c5856f7f8b6d0015881bfc400d066a2bc5228f9decc5b30"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=10",
+          "sha256": "e22a2825d7fdaf3cc90495ba60c9eb3b61a142df642cea8f130282673c380843",
+          "ancora": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamadapublica372026_2829991.pdf",
+          "sha256": "78ceaa410333bfdf11206df83ffa97df5c58b608ca30fc7837baceab00f964ef"
+        }
+      ]
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_48cc8eaa": {
+      "decisao": "APROVADO",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+      "inicio": "2026-02-20",
+      "prazo": "2026-12-30",
+      "fase": "Pré-inscrição",
+      "publico_alvo": "Ingressantes em licenciaturas presenciais elegíveis via Sisu, Prouni ou Fies, com média ENEM de pelo menos 650 pontos e demais requisitos do edital.",
+      "resumo": "Pé-de-Meia Licenciaturas: bolsa de atratividade e formação para a docência. Pré-inscrições em fluxo contínuo até 30/12/2026.",
+      "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949181_sei_2949040_edital_2_2026___alteracao.pdf/@@display-file/file",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+          "sha256": "9318a21afabcd4e59cf326c85fe42f235c54f64ca856d4e1b174f7cdc1b680e8"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
+          "sha256": "275d5bb3bfefed12e72efe1ff15c2bc3f807c9e70ec84d5bde4b877c5fb823b6",
+          "ancora": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/16012026_Edital_2753123_SEI_2753038_Edital_2_2026.pdf/@@display-file/file",
+          "sha256": "31861852e201901c23af09cd83dbf909a34887b8ac58b5dabc383ce99b59adc7"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/19022026_Edital_2769828_SEI_2769557_Edital__2_2026.pdf/@@display-file/file",
+          "sha256": "8019d91ea1cbf16753709f0b5b6c0c8e0dcac4cab03cfca756bfc2fc94d3bf62"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2942662_sei_2942187_edital_2_2026___alteracao.pdf/@@display-file/file",
+          "sha256": "5d101b52f449c00348963bced648e0ee396f376d18b2706ab5464ba3106e983a"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949181_sei_2949040_edital_2_2026___alteracao.pdf/@@display-file/file",
+          "sha256": "20aba626be75e63b9f40a2abc6bd2d14517b34b6e2a9ee0b60a633c1533cf832"
+        }
+      ]
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_7eeb3dd0": {
+      "decisao": "APROVADO",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+      "inicio": "2026-08-24",
+      "prazo": "2027-02-17T18:00:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Instituições proponentes de cursos novos de pós-graduação stricto sensu, por seus representantes institucionais, conforme requisitos e documentos da CAPES.",
+      "resumo": "Chamada Pública CAPES nº 20/2026 para envio de propostas de cursos novos de pós-graduação. Prazo atualizado conforme alteração oficial.",
+      "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+          "sha256": "53ac829c76dc9fa139b1a6384d94b09aeba6a27924a22d4d8d46773935fe64ac"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
+          "sha256": "b3438507917870439053ba9e9dfdf2d9ed2720537bba4c5b8e9dd1baf8e395c8",
+          "ancora": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sobre-a-avaliacao/editais",
+          "sha256": "f0c6e41fd7a52cfb254dde2e8b3a8abebd9a4f8b5bb767846a985f281140f766"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2941668_edital_20_2026___alteracao.pdf/@@display-file/file",
+          "sha256": "4285f50f6f953185900fa370b330c2260d24032c7b040aa45c92169a106adb4a"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+          "sha256": "0158f36cf8aefb6b1e70563654a381c5c632db3badfde4a11b21d9101af0a9cf"
+        }
+      ]
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_277fb150": {
+      "decisao": "APROVADO",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
+      "inicio": "2026-09-14",
+      "prazo": "2027-01-18T18:00:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Instituições de ensino superior e programas de pós-graduação elegíveis, por seus representantes, conforme os requisitos do edital.",
+      "resumo": "Projetos de Cooperação entre Instituições para Qualificação de Profissionais de Nível Superior (PCI): submissão de propostas institucionais.",
+      "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2948431_sei_2948086_edital_24_2026___alteracao.pdf/@@display-file/file",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
+          "sha256": "37d6cd011841a8087af36f74099de8becae464f811d34e9af65b42c12ac0ca79"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
+          "sha256": "571c0bdd257582f09c06ef98ef81a376365d94edc7ad63501467404f11960da1",
+          "ancora": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878169_edital_24_2026___pci.pdf/@@display-file/file",
+          "sha256": "2eb79b9c8959296e0293255286a55561f515297fb320b166b1a8ba92f916c002"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo_fisico_2876355_pci_anexo_i_cronograma.pdf/@@display-file/file",
+          "sha256": "b9eace943e6f437b6d73d138470721d18a9645b92e0d7a5ffc31b74542761d63"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2948431_sei_2948086_edital_24_2026___alteracao.pdf/@@display-file/file",
+          "sha256": "50f2a174150c833d1b8d55146e43474f58da527015ea5190c81c2ea29ed8bdd6"
+        }
+      ]
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_6822bd84": {
+      "decisao": "APROVADO",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern",
+      "inicio": "2026-12-23",
+      "prazo": "2027-01-11T17:00:00-03:00",
+      "fase": "Inscrição",
+      "publico_alvo": "Professores efetivos de Física do ensino médio da rede pública de educação básica, em exercício em sala de aula, licenciados em Física e com currículo na Plataforma Freire, conforme item 7 do edital.",
+      "resumo": "Programa Brasileiro de Professores no CERN: formação internacional de professores de Física do ensino médio da rede pública.",
+      "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2948438_sei_2948120_edital_30_2026.pdf/@@display-file/file",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern",
+          "sha256": "7ac8c1142e2395de1d8cc05e246dd1c3d8d389b4f0d2ae35548e0128bd60f098"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
+          "sha256": "a0166e7068f86bcd452d55c779dfb675c3ebdc96e999fc9cdeb78ee554b57d64",
+          "ancora": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2948438_sei_2948120_edital_30_2026.pdf/@@display-file/file",
+          "sha256": "66c72df1c28b696fbe65f1f9496c874a337e9d61482f001f7472d3d9355e9c96"
+        }
+      ]
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_b1dda070": {
+      "decisao": "APROVADO",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+      "inicio": null,
+      "prazo": "2027-04-28T17:00:00-03:00",
+      "fase": "Candidatura à cátedra",
+      "publico_alvo": "Docentes e orientadores em PPG elegível, com doutorado obtido há pelo menos 15 anos, 15 anos de experiência, vínculo elegível e demais critérios retificados. Pós-doutorado e sanduíche mediante indicação do catedrático aprovado.",
+      "resumo": "CAPES/Universidade de Havana: seleção de catedrático em cultura e literatura. O aprovado poderá indicar bolsistas de pós-doutorado e doutorado sanduíche. Retificação de 24/12: candidaturas à cátedra até 28/04/2027 às 17h.",
+      "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952215_sei___edital_11_23038-004642_2025_12.pdf/@@display-file/file",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+          "sha256": "b2334fc6fbd58d054ba6561f9a512444594727675185335821a458e76055ba82"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
+          "sha256": "becf047893ee136723287b12e23a8884ba7fda7f954ad404e52eb4e32c6e5fe2",
+          "ancora": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file",
+          "sha256": "80e4e43717472b245413b83f971218f03271a5cc4c47eb39739e9c8721c778a8"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2845089_sei_2843522_edital_n__11_2026.pdf/@@display-file/file",
+          "sha256": "d0c9a472c030957e5345a0e23b4f17fae0ab268dab44f92ff9629c162349c96e"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952215_sei___edital_11_23038-004642_2025_12.pdf/@@display-file/file",
+          "sha256": "3c2cf179f2651c44f65bb6e1a6a8c6d1de624acd998849e715e937a4a44fc382"
+        }
+      ],
+      "abertura_confirmada_em": "2026-12-24"
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_9a543277": {
+      "decisao": "APROVADO",
+      "fonte": "CAPES",
+      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-de-mobilidade-brasillinois",
+      "inicio": null,
+      "prazo": "2027-03-31T17:00:00-03:00",
+      "fase": "Inscrição",
+      "publico_alvo": "Doutorandos regularmente matriculados em programa de pós-graduação brasileiro, conforme critérios de elegibilidade do item 7, com aceite da instituição anfitriã e documentação exigida.",
+      "resumo": "Programa Brasillinois: até 50 bolsas de doutorado sanduíche nas universidades do Sistema Universitário de Illinois, para áreas com programas de pós-graduação nas instituições de destino.",
+      "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945965_sei_2943660_edital_28_2026.pdf/@@display-file/file",
+      "evidencias": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-de-mobilidade-brasillinois",
+          "sha256": "73b025c9a465f8a188ce9044a6fed07cb3e9968c2b6a41dd8a17758d4e21accf"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
+          "sha256": "66592c78ab793268e4c15b8164ed3c099892bb606ab1ca176b1041ea6fe3a151",
+          "ancora": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-de-mobilidade-brasillinois"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945965_sei_2943660_edital_28_2026.pdf/@@display-file/file",
+          "sha256": "3fffe2a7fe0a6356f88237b09c514ce357dff913e789ec0e7371dbadeb35417d"
+        }
+      ],
+      "abertura_confirmada_em": "2026-12-24"
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_a999578f": {
+      "decisao": "APROVADO",
+      "fonte": "FACEPE",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/11/36_2026_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2027.pdf",
+      "inicio": "2026-11-13",
+      "prazo": "2026-12-27T23:59:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Coordenadores com mestrado ou doutorado e vínculo formal com instituição pública ou privada sem fins lucrativos que abrigue museu em Pernambuco, em funcionamento e criado antes de 01/01/2025",
+      "resumo": "Apoio a projetos de ciência, tecnologia e inovação em museus de Pernambuco. Inscrições por formulário eletrônico até 27/12/2026, às 23h59, conforme errata de 23/12.",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/12/ERRATA-AO-EDITAL-FACEPE-No-36-2026-Museus-2027.pdf",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/editais/todos/?c=aberto",
+          "sha256": "5c5bf19b988779a25cd15c3f939c5f61a2a1a0a3e7d522b30eafea02d3889237",
+          "ancora": "https://www2.facepe.br/wp-content/uploads/2026/11/36_2026_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2027.pdf"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/11/36_2026_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2027.pdf",
+          "sha256": "77da3704adc345c3294f3e01c654772d9944f026a8528316b1b07ab1ddedf9ab"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/12/36_2026_EDITAL_FACEPE_CT_I_nos_Museus_de_PE_2027-1.pdf",
+          "sha256": "77da3704adc345c3294f3e01c654772d9944f026a8528316b1b07ab1ddedf9ab"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/12/ERRATA-AO-EDITAL-FACEPE-No-36-2026-Museus-2027.pdf",
+          "sha256": "262647b0c744ec5a4409577103211447a1393b2a12c46f502133b3ed94a9ea45"
+        }
+      ]
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_b46fd5e4": {
+      "decisao": "APROVADO",
+      "fonte": "FACEPE",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf",
+      "inicio": "2026-12-23",
+      "prazo": "2027-02-15T23:59:00-03:00",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Instituições públicas de ensino superior de Pernambuco, por coordenador institucional do BIA designado pelo dirigente máximo; estudantes ingressantes de graduação que atendam ao edital são beneficiários.",
+      "resumo": "Programa de Bolsas de Incentivo Acadêmico (BIA 2027): propostas institucionais via AgilFAP para apoiar ingressantes oriundos de escolas públicas.",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/editais/todos/?c=aberto",
+          "sha256": "d1155d7e1b347d9a017e4d7fa3cc237240a7511cd28842784b3a64a55479f823",
+          "ancora": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf",
+          "sha256": "dca40590a442f15b422a5aa24a34cea141ab6fffc7908bf42946a3e5385a122c"
+        }
+      ]
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_960fd6d7": {
+      "decisao": "JA_PUBLICADO",
+      "fonte": "FACEPE",
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_35_2026_PBPG_2027.1.pdf",
+      "inicio": "2026-10-21",
+      "prazo": "2027-01-11",
+      "fase": "Submissão de propostas",
+      "publico_alvo": "Coordenações de PPGs acadêmicos reconhecidos pela CAPES vinculados a ICTs de Pernambuco; não ter nota 3 ou inferior nas três últimas avaliações. Docentes credenciados e adimplentes; estudantes são indicados conforme edital.",
+      "resumo": "Programa de Concessão de Bolsas de Pós-Graduação para o primeiro semestre de 2027, com submissão institucional via AgilFAP.",
+      "documento": "https://www2.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_35_2026_PBPG_2027.1.pdf",
+      "evidencias": [
+        {
+          "url": "https://www2.facepe.br/editais/todos/?c=aberto",
+          "sha256": "da41f6bf34130e1e3a175712dcea468fb2f9a12eb432b20d468e11e7c08aa40f",
+          "ancora": "https://www2.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_35_2026_PBPG_2027.1.pdf"
+        },
+        {
+          "url": "https://www2.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_35_2026_PBPG_2027.1.pdf",
+          "sha256": "1bdc54cab5ccb502fe0f104ae375c4057ce3c84bd730c9f568aa2b1b8010f19c"
+        }
+      ],
+      "id_historico": "fundacao_de_amparo_a_ciencia_e_tecnologi_e3276423"
+    }
+  }
+}

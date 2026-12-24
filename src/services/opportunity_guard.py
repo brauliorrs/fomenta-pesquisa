@@ -106,10 +106,13 @@ def opportunity_gate(
 
     # O coletor FAPESQ usava públicos presumidos e notícias institucionais.
     # Tratar o texto herdado como não confirmado, inclusive em registros antigos.
-    if _fold(edital.get('fonte')).upper() in {'FAPESQ', 'FAPERN'}:
+    if _fold(edital.get('fonte')).upper() in {'FAPESQ', 'FAPERN', 'FACEPE'}:
         audience = _fold(edital.get('publico_alvo')).strip()
         inferred = {
             'publico-alvo nao confirmado no edital oficial',
+            'pesquisadores, grupos de pesquisa e instituicoes de pernambuco',
+            'startups, empreendedoras e inovadores',
+            'estudantes, bolsistas e pesquisadores',
             'pesquisadores, grupos de pesquisa e instituicoes cientificas da paraiba',
             'empresas, empreendedores, pesquisadores e icts da paraiba',
             'estudantes, bolsistas e pesquisadores vinculados a instituicoes da paraiba',

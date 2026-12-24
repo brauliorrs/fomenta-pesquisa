@@ -7,6 +7,10 @@ on:
       - 'tests/test_opportunity_guard.py'
       - 'tests/test_federal_sources.py'
       - 'tests/test_capes_review.py'
+      - 'tests/test_editorial_release.py'
+      - 'tests/test_continuous_audit.py'
+      - '.github/workflows/bot_editais.yml'
+      - 'data/liberacoes_editoriais_vigentes.json'
       - 'data/auditoria_capes.json'
       - 'data/fontes.json'
       - '.github/workflows/monitorar_fontes.yml'
@@ -38,6 +42,8 @@ jobs:
           python -m unittest discover -s tests -p 'test_source_expansion.py' -v
           python -m unittest discover -s tests -p 'test_federal_sources.py' -v
           python -m unittest discover -s tests -p 'test_capes_review.py' -v
+          python -m unittest discover -s tests -p 'test_editorial_release.py' -v
+          python -m unittest discover -s tests -p 'test_continuous_audit.py' -v
           python -m unittest discover -s tests -p 'test_publication_queue.py' -v
           python -m unittest discover -s tests -p 'test_deadline_evidence.py' -v
           python -m unittest discover -s tests -p 'test_stage2_inventory.py' -v

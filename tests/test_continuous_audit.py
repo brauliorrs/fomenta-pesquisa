@@ -68,6 +68,7 @@ class ContinuousAuditTests(unittest.TestCase):
         import json
         row={'id':'a','titulo':'Chamada de pesquisa', 'fonte':'FACEPE',
              'link':'https://example.org/edital.pdf',
+             'publico_alvo':'Docentes doutores com vínculo formal em ICT',
              'data_expiracao':'2026-11-29', 'pronto_para_postagem':True}
         evidence={'registros':{'a':{'link_cadastrado':row['link'],
                    'classificacao':'falha_http_403',

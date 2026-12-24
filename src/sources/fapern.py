@@ -3,6 +3,9 @@ from __future__ import annotations
 import json
 import re
 from typing import Any
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import unquote, urljoin, urlsplit
 
 import requests
@@ -10,7 +13,7 @@ from bs4 import BeautifulSoup
 
 from src.services.deadline_evidence import extract_registration_deadlines
 
-from src.sources.base_source import BaseSource
+from src.sources.base_source import BaseSource, SourceParseError
 
 
 class FAPERNSource(BaseSource):
@@ -37,36 +40,67 @@ class FAPERNSource(BaseSource):
     }
 
     def collect(self) -> list[dict[str, Any]]:
-        items: list[dict[str, Any]] = []
-        seen: set[str] = set()
-        empty_pages = 0
+        # The news API is not an authoritative calls directory.
+        year = datetime.now(ZoneInfo('America/Sao_Paulo')).year
+        root = 'https://www.fapern.rn.gov.br/documentos/Editais/'
+        folders = {}
+        for edition in (year, year - 1):
+            directory = f'{root}Editais%20{edition}/'
+            try:
+                response = self.request('GET', directory, allow_insecure=False)
+                if urlsplit(response.url).hostname != 'www.fapern.rn.gov.br':
+                    raise SourceParseError('FAPERN: redirecionamento fora do portal')
+                soup = self.soup(response.text)
+                pages = {urljoin(directory, a['href']) for a in soup.select('.pagination a[href]')}
+                for page in sorted(pages - {directory}):
+                    if urlsplit(page).hostname != 'www.fapern.rn.gov.br':
+                        raise SourceParseError('FAPERN: paginação externa')
+                    soup.append(self.soup(self.request('GET', page, allow_insecure=False).text))
+                count = 0
+                for a in soup.select('a[title][href]'):
+                    url = urljoin(directory, a['href'])
+                    title = a['title']
+                    if url.startswith(directory) and url != directory and re.match(r'Edital\s+\d+', title, re.I):
+                        folders[url] = title
+                        count += 1
+                if not count:
+                    self.diagnostics.append(f'FAPERN: diretório {edition} sem pastas reconhecidas')
+            except (requests.RequestException, SourceParseError) as exc:
+                self.diagnostics.append(f'FAPERN: falha diretório {edition}: {exc}')
+        if not folders:
+            raise SourceParseError('; '.join(self.diagnostics) or 'FAPERN: nenhum diretório reconhecido')
 
-        for page in range(1, self.MAX_PAGES + 1):
-            payload = self._fetch_page(page)
-            if payload is None:
-                break
-            if not payload:
-                empty_pages += 1
-                if page > 1:
-                    break
-                continue
-
-            page_relevant = 0
-            for entry in payload:
-                item = self._build_item(entry)
-                if not item or item['link'] in seen:
-                    continue
-                seen.add(item['link'])
-                items.append(item)
-                page_relevant += 1
-
-            if page_relevant == 0:
-                empty_pages += 1
-                if empty_pages >= 2:
-                    break
+        def examine(pair):
+            link, title = pair
+            try:
+                response = self.request('GET', link, allow_insecure=False)
+                if urlsplit(response.url).hostname != 'www.fapern.rn.gov.br':
+                    raise SourceParseError('redirecionamento fora do portal')
+                soup = self.soup(response.text)
+                docs = soup.select('a.document-link[data-file-title]')
+                if not docs:
+                    raise SourceParseError('nenhum documento associado')
+                labels = [d['data-file-title'] for d in docs]
+                # Names are a triage signal, not a documentary decision.
+                final = next((label for label in labels if re.search(r'homolog|resultado final(?! preliminar)', label, re.I)), '')
+                return dict(titulo=title, orgao=self.config.nome, fonte=self.config.sigla,
+                            uf=self.config.uf, categoria=self._infer_categoria(title, ''),
+                            link=link, resumo=title + (f' — documento de fase posterior: {final}' if final else ''),
+                            publico_alvo='Público-alvo não confirmado no edital oficial',
+                            data_abertura=None, data_expiracao=None, status="pendente_revalidacao", bloqueio_recuperacao_prazo=True), None
+            except (requests.RequestException, SourceParseError) as exc:
+                return None, f'FAPERN: {link}: {exc}'
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            results = list(pool.map(examine, folders.items()))
+        items = []
+        for item, error in results:
+            if error:
+                self.diagnostics.append(error)
             else:
-                empty_pages = 0
-
+                items.append(item)
+        self.diagnostics.append(f'{len(items)}/{len(folders)} pastas oficiais: cronogramas e público exigem revisão documental.')
+        if not items:
+            raise SourceParseError('; '.join(self.diagnostics))
         return items
 
     def fetch(self) -> str:
@@ -100,13 +134,13 @@ class FAPERNSource(BaseSource):
             status_code = exc.response.status_code if exc.response is not None else None
             if page > 1 and status_code == 400:
                 return None
-            return []
+            raise
         except requests.RequestException:
-            return []
+            raise
 
         payload = response.json()
         if not isinstance(payload, list):
-            return []
+            raise SourceParseError('FAPERN: resposta da API malformada')
         return [entry for entry in payload if isinstance(entry, dict)]
 
     def _build_item(self, entry: dict[str, Any]) -> dict[str, Any] | None:
