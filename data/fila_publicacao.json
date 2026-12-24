@@ -1,27 +1,21 @@
 {
-  "generated_at": "2026-12-24T09:52:55.355558-03:00",
+  "generated_at": "2026-12-24T17:27:46.434784-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
-  "total_elegiveis_automaticamente": 20,
+  "total_elegiveis_automaticamente": 18,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-24T09:52:55.358814-03:00",
+    "gerado_em": "2026-12-24T17:59:39.771160-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
     "publicacoes_feed_hoje": 0,
     "carrossel_ja_publicado_hoje": false,
     "capacidade_restante_hoje": 10,
-    "total_ineditos": 20,
-    "previstos_no_horizonte": 20,
+    "total_ineditos": 18,
+    "previstos_no_horizonte": 18,
     "em_risco_antes_do_vencimento": 0,
     "itens_em_risco": [],
     "fora_do_horizonte": 0,
     "ids_fora_do_horizonte": [],
     "previsoes": [
-      {
-        "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_a999578f",
-        "data_prevista": "2026-12-24",
-        "prazo": "2026-12-27T23:59:00-03:00",
-        "horario_publicacao_confirmado": false
-      },
       {
         "id": "coordenacao_de_aperfeicoamento_de_pessoa_48cc8eaa",
         "data_prevista": "2026-12-24",
@@ -29,15 +23,15 @@
         "horario_publicacao_confirmado": false
       },
       {
-        "id": "conselho_nacional_de_desenvolvimento_cie_768de8a0",
+        "id": "instituto_de_pesquisa_economica_aplicada_36f49983",
         "data_prevista": "2026-12-24",
-        "prazo": "2027-01-07T23:59:00-03:00",
+        "prazo": "2027-01-05",
         "horario_publicacao_confirmado": false
       },
       {
-        "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_d0266329",
+        "id": "conselho_nacional_de_desenvolvimento_cie_768de8a0",
         "data_prevista": "2026-12-24",
-        "prazo": "2027-01-11T17:00:00-03:00",
+        "prazo": "2027-01-07T23:59:00-03:00",
         "horario_publicacao_confirmado": false
       },
       {
@@ -77,15 +71,15 @@
         "horario_publicacao_confirmado": false
       },
       {
-        "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_b46fd5e4",
-        "data_prevista": "2026-12-25",
-        "prazo": "2027-02-15T23:59:00-03:00",
+        "id": "coordenacao_de_aperfeicoamento_de_pessoa_7eeb3dd0",
+        "data_prevista": "2026-12-24",
+        "prazo": "2027-02-17T18:00:00-03:00",
         "horario_publicacao_confirmado": false
       },
       {
-        "id": "coordenacao_de_aperfeicoamento_de_pessoa_7eeb3dd0",
+        "id": "fundacao_carlos_chagas_filho_de_amparo_a_78c265b3",
         "data_prevista": "2026-12-25",
-        "prazo": "2027-02-17T18:00:00-03:00",
+        "prazo": "2027-02-17",
         "horario_publicacao_confirmado": false
       },
       {
@@ -129,54 +123,22 @@
         "data_prevista": "2026-12-25",
         "prazo": "2027-03-31T23:59:00-03:00",
         "horario_publicacao_confirmado": false
-      },
-      {
-        "id": "coordenacao_de_aperfeicoamento_de_pessoa_b1dda070",
-        "data_prevista": "2026-12-25",
-        "prazo": "2027-04-28T17:00:00-03:00",
-        "horario_publicacao_confirmado": false
       }
     ],
     "alerta_gargalo": false,
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
   },
-  "total_registros_catalogo_distintos": 264,
-  "total_bloqueados_ou_sem_prazo": 214,
-  "total_encerrados_monitorados": 9,
+  "total_registros_catalogo_distintos": 295,
+  "total_bloqueados_ou_sem_prazo": 250,
+  "total_encerrados_monitorados": 6,
   "tipo_fila": "fila_1_ineditos",
-  "total_prontos": 20,
-  "total_ineditos": 20,
-  "total_ja_publicados": 30,
+  "total_prontos": 18,
+  "total_ineditos": 18,
+  "total_ja_publicados": 27,
   "itens": [
     {
       "posicao_fila": 1,
-      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_a999578f",
-      "titulo": "Edital nº 36/2026 — Ciência, Tecnologia e Inovação nos Museus de Pernambuco",
-      "fonte": "FACEPE",
-      "orgao": "Fundação de Amparo a Ciencia e Tecnologia do Estado de Pernambuco",
-      "prazo": "2026-12-27T23:59:00-03:00",
-      "status": "atualizado",
-      "score_editorial": 100,
-      "ultima_postagem": null,
-      "quantidade_postagens": 0,
-      "instagram_feed_publicado": false,
-      "validacao_inscricoes": "aprovado_editorialmente_revalidar_antes_da_postagem",
-      "repostagem_bloqueada": false,
-      "urgencia_dias": 3,
-      "risco_vencimento": "prazo_futuro_confirmado_com_horario",
-      "prazo_com_horario": true,
-      "link": "https://www2.facepe.br/wp-content/uploads/2026/11/36_2026_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2027.pdf",
-      "caption": "Oportunidade no radar: Edital nº 36/2026 — Ciência, Tecnologia e Inovação nos Museus de Pernambuco\nPrazo encerra em 3 dias.\n\nApoio a projetos de ciência, tecnologia e inovação em museus de Pernambuco. Inscrições por formulário eletrônico até 27/12/2026, às 23h59, conforme errata de 23/12.\n\nInstituição: Fundação de Amparo a Ciencia e Tecnologia do Estado de Pernambuco\nPúblico-alvo: Coordenadores com mestrado ou doutorado e vínculo formal com instituição pública ou privada sem fins lucrativos que abrigue museu em Pernambuco, em funcionamento e criado antes de 01/01/2025\nTipo: Bolsa\nAbertura das inscrições: 13/11/2026\nPrazo final: 27/12/2026\n\nLink oficial do edital:\nhttps://www2.facepe.br/wp-content/uploads/2026/11/36_2026_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2027.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Facepe #Bolsapesquisa #Chamadapublica #Inovacao #Empreendedorismo",
-      "card_header": "EDITAL FACEPE",
-      "card_title": "Edital nº 36/2026 — Ciência, Tecnologia e Inovação nos Museus de Pernambuco",
-      "card_deadline": "PRAZO: 27/12",
-      "card_summary": "Apoio a projetos de ciência, tecnologia e inovação em museus de Pernambuco.",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    },
-    {
-      "posicao_fila": 2,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_48cc8eaa",
       "titulo": "Pé-de-meia Licenciaturas",
       "fonte": "CAPES",
@@ -198,6 +160,32 @@
       "card_title": "Pé-de-meia Licenciaturas",
       "card_deadline": "PRAZO: 30/12",
       "card_summary": "Pé-de-Meia Licenciaturas: bolsa de atratividade e formação para a docência. Pré-inscrições em fluxo contínuo até 30/12/2026.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    },
+    {
+      "posicao_fila": 2,
+      "id": "instituto_de_pesquisa_economica_aplicada_36f49983",
+      "titulo": "Chamada Pública 039/2026",
+      "fonte": "IPEA",
+      "orgao": "Instituto de Pesquisa Economica Aplicada",
+      "prazo": "2027-01-05",
+      "status": "novo",
+      "score_editorial": 90,
+      "ultima_postagem": null,
+      "quantidade_postagens": 0,
+      "instagram_feed_publicado": false,
+      "validacao_inscricoes": "triagem_automatica_sem_homologacao_do_prazo_oficial",
+      "repostagem_bloqueada": false,
+      "urgencia_dias": 12,
+      "risco_vencimento": "prazo_futuro_sem_horario",
+      "prazo_com_horario": false,
+      "link": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16650-chamada-publica-039-2026",
+      "caption": "Oportunidade no radar: Chamada Pública 039/2026\n\nIpea - Instituto de Pesquisa Econômica Aplicada.\n\nInstituição: Instituto de Pesquisa Economica Aplicada\nPúblico-alvo: Pesquisadores e bolsistas\nTipo: Pesquisa\nAbertura das inscrições: Não informado\nPrazo final: 05/01/2027\n\nLink oficial do edital:\nhttps://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16650-chamada-publica-039-2026\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Ipea #Projetosdepesquisa #Chamadapublica #Pesquisadores",
+      "card_header": "EDITAL IPEA",
+      "card_title": "Chamada Pública 039/2026",
+      "card_deadline": "PRAZO: 05/01",
+      "card_summary": "Ipea - Instituto de Pesquisa Econômica Aplicada.",
       "card_handle": "@editais.pesquisa",
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
@@ -229,32 +217,6 @@
     },
     {
       "posicao_fila": 4,
-      "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_d0266329",
-      "titulo": "EDITAL Nº 33/2026 - SELEÇÃO DE EQUIPES PARA O PROGRAMA CELSO FURTADO DE INOVAÇÃO EDUCACIONAL E DESENVOLVIMENTO REGIONAL NO SISTEMA PRISIONAL",
-      "fonte": "FAPESQ",
-      "orgao": "Fundação de Apoio a Pesquisa do Estado da Paraiba",
-      "prazo": "2027-01-11T17:00:00-03:00",
-      "status": "atualizado",
-      "score_editorial": 100,
-      "ultima_postagem": null,
-      "quantidade_postagens": 0,
-      "instagram_feed_publicado": false,
-      "validacao_inscricoes": "aprovado_editorialmente_revalidar_antes_da_postagem",
-      "repostagem_bloqueada": false,
-      "urgencia_dias": 18,
-      "risco_vencimento": "prazo_futuro_confirmado_com_horario",
-      "prazo_com_horario": true,
-      "link": "https://fapesq.rpp.br/editais/2026/edital-no-33-2026-selecao-de-equipes-para-o-programa-celso-furtado-de-inovacao-educacional-e-desenvolvimento-regional-no-sistema-prisional",
-      "caption": "Oportunidade no radar: EDITAL Nº 33/2026 - SELEÇÃO DE EQUIPES PARA O PROGRAMA CELSO FURTADO DE INOVAÇÃO EDUCACIONAL E DESENVOLVIMENTO REGIONAL NO SISTEMA PRISIONAL\n\nSeleção de 10 equipes com projetos de pesquisa e inovação educacional no sistema prisional, em cinco eixos temáticos do Programa Celso Furtado. Inscrições gratuitas pelo SIGFAPESQ até 11/01/2027 às 17h, conforme retificação de 08/10/2026.\n\nInstituição: Fundação de Apoio a Pesquisa do Estado da Paraiba\nPúblico-alvo: Equipes vinculadas a unidades prisionais da Paraíba: 4 a 6 reeducandos matriculados na EJA (ciclos IV a VI), um professor mentor atuante na unidade e indicação de um suplente. O mentor inscreve a equipe; observam-se os itens 3 a 5.\nTipo: Inovacao\nAbertura das inscrições: 29/06/2026\nPrazo final: 11/01/2027\n\nLink oficial do edital:\nhttps://fapesq.rpp.br/editais/2026/edital-no-33-2026-seleção-de-equipes-para-o-programa-celso-furtado-de-inovacao-educacional-e-desenvolvimento-regional-no-sistema-prisional\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesq #Projetosdepesquisa #Selecao #Chamadapublica #Inovacao",
-      "card_header": "EDITAL FAPESQ",
-      "card_title": "EDITAL Nº 33/2026 - SELEÇÃO DE EQUIPES PARA O PROGRAMA CELSO FURTADO DE INOVAÇÃO",
-      "card_deadline": "PRAZO: 11/01",
-      "card_summary": "Seleção de 10 equipes com projetos de pesquisa e inovação educacional no sistema prisional, em cinco eixos temáticos do Programa Celso Furtado.",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    },
-    {
-      "posicao_fila": 5,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_6822bd84",
       "titulo": "Programa Brasileiro de Professores no CERN",
       "fonte": "CAPES",
@@ -280,7 +242,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 6,
+      "posicao_fila": 5,
       "id": "conselho_nacional_de_desenvolvimento_cie_507fe90e",
       "titulo": "Chamada Pública CNPq/Petrobras nº 31/2026 - Projeto InspirAÇÃO",
       "fonte": "CNPQ",
@@ -306,7 +268,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 7,
+      "posicao_fila": 6,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_277fb150",
       "titulo": "Projetos de Cooperação entre Instituições para Qualificação de Profissionais de Nível Superior (PCI)",
       "fonte": "CAPES",
@@ -332,7 +294,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 8,
+      "posicao_fila": 7,
       "id": "conselho_nacional_de_desenvolvimento_cie_53a09d36",
       "titulo": "Chamada Pública CNPq/Embrapii nº 39/2026 - Programa de Mestrado e Doutorado para Inovação (MAI/DAI) CNPq/Embrapii",
       "fonte": "CNPQ",
@@ -358,7 +320,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 9,
+      "posicao_fila": 8,
       "id": "conselho_nacional_de_desenvolvimento_cie_58f61a96",
       "titulo": "Chamada Pública CNPq/MCTI N° 36/2026 - Apoio a cursos de curta duração em biodiversidade, no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica (CFBBA)",
       "fonte": "CNPQ",
@@ -384,7 +346,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 10,
+      "posicao_fila": 9,
       "id": "conselho_nacional_de_desenvolvimento_cie_96ed289a",
       "titulo": "Chamada CNPq/MIR Nº 22/2026 - Ciência e Tecnologia para Fortalecimento do Sistema Nacional de Promoção da Igualdade Racial",
       "fonte": "CNPQ",
@@ -410,33 +372,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 11,
-      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_b46fd5e4",
-      "titulo": "Edital nº 39/2026 — Programa de Bolsas de Incentivo Acadêmico(BIA 2027)",
-      "fonte": "FACEPE",
-      "orgao": "Fundação de Amparo a Ciencia e Tecnologia do Estado de Pernambuco",
-      "prazo": "2027-02-15T23:59:00-03:00",
-      "status": "atualizado",
-      "score_editorial": 100,
-      "ultima_postagem": null,
-      "quantidade_postagens": 0,
-      "instagram_feed_publicado": false,
-      "validacao_inscricoes": "aprovado_editorialmente_revalidar_antes_da_postagem",
-      "repostagem_bloqueada": false,
-      "urgencia_dias": 53,
-      "risco_vencimento": "prazo_futuro_confirmado_com_horario",
-      "prazo_com_horario": true,
-      "link": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf",
-      "caption": "Oportunidade no radar: Edital nº 39/2026 — Programa de Bolsas de Incentivo Acadêmico(BIA 2027)\n\nPrograma de Bolsas de Incentivo Acadêmico (BIA 2027): propostas institucionais via AgilFAP para apoiar ingressantes oriundos de escolas públicas.\n\nInstituição: Fundação de Amparo a Ciencia e Tecnologia do Estado de Pernambuco\nPúblico-alvo: Instituições públicas de ensino superior de Pernambuco, por coordenador institucional do BIA designado pelo dirigente máximo; estudantes ingressantes de graduação que atendam ao edital são beneficiários.\nTipo: Bolsa\nAbertura das inscrições: 23/12/2026\nPrazo final: 15/02/2027\n\nLink oficial do edital:\nhttps://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Facepe #Bolsapesquisa #Chamadapublica #Instituicoesdepesquisa #Estudantes",
-      "card_header": "EDITAL FACEPE",
-      "card_title": "Edital nº 39/2026 — Programa de Bolsas de Incentivo Acadêmico(BIA 2027)",
-      "card_deadline": "PRAZO: 15/02",
-      "card_summary": "Programa de Bolsas de Incentivo Acadêmico (BIA 2027): propostas institucionais via AgilFAP para apoiar ingressantes oriundos de escolas públicas.",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    },
-    {
-      "posicao_fila": 12,
+      "posicao_fila": 10,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_7eeb3dd0",
       "titulo": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026",
       "fonte": "CAPES",
@@ -462,7 +398,33 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 13,
+      "posicao_fila": 11,
+      "id": "fundacao_carlos_chagas_filho_de_amparo_a_78c265b3",
+      "titulo": "Edital FAPERJ Nº 42/2026 – Programa de Mobilidade Internacional FAPERJ-FRANÇA (6ª edição)",
+      "fonte": "FAPERJ",
+      "orgao": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro",
+      "prazo": "2027-02-17",
+      "status": "novo",
+      "score_editorial": 100,
+      "ultima_postagem": null,
+      "quantidade_postagens": 0,
+      "instagram_feed_publicado": false,
+      "validacao_inscricoes": "triagem_automatica_sem_homologacao_do_prazo_oficial",
+      "repostagem_bloqueada": false,
+      "urgencia_dias": 55,
+      "risco_vencimento": "prazo_futuro_sem_horario",
+      "prazo_com_horario": false,
+      "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_42_2026_–_Programa_de_Mobilidade_Internacional_FAPERJ-FRANÇA_(6ª_edição).pdf",
+      "caption": "Oportunidade no radar: Edital FAPERJ Nº 42/2026 – Programa de Mobilidade Internacional FAPERJ-FRANÇA (6ª edição)\n\nA oportunidade está aberta para pesquisadores, grupos de pesquisa e instituições do Rio de Janeiro na categoria pesquisa, com abertura registrada em 21/12/2026 e prazo final em 17/02/2027.\n\nInstituição: Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro\nPúblico-alvo: Pesquisadores, grupos de pesquisa e instituições do Rio de Janeiro\nTipo: Pesquisa\nAbertura das inscrições: 21/12/2026\nPrazo final: 17/02/2027\n\nLink oficial do edital:\nhttps://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_42_2026_–_Programa_de_Mobilidade_Internacional_FAPERJ-FRANÇA_(6ª_edição).pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Faperj #Projetosdepesquisa #Chamadapublica #Cooperacaocientifica #Pesquisadores",
+      "card_header": "EDITAL FAPERJ",
+      "card_title": "FAPERJ Nº 42/2026 – Mobilidade Internacional FAPERJ-FRANÇA (6ª edição)",
+      "card_deadline": "PRAZO: 17/02",
+      "card_summary": "Voltado a pesquisadores, grupos de pesquisa e instituições do Rio de Janeiro. Prazo final em 17/02/2027. Confira os critérios no edital.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    },
+    {
+      "posicao_fila": 12,
       "id": "conselho_nacional_de_desenvolvimento_cie_56c23fd2",
       "titulo": "Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
       "fonte": "CNPQ",
@@ -488,7 +450,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 14,
+      "posicao_fila": 13,
       "id": "conselho_nacional_de_desenvolvimento_cie_648e9f22",
       "titulo": "CHAMADA CNPq N° 38/2026 - CIÊNCIA, TECNOLOGIA E INOVAÇÃO PARA ENFRENTAMENTO AO FEMINICÍDIO E ÀS VIOLÊNCIAS DE GÊNERO CONTRA AS MULHERES NO BRASIL",
       "fonte": "CNPQ",
@@ -514,7 +476,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 15,
+      "posicao_fila": 14,
       "id": "conselho_nacional_de_desenvolvimento_cie_545acf93",
       "titulo": "Chamada CNPq/MCTI/FNDCT - CT-HIDRO Nº 27/2026 – Vulnerabilidades em Eventos Climáticos Extremos",
       "fonte": "CNPQ",
@@ -540,7 +502,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 16,
+      "posicao_fila": 15,
       "id": "conselho_nacional_de_desenvolvimento_cie_7eedb51d",
       "titulo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
       "fonte": "CNPQ",
@@ -566,7 +528,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 17,
+      "posicao_fila": 16,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_9a543277",
       "titulo": "Programa de Mobilidade Brasillinois",
       "fonte": "CAPES",
@@ -592,7 +554,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 18,
+      "posicao_fila": 17,
       "id": "conselho_nacional_de_desenvolvimento_cie_14e1e4ae",
       "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
       "fonte": "CNPQ",
@@ -618,7 +580,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 19,
+      "posicao_fila": 18,
       "id": "conselho_nacional_de_desenvolvimento_cie_cdd4ed91",
       "titulo": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
       "fonte": "CNPQ",
@@ -640,32 +602,6 @@
       "card_title": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
       "card_deadline": "PRAZO: 31/03",
       "card_summary": "Chamada conjunta Brasil–França MCTI/CNPq/ANR para apoiar projetos de pesquisa bilaterais nas áreas temáticas especificadas.",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    },
-    {
-      "posicao_fila": 20,
-      "id": "coordenacao_de_aperfeicoamento_de_pessoa_b1dda070",
-      "titulo": "Programa Cátedra Jorge Amado",
-      "fonte": "CAPES",
-      "orgao": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
-      "prazo": "2027-04-28T17:00:00-03:00",
-      "status": "atualizado",
-      "score_editorial": 100,
-      "ultima_postagem": null,
-      "quantidade_postagens": 0,
-      "instagram_feed_publicado": false,
-      "validacao_inscricoes": "aprovado_editorialmente_revalidar_antes_da_postagem",
-      "repostagem_bloqueada": false,
-      "urgencia_dias": 125,
-      "risco_vencimento": "prazo_futuro_confirmado_com_horario",
-      "prazo_com_horario": true,
-      "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
-      "caption": "Oportunidade no radar: Programa Cátedra Jorge Amado\n\nCAPES/Universidade de Havana: seleção de catedrático em cultura e literatura. O aprovado poderá indicar bolsistas de pós-doutorado e doutorado sanduíche. Retificação de 24/12: candidaturas à cátedra até 28/04/2027 às 17h.\n\nInstituição: Coordenação de Aperfeiçoamento de Pessoal de Nível Superior\nPúblico-alvo: Docentes e orientadores em PPG elegível, com doutorado obtido há pelo menos 15 anos, 15 anos de experiência, vínculo elegível e demais critérios retificados. Pós-doutorado e sanduíche mediante indicação do catedrático aprovado.\nTipo: Bolsa\nAbertura das inscrições: Não informado\nPrazo final: 28/04/2027\n\nLink oficial do edital:\nhttps://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Capes #Bolsapesquisa #Selecao",
-      "card_header": "EDITAL CAPES",
-      "card_title": "Programa Cátedra Jorge Amado",
-      "card_deadline": "PRAZO: 28/04",
-      "card_summary": "CAPES/Universidade de Havana: seleção de catedrático em cultura e literatura. O aprovado poderá indicar bolsistas de pós-doutorado e doutorado sanduíche.",
       "card_handle": "@editais.pesquisa",
       "card_footer_note": "Link do edital e detalhes abaixo."
     }

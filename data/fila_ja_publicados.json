@@ -1,27 +1,21 @@
 {
-  "generated_at": "2026-12-24T09:52:55.355558-03:00",
+  "generated_at": "2026-12-24T17:27:46.434784-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
-  "total_elegiveis_automaticamente": 20,
+  "total_elegiveis_automaticamente": 18,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-24T09:52:55.358814-03:00",
+    "gerado_em": "2026-12-24T17:59:39.771160-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
     "publicacoes_feed_hoje": 0,
     "carrossel_ja_publicado_hoje": false,
     "capacidade_restante_hoje": 10,
-    "total_ineditos": 20,
-    "previstos_no_horizonte": 20,
+    "total_ineditos": 18,
+    "previstos_no_horizonte": 18,
     "em_risco_antes_do_vencimento": 0,
     "itens_em_risco": [],
     "fora_do_horizonte": 0,
     "ids_fora_do_horizonte": [],
     "previsoes": [
-      {
-        "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_a999578f",
-        "data_prevista": "2026-12-24",
-        "prazo": "2026-12-27T23:59:00-03:00",
-        "horario_publicacao_confirmado": false
-      },
       {
         "id": "coordenacao_de_aperfeicoamento_de_pessoa_48cc8eaa",
         "data_prevista": "2026-12-24",
@@ -29,15 +23,15 @@
         "horario_publicacao_confirmado": false
       },
       {
-        "id": "conselho_nacional_de_desenvolvimento_cie_768de8a0",
+        "id": "instituto_de_pesquisa_economica_aplicada_36f49983",
         "data_prevista": "2026-12-24",
-        "prazo": "2027-01-07T23:59:00-03:00",
+        "prazo": "2027-01-05",
         "horario_publicacao_confirmado": false
       },
       {
-        "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_d0266329",
+        "id": "conselho_nacional_de_desenvolvimento_cie_768de8a0",
         "data_prevista": "2026-12-24",
-        "prazo": "2027-01-11T17:00:00-03:00",
+        "prazo": "2027-01-07T23:59:00-03:00",
         "horario_publicacao_confirmado": false
       },
       {
@@ -77,15 +71,15 @@
         "horario_publicacao_confirmado": false
       },
       {
-        "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_b46fd5e4",
-        "data_prevista": "2026-12-25",
-        "prazo": "2027-02-15T23:59:00-03:00",
+        "id": "coordenacao_de_aperfeicoamento_de_pessoa_7eeb3dd0",
+        "data_prevista": "2026-12-24",
+        "prazo": "2027-02-17T18:00:00-03:00",
         "horario_publicacao_confirmado": false
       },
       {
-        "id": "coordenacao_de_aperfeicoamento_de_pessoa_7eeb3dd0",
+        "id": "fundacao_carlos_chagas_filho_de_amparo_a_78c265b3",
         "data_prevista": "2026-12-25",
-        "prazo": "2027-02-17T18:00:00-03:00",
+        "prazo": "2027-02-17",
         "horario_publicacao_confirmado": false
       },
       {
@@ -129,131 +123,21 @@
         "data_prevista": "2026-12-25",
         "prazo": "2027-03-31T23:59:00-03:00",
         "horario_publicacao_confirmado": false
-      },
-      {
-        "id": "coordenacao_de_aperfeicoamento_de_pessoa_b1dda070",
-        "data_prevista": "2026-12-25",
-        "prazo": "2027-04-28T17:00:00-03:00",
-        "horario_publicacao_confirmado": false
       }
     ],
     "alerta_gargalo": false,
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
   },
-  "total_registros_catalogo_distintos": 264,
-  "total_bloqueados_ou_sem_prazo": 214,
-  "total_encerrados_monitorados": 9,
+  "total_registros_catalogo_distintos": 295,
+  "total_bloqueados_ou_sem_prazo": 250,
+  "total_encerrados_monitorados": 6,
   "tipo_fila": "fila_2_ja_publicados",
-  "total_ja_publicados": 30,
-  "total_ineditos": 20,
+  "total_ja_publicados": 27,
+  "total_ineditos": 18,
   "itens": [
     {
       "posicao_fila": 1,
-      "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_271e831e",
-      "titulo": "Fapern lança edital para vaga remanescente com atuação em Mossoró",
-      "fonte": "FAPERN",
-      "orgao": "Fundação de Apoio a Pesquisa do Estado do Rio Grande do Norte",
-      "prazo": "2026-03-23",
-      "status": "encerrado",
-      "score_editorial": 0,
-      "ultima_postagem": "2026-05-23T03:42:42.695039-03:00",
-      "quantidade_postagens": 1,
-      "instagram_feed_publicado": true,
-      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
-      "repostagem_bloqueada": true,
-      "urgencia_dias": -276,
-      "risco_vencimento": "vencido",
-      "prazo_com_horario": false,
-      "link": "https://www.fapern.rn.gov.br/materia/fapern-lanca-edital-para-vaga-remanescente-com-atuacao-em-mossoro/",
-      "caption": "Inscrições encerradas: Fapern lança edital para vaga remanescente com atuação em Mossoró\n\nDocumento oficial: https://www.fapern.rn.gov.br/materia/fapern-lanca-edital-para-vaga-remanescente-com-atuacao-em-mossoro/",
-      "card_header": "EDITAL FAPERN",
-      "card_title": "Fapern lança edital para vaga remanescente com atuação em Mossoró",
-      "card_deadline": "INSCRIÇÕES ENCERRADAS",
-      "card_summary": "Consulte o documento oficial para acompanhar a seleção.",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    },
-    {
-      "posicao_fila": 2,
-      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_77a2b77d",
-      "titulo": "10/2026 -",
-      "fonte": "FACEPE",
-      "orgao": "Fundação de Amparo a Ciencia e Tecnologia do Estado de Pernambuco",
-      "prazo": "2026-05-15",
-      "status": "encerrado",
-      "score_editorial": 0,
-      "ultima_postagem": "2026-05-05T03:16:09.815766-03:00",
-      "quantidade_postagens": 2,
-      "instagram_feed_publicado": true,
-      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
-      "repostagem_bloqueada": true,
-      "urgencia_dias": -223,
-      "risco_vencimento": "vencido",
-      "prazo_com_horario": false,
-      "link": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_Catedras__FACEPE.pdf",
-      "caption": "Inscrições encerradas: Edital Cátedras\n\nDocumento oficial: https://www.facepe.br/wp-content/uploads/2026/03/Edital_Catedras__FACEPE.pdf",
-      "card_header": "EDITAL FACEPE",
-      "card_title": "Edital Cátedras",
-      "card_deadline": "INSCRIÇÕES ENCERRADAS",
-      "card_summary": "Consulte o documento oficial para acompanhar a seleção.",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    },
-    {
-      "posicao_fila": 3,
-      "id": "fundacao_de_amparo_a_pesquisa_do_estado__72a7bbef",
-      "titulo": "EDITAL Nº 007/2026 – PROGRAMA DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO REGIONAL DO PIAUÍ (PDCTR-PI)",
-      "fonte": "FAPEPI",
-      "orgao": "Fundação de Amparo à Pesquisa do Estado do Piaui",
-      "prazo": "2026-12-21",
-      "status": "atualizado",
-      "score_editorial": 100,
-      "ultima_postagem": "2026-08-01T03:18:37.167196-03:00",
-      "quantidade_postagens": 1,
-      "instagram_feed_publicado": true,
-      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
-      "repostagem_bloqueada": true,
-      "urgencia_dias": -3,
-      "risco_vencimento": "vencido",
-      "prazo_com_horario": false,
-      "link": "https://www.fapepi.pi.gov.br/wp-content/uploads/2026/06/EDITAL-007-2026.pdf",
-      "caption": "Oportunidade no radar: EDITAL Nº 007/2026 – PROGRAMA DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO REGIONAL DO PIAUÍ (PDCTR-PI)\nPrazo encerra em 2 dias.\n\nA oportunidade está aberta para empresas, empreendedores, pesquisadores e ICTs do Piaui na categoria bolsa, com abertura registrada em 20/12/1993 e prazo final em 21/12/2026.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado do Piaui\nPúblico-alvo: Empresas, empreendedores, pesquisadores e ICTs do Piaui\nTipo: Bolsa\nAbertura das inscrições: 20/12/1993\nPrazo final: 21/12/2026\n\nLink oficial do edital:\nhttps://www.fapepi.pi.gov.br/wp-content/uploads/2026/06/EDITAL-007-2026.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapepi #Projetosdepesquisa #Bolsapesquisa #Chamadapublica #Inovacao",
-      "card_header": "EDITAL FAPEPI",
-      "card_title": "EDITAL Nº 007/2026 – PROGRAMA DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO REGIONAL DO",
-      "card_deadline": "PRAZO: 21/12",
-      "card_summary": "Voltado a empresas, empreendedores, pesquisadores e ICTs do Piaui. Prazo final em 21/12/2026. Confira os critérios no edital.",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    },
-    {
-      "posicao_fila": 4,
-      "id": "fundacao_carlos_chagas_filho_de_amparo_a_8a280244",
-      "titulo": "Edital FAPERJ Nº 35/2026 – Programa de Atração de Grupos de Pesquisa do Cone Sul",
-      "fonte": "FAPERJ",
-      "orgao": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro",
-      "prazo": "2026-12-21",
-      "status": "atualizado",
-      "score_editorial": 100,
-      "ultima_postagem": "2026-11-05T18:56:22.907316-03:00",
-      "quantidade_postagens": 1,
-      "instagram_feed_publicado": true,
-      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
-      "repostagem_bloqueada": true,
-      "urgencia_dias": -3,
-      "risco_vencimento": "vencido",
-      "prazo_com_horario": false,
-      "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf",
-      "caption": "Oportunidade no radar: Edital FAPERJ Nº 35/2026 – Programa de Atração de Grupos de Pesquisa do Cone Sul\nPrazo encerra em 2 dias.\n\nA oportunidade está aberta para pesquisadores, bolsistas e programas de pos-graduacao na categoria bolsa, com abertura registrada em 20/02/2017 e prazo final em 21/12/2026.\n\nInstituição: Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro\nPúblico-alvo: Pesquisadores, bolsistas e programas de pos-graduacao\nTipo: Bolsa\nAbertura das inscrições: 20/02/2017\nPrazo final: 21/12/2026\n\nLink oficial do edital:\nhttps://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Faperj #Projetosdepesquisa #Bolsapesquisa #Chamadapublica #Pesquisadores",
-      "card_header": "EDITAL FAPERJ",
-      "card_title": "FAPERJ Nº 35/2026 – Atração de Grupos de Pesquisa do Cone Sul",
-      "card_deadline": "PRAZO: 21/12",
-      "card_summary": "Voltado a pesquisadores, bolsistas e programas de pos-graduacao. Prazo final em 21/12/2026. Confira os critérios no edital.",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    },
-    {
-      "posicao_fila": 5,
       "id": "fundacao_de_apoio_ao_desenvolvimento_do__9e4e6a8b",
       "titulo": "PROGRAMA CENTELHA MS",
       "fonte": "FUNDECT",
@@ -270,7 +154,7 @@
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/03/Programa-Centelha-3-MS.pdf",
-      "caption": "Oportunidade no radar: PROGRAMA CENTELHA MS\n\n25 mar 2026 PROGRAMA CENTELHA MS Programa Centelha visa estimular a criação de empreendimentos inovadores e disseminar a cultura empreendedora no Brasil. Aos projetos selecionados, o Programa oferece capacitações, recursos financeiros e outros tipos de suporte, a fim de impulsionar a.\n\nInstituição: Fundação de Apoio ao Desenvolvimento do Ensino, Ciencia e Tecnologia do Estado de Mato Grosso do Sul\nPúblico-alvo: Empreendedores, startups, pesquisadores e ambientes de inovacao de Mato Grosso do Sul\nTipo: Inovacao\nAbertura das inscrições: 27/03/2026\nPrazo final: 30/12/2026\n\nLink oficial do edital:\nhttps://www.fundect.ms.gov.br/wp-content/uploads/2026/03/Programa-Centelha-3-MS.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fundect #Projetosdepesquisa #Inovacao #Empreendedorismo #Pesquisadores",
+      "caption": "Oportunidade no radar: PROGRAMA CENTELHA MS\nPrazo encerra em 6 dias.\n\n25 mar 2026 PROGRAMA CENTELHA MS Programa Centelha visa estimular a criação de empreendimentos inovadores e disseminar a cultura empreendedora no Brasil. Aos projetos selecionados, o Programa oferece capacitações, recursos financeiros e outros tipos de suporte, a fim de impulsionar a.\n\nInstituição: Fundação de Apoio ao Desenvolvimento do Ensino, Ciencia e Tecnologia do Estado de Mato Grosso do Sul\nPúblico-alvo: Empreendedores, startups, pesquisadores e ambientes de inovacao de Mato Grosso do Sul\nTipo: Inovacao\nAbertura das inscrições: 27/03/2026\nPrazo final: 30/12/2026\n\nLink oficial do edital:\nhttps://www.fundect.ms.gov.br/wp-content/uploads/2026/03/Programa-Centelha-3-MS.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fundect #Projetosdepesquisa #Inovacao #Empreendedorismo #Pesquisadores",
       "card_header": "EDITAL FUNDECT",
       "card_title": "PROGRAMA CENTELHA MS",
       "card_deadline": "PRAZO: 30/12",
@@ -279,7 +163,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 6,
+      "posicao_fila": 2,
       "id": "fundacao_de_amparo_a_pesquisa_do_acre_ed_d2203dce",
       "titulo": "EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025",
       "fonte": "FAPAC",
@@ -296,7 +180,7 @@
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapac.ac.gov.br/wp-content/uploads/2025/05/EDITAL.pdf",
-      "caption": "Oportunidade no radar: EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025\n\nCHAMAMENTO PÚBLICO PARA A SELEÇÃO DE ORGANIZAÇÕES DA SOCIEDADE CIVIL.\n\nInstituição: Fundação de Amparo à Pesquisa do Acre\nPúblico-alvo: Pesquisadores, bolsistas, mentores e empreendedores do Acre\nTipo: Inovacao\nAbertura das inscrições: 17/02/2012\nPrazo final: 31/12/2026\n\nLink oficial do edital:\nhttps://fapac.ac.gov.br/wp-content/uploads/2025/05/EDITAL.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapac #Projetosdepesquisa #Bolsapesquisa #Selecao #Chamadapublica",
+      "caption": "Oportunidade no radar: EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025\nPrazo encerra em 7 dias.\n\nCHAMAMENTO PÚBLICO PARA A SELEÇÃO DE ORGANIZAÇÕES DA SOCIEDADE CIVIL.\n\nInstituição: Fundação de Amparo à Pesquisa do Acre\nPúblico-alvo: Pesquisadores, bolsistas, mentores e empreendedores do Acre\nTipo: Inovacao\nAbertura das inscrições: 17/02/2012\nPrazo final: 31/12/2026\n\nLink oficial do edital:\nhttps://fapac.ac.gov.br/wp-content/uploads/2025/05/EDITAL.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapac #Projetosdepesquisa #Bolsapesquisa #Selecao #Chamadapublica",
       "card_header": "EDITAL FAPAC",
       "card_title": "EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025",
       "card_deadline": "PRAZO: 31/12",
@@ -305,7 +189,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 7,
+      "posicao_fila": 3,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__562385ad",
       "titulo": "Portaria FAPEMIG PRE nº 010/2023 - Credenciamento ao Programa de Capacitação de Recursos Humanos (PCRH)",
       "fonte": "FAPEMIG",
@@ -322,7 +206,7 @@
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://api.site.fapemig.br/wp-content/uploads/10671_PORTARIA-PRE-N°-0102023.pdf",
-      "caption": "Oportunidade no radar: Portaria FAPEMIG PRE nº 010/2023 - Credenciamento ao Programa de Capacitação de Recursos Humanos (PCRH)\n\nEstabelecer normas para o credenciamento e renovação de instituições públicas estaduais ao PCRH, que oferece bolsas e treinamentos para servidores envolvidos com ciência, tecnologia, inovação ou ensino superior.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Minas Gerais\nPúblico-alvo: - ICTs públicas estaduais (preferencialmente) - Outros órgãos da administração pública estadual com atuação em CT&I, ensino superior ou serviços técnico-científico\nTipo: Formacao\nAbertura das inscrições: 07/01/2026\nPrazo final: 31/12/2026\n\nLink oficial do edital:\nhttps://api.site.fapemig.br/wp-content/uploads/10671_PORTARIA-PRE-N°-0102023.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapemig #Bolsapesquisa #Inovacao #Empreendedorismo #Pesquisamg",
+      "caption": "Oportunidade no radar: Portaria FAPEMIG PRE nº 010/2023 - Credenciamento ao Programa de Capacitação de Recursos Humanos (PCRH)\nPrazo encerra em 7 dias.\n\nEstabelecer normas para o credenciamento e renovação de instituições públicas estaduais ao PCRH, que oferece bolsas e treinamentos para servidores envolvidos com ciência, tecnologia, inovação ou ensino superior.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Minas Gerais\nPúblico-alvo: - ICTs públicas estaduais (preferencialmente) - Outros órgãos da administração pública estadual com atuação em CT&I, ensino superior ou serviços técnico-científico\nTipo: Formacao\nAbertura das inscrições: 07/01/2026\nPrazo final: 31/12/2026\n\nLink oficial do edital:\nhttps://api.site.fapemig.br/wp-content/uploads/10671_PORTARIA-PRE-N°-0102023.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapemig #Bolsapesquisa #Inovacao #Empreendedorismo #Pesquisamg",
       "card_header": "EDITAL FAPEMIG",
       "card_title": "Portaria FAPEMIG PRE nº 010/2023 - Credenciamento ao Capacitação de Recursos Humanos",
       "card_deadline": "PRAZO: 31/12",
@@ -331,7 +215,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 8,
+      "posicao_fila": 4,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__8fa9c825",
       "titulo": "Edital Comunicar Ciência – 2026",
       "fonte": "FAPESP",
@@ -357,7 +241,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 9,
+      "posicao_fila": 5,
       "id": "instituto_serrapilheira_1a_chamada_publi_1eaac62c",
       "titulo": "1ª chamada pública de colaboração",
       "fonte": "SERRAPILHEIRA",
@@ -383,7 +267,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 10,
+      "posicao_fila": 6,
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_e3276423",
       "titulo": "35/2026 -",
       "fonte": "FACEPE",
@@ -409,7 +293,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 11,
+      "posicao_fila": 7,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__9a978eb6",
       "titulo": "PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1",
       "fonte": "FAPESP",
@@ -435,7 +319,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 12,
+      "posicao_fila": 8,
       "id": "fundacao_carlos_chagas_filho_de_amparo_a_2cfe607e",
       "titulo": "Edital FAPERJ Nº 37/2026 – Programa Bolsa de Pós-Doutorado Sênior (PDS)",
       "fonte": "FAPERJ",
@@ -461,7 +345,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 13,
+      "posicao_fila": 9,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_315be8dc",
       "titulo": "Chamada Pública de Unidades Embrapii nº 01/2026 – 3 Institutos Federais",
       "fonte": "EMBRAPII",
@@ -487,7 +371,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 14,
+      "posicao_fila": 10,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__87ba0e73",
       "titulo": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
       "fonte": "FAPESP",
@@ -513,7 +397,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 15,
+      "posicao_fila": 11,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__fb4efa9f",
       "titulo": "Auxílio à Inovação Regular – Iniciação Tecnológica: Bolsa FAPESP de Iniciação Tecnológica (IT)",
       "fonte": "FAPESP",
@@ -539,7 +423,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 16,
+      "posicao_fila": 12,
       "id": "conselho_nacional_das_fundacoes_estaduai_2ec029ee",
       "titulo": "Serrapilheira lança edital com R$ 3 milhões em apoio a cinco jovens cientistas",
       "fonte": "CONFAP",
@@ -565,7 +449,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 17,
+      "posicao_fila": 13,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_3761be4a",
       "titulo": "Chamada Pública Centro de Competência Embrapii nº 02/2026 – Inteligência Artificial para Produtividade Industrial",
       "fonte": "EMBRAPII",
@@ -591,7 +475,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 18,
+      "posicao_fila": 14,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__ee23fe8c",
       "titulo": "Chamada Pesquisa e Desenvolvimento de Plataformas Digitais Baseadas em Software Livre e Protocolos Abertos",
       "fonte": "FAPESP",
@@ -617,7 +501,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 19,
+      "posicao_fila": 15,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__c286716f",
       "titulo": "SPRINT 2026",
       "fonte": "FAPESP",
@@ -643,7 +527,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 20,
+      "posicao_fila": 16,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__09bd0d35",
       "titulo": "Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação",
       "fonte": "FAPESP",
@@ -669,7 +553,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 21,
+      "posicao_fila": 17,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__89a27b18",
       "titulo": "Edital do Programa FICA-SP (Fixação e Incentivo à Carreira Acadêmica em São Paulo)",
       "fonte": "FAPESP",
@@ -695,7 +579,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 22,
+      "posicao_fila": 18,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_4e806dfe",
       "titulo": "Chamada Interna nº 03 para Projetos de Alto Impacto em Descarbonização e Circularidade nos Setores de Aço e Cimento – GIZ/IKI",
       "fonte": "EMBRAPII",
@@ -721,7 +605,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 23,
+      "posicao_fila": 19,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__aff197c3",
       "titulo": "Chamada de Propostas FAPESP e Instituto Pasteur de Montevideo 2026",
       "fonte": "FAPESP",
@@ -747,7 +631,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 24,
+      "posicao_fila": 20,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_8306f6f9",
       "titulo": "Chamada Pública Centro de Competência Embrapii nº 01/2026 – Minerais Críticos para Transição Energética",
       "fonte": "EMBRAPII",
@@ -773,7 +657,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 25,
+      "posicao_fila": 21,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__fe0a452e",
       "titulo": "Chamada de Propostas CEPID – Ciências da Saúde, Biológicas, Agronomia e Veterinária",
       "fonte": "FAPESP",
@@ -799,7 +683,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 26,
+      "posicao_fila": 22,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__0ad58335",
       "titulo": "DIRETRIZES ESPECÍFICAS DA FAPEAM - CHAMADA TRANSNACIONAL CONJUNTA TRAJETÓRIAS PARA AS FLORESTAS: CONSTRUINDO CONHECIMENTO E SOLUÇÕES PARA FLORESTAS RESILIENTES E UM FUTURO SUSTENTÁVEL DE BASE FLORESTAL - “CHAMADA FOREST 2026”",
       "fonte": "FAPEAM",
@@ -825,7 +709,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 27,
+      "posicao_fila": 23,
       "id": "fundacao_de_amparo_a_pesquisa_e_inovacao_77bc2ae8",
       "titulo": "EDITAL SUPLEMENTAR FAPESC N.º 66/2025 PROGRAMA HORIZONTE EUROPA (2026–2027)",
       "fonte": "FAPESC",
@@ -851,7 +735,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 28,
+      "posicao_fila": 24,
       "id": "fundacao_de_amparo_a_pesquisa_e_inovacao_8e9b374d",
       "titulo": "EDITAL SUPLEMENTAR DE SUBVENÇÃO ECONÔMICA FAPESC N.º 65/2025 PROGRAMA HORIZONTE EUROPA (2026–2027)",
       "fonte": "FAPESC",
@@ -877,7 +761,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 29,
+      "posicao_fila": 25,
       "id": "instituto_de_pesquisa_economica_aplicada_b39f146d",
       "titulo": "Processo Seletivo Simplificado PROCIN 002/2026 -",
       "fonte": "IPEA",
@@ -903,7 +787,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 30,
+      "posicao_fila": 26,
       "id": "instituto_de_pesquisa_economica_aplicada_8f2f8b18",
       "titulo": "Processo Seletivo Simplificado PROCIN 003/2026 -",
       "fonte": "IPEA",
@@ -925,6 +809,32 @@
       "card_title": "Processo Seletivo Simplificado PROCIN 003/2026",
       "card_deadline": "",
       "card_summary": "Ipea - Instituto de Pesquisa Econômica Aplicada.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    },
+    {
+      "posicao_fila": 27,
+      "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_271e831e",
+      "titulo": "Fapern lança edital para vaga remanescente com atuação em Mossoró",
+      "fonte": "FAPERN",
+      "orgao": "Fundação de Apoio a Pesquisa do Estado do Rio Grande do Norte",
+      "prazo": null,
+      "status": "pendente_revalidacao",
+      "score_editorial": 0,
+      "ultima_postagem": "2026-05-23T03:42:42.695039-03:00",
+      "quantidade_postagens": 1,
+      "instagram_feed_publicado": true,
+      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
+      "repostagem_bloqueada": true,
+      "urgencia_dias": null,
+      "risco_vencimento": "prazo_desconhecido",
+      "prazo_com_horario": false,
+      "link": "https://www.fapern.rn.gov.br/materia/fapern-lanca-edital-para-vaga-remanescente-com-atuacao-em-mossoro/",
+      "caption": "Oportunidade no radar: Fapern lança edital para vaga remanescente com atuação em Mossoró\n\nSeleção oferece 1 bolsa de R$ 3 mil; Inscrições estão abertas até 23 de março.\n\nInstituição: Fundação de Apoio a Pesquisa do Estado do Rio Grande do Norte\nPúblico-alvo: Pesquisadores, bolsistas e instituições cientificas do Rio Grande do Norte\nTipo: Bolsa\nAbertura das inscrições: 05/03/2026\nPrazo final: Não informado\n\nLink oficial do edital:\nhttps://www.fapern.rn.gov.br/materia/fapern-lanca-edital-para-vaga-remanescente-com-atuacao-em-mossoro/\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapern #Projetosdepesquisa #Bolsapesquisa #Selecao #Chamadapublica",
+      "card_header": "EDITAL FAPERN",
+      "card_title": "Fapern lança edital para vaga remanescente com atuação em Mossoró",
+      "card_deadline": "",
+      "card_summary": "Seleção oferece 1 bolsa de R$ 3 mil; Inscrições estão abertas até 23 de março.",
       "card_handle": "@editais.pesquisa",
       "card_footer_note": "Link do edital e detalhes abaixo."
     }

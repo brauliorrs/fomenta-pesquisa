@@ -1,11 +1,11 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-19T15:59:50.685913-03:00",
+  "gerado_em": "2026-12-24T17:27:46.434784-03:00",
   "escopo": "coleta_completa",
   "fontes": {
     "ANP": {
       "url": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/pesquisa-desenvolvimento-inovacao",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 1,
       "coletados": 1,
       "sem_prazo": 1,
@@ -14,37 +14,35 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 3
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 4
     },
     "CNPQ": {
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 12,
-      "coletados": 11,
+      "coletados": 12,
       "sem_prazo": 0,
       "erros_detalhe": [],
       "diagnosticos": [],
-      "recuperados_documentalmente": [
-        {
-          "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
-          "documento": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
-          "prazo": "2027-03-31T23:59:00-03:00"
-        }
-      ],
+      "recuperados_documentalmente": [],
       "status": "operacional",
-      "ultima_coleta_confirmada": "2026-12-19T15:59:50.685913-03:00",
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
+      "ultima_coleta_confirmada": "2026-12-24T17:27:46.434784-03:00",
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
       "ciclos_degradados_consecutivos": 0
     },
     "CAPES": {
       "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
-      "encontrados": 35,
-      "coletados": 9,
-      "sem_prazo": 1,
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
+      "encontrados": 37,
+      "coletados": 14,
+      "sem_prazo": 7,
       "erros_detalhe": [],
       "diagnosticos": [
+        "Página oficial indisponível ou alterada; conferir novo cronograma.",
+        "Página oficial indisponível ou alterada; conferir novo cronograma.",
+        "Página oficial indisponível ou alterada; conferir novo cronograma.",
+        "Página oficial indisponível ou alterada; conferir novo cronograma.",
         "Página oficial indisponível ou alterada; conferir novo cronograma."
       ],
       "recuperados_documentalmente": [
@@ -57,11 +55,6 @@
           "link": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
           "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
           "prazo": "2027-02-17T18:00:00-03:00"
-        },
-        {
-          "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
-          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949438_sei_2949324_edital_n__23_2026.pdf/@@display-file/file",
-          "prazo": "2027-03-10"
         },
         {
           "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
@@ -105,14 +98,13 @@
           ]
         },
         {
-          "motivo": "Segunda chamada de Novação: encerramento das propostas em 15/07/2026; 18/12 é resultado final, não inscrição.",
-          "documento": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
           "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
-          "estado": "encerrado",
+          "estado": "pendente_revalidacao",
+          "motivo": "Página oficial indisponível ou alterada; conferir novo cronograma.",
           "inicio": null,
-          "prazo": "2026-07-15T17:00:00-03:00",
-          "fase": "Inscrição das propostas da segunda chamada",
-          "janelas": []
+          "prazo": null,
+          "fase": "",
+          "documento": ""
         },
         {
           "motivo": "A chamada 27 encerrou inscrições em 30/11/2026; lista de inscritos publicada em 15/12.",
@@ -135,14 +127,13 @@
           "janelas": []
         },
         {
-          "motivo": "As edições de 2026 estão em fase de resultados de seleção; não há nova inscrição comprovada na página.",
-          "documento": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
           "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
-          "estado": "encerrado",
+          "estado": "pendente_revalidacao",
+          "motivo": "Página oficial indisponível ou alterada; conferir novo cronograma.",
           "inicio": null,
           "prazo": null,
           "fase": "",
-          "janelas": []
+          "documento": ""
         },
         {
           "motivo": "Edital 20/2026: retificação de 23/11 prorrogou submissão até 17/02/2027; alteração de dezembro trata dos critérios, não do prazo.",
@@ -163,14 +154,13 @@
           ]
         },
         {
-          "motivo": "Edital 22/2026: inscrições dos candidatos encerradas em 18/11; 18/12 é homologação pela instituição.",
-          "documento": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
           "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
-          "estado": "encerrado",
+          "estado": "pendente_revalidacao",
+          "motivo": "Página oficial indisponível ou alterada; conferir novo cronograma.",
           "inicio": null,
-          "prazo": "2026-11-18T17:00:00-03:00",
-          "fase": "Inscrição de candidaturas no sistema CAPES",
-          "janelas": []
+          "prazo": null,
+          "fase": "",
+          "documento": ""
         },
         {
           "motivo": "Edital 23/2026: candidaturas em seleção; resultado documental publicado em 17/11, sem nova inscrição comprovada.",
@@ -193,27 +183,13 @@
           "janelas": []
         },
         {
-          "motivo": "Edital 23/2026, retificação de 18/12: mantidas as janelas de manifestação dos professores indicados (22/02–10/03/2027) e pré-inscrição de remanescentes (16/03–09/04/2027). Propostas das IES encerradas em 17/11/2026.",
-          "resumo": "Formação inicial de professores da rede pública em exercício. Professores indicados manifestam interesse de 22/02 a 10/03/2027; pré-inscrição de remanescentes de 16/03 a 09/04/2027. Não confundir com seleção de propostas das IES.",
-          "publico_alvo": "Professores da educação básica pública em exercício, conforme requisitos e fase do Edital 23/2026.",
-          "documento": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949438_sei_2949324_edital_n__23_2026.pdf/@@display-file/file",
           "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
-          "estado": "agendado",
-          "inicio": "2027-02-22",
-          "prazo": "2027-03-10",
-          "fase": "Manifestação de interesse dos professores indicados",
-          "janelas": [
-            {
-              "inicio": "2027-02-22",
-              "prazo": "2027-03-10",
-              "fase": "Manifestação de interesse dos professores indicados"
-            },
-            {
-              "inicio": "2027-03-16",
-              "prazo": "2027-04-09",
-              "fase": "Pré-inscrição nas vagas remanescentes"
-            }
-          ]
+          "estado": "pendente_revalidacao",
+          "motivo": "Página oficial indisponível ou alterada; conferir novo cronograma.",
+          "inicio": null,
+          "prazo": null,
+          "fase": "",
+          "documento": ""
         },
         {
           "motivo": "Edital 24/2026: retificação de 17/12 prorrogou envio de propostas até 18/01/2027 às 18h; cadastro institucional até 11/01.",
@@ -281,15 +257,15 @@
           ]
         }
       ],
-      "encerrados_documentados": 9,
-      "agendados_documentados": 2,
+      "encerrados_documentados": 6,
+      "agendados_documentados": 1,
       "ultima_coleta_confirmada": "2026-12-18T16:28:59.749962-03:00",
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 1
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 2
     },
     "CONFAP": {
       "url": "https://news.confap.org.br/tag/editais/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 8,
       "coletados": 6,
       "sem_prazo": 5,
@@ -298,28 +274,28 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 3
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 4
     },
     "IPEA": {
       "url": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 10,
-      "coletados": 3,
+      "coletados": 4,
       "sem_prazo": 3,
       "erros_detalhe": [
-        "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027: HTTPSConnectionPool(host='www.ipea.gov.br', port=443): Max retries exceeded with url: /portal/bolsas-de-pesquisa-lista/16519-chamada-publica-033-2027 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ipea.gov.br', port=443) at 0x7f253f5e2950>, 'Connection to www.ipea.gov.br timed out. (connect timeout=30)'))"
+        "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16521-selecao-publica-ipead-n-007-2026-projeto-536-contrato-ipea-ics-programa-transversal-de-pesquisa-na-area-de-clima-e-meio-ambiente: HTTPSConnectionPool(host='www.ipea.gov.br', port=443): Max retries exceeded with url: /portal/bolsas-de-pesquisa-lista/16521-selecao-publica-ipead-n-007-2026-projeto-536-contrato-ipea-ics-programa-transversal-de-pesquisa-na-area-de-clima-e-meio-ambiente (Caused by ConnectTimeoutError(<HTTPSConnection(host='"
       ],
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 3
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 4
     },
     "FIOCRUZ": {
       "url": "https://fomentoapesquisa.fiocruz.br/editais",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 7,
       "coletados": 0,
       "sem_prazo": 0,
@@ -327,13 +303,13 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "operacional",
-      "ultima_coleta_confirmada": "2026-12-19T15:59:50.685913-03:00",
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
+      "ultima_coleta_confirmada": "2026-12-24T17:27:46.434784-03:00",
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
       "ciclos_degradados_consecutivos": 0
     },
     "EMBRAPA": {
       "url": "https://www.embrapa.br/chamadas-de-projetos",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -341,14 +317,14 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "falha_acesso",
-      "erro": "404 Client Error: 404 for url: https://www.embrapa.br/chamadas-de-projetos",
+      "erro": "HTTPSConnectionPool(host='www.embrapa.br', port=443): Max retries exceeded with url: /chamadas-de-projetos (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.embrapa.br', port=443) at 0x7fe3a4754110>, 'Connection to www.embrapa.br timed out. (connect timeout=30)'))",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "EMBRAPII": {
       "url": "https://embrapii.org.br/chamadas-publicas/chamada-publica-para-capacitacao-em-maturidade-para-grupos-de-pesquisa-em-icts-da-regiao-norte-n01-2026/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 13,
       "coletados": 5,
       "sem_prazo": 1,
@@ -357,12 +333,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 3
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 4
     },
     "FUNDECI": {
       "url": "https://www.bnb.gov.br/fundeci/editais",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -372,11 +348,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "BASA": {
       "url": "https://www.bancoamazonia.com.br/edital-de-pesquisa-cientifica",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -386,84 +362,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "BNDES": {
       "url": "https://www.bndes.gov.br/wps/portal/site/home/conhecimento/pesquisaedados/estudos/bndes-fep",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
-      "encontrados": 8,
-      "coletados": 7,
-      "sem_prazo": 7,
-      "erros_detalhe": [
-        "https://www.bndes.gov.br?1dmy&urile=wcm%3apath%3a%2Fbndes_institucional%2Fhome%2Fconhecimento%2Fpesquisa%2Be%2Bdados%2Festudos%2Fbndes-fep%2Ffep-fomento-01-2026-certificacao-credito-de-carbono: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Read timed out. (read timeout=30)",
-        "https://www.bndes.gov.br?1dmy&urile=wcm%3apath%3a%2Fbndes_institucional%2Fhome%2Fconhecimento%2Fpesquisa%2Be%2Bdados%2Festudos%2Fbndes-fep%2Ffep-fomento-03-2022-projeto-piloto-do-planejamento-espacial-marinho-pem: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Read timed out. (read timeout=30)"
-      ],
-      "diagnosticos": [],
-      "recuperados_documentalmente": [],
-      "status": "cobertura_parcial",
-      "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 3
-    },
-    "FINEP": {
-      "url": "https://www.finep.gov.br/oportunidades",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
-      "encontrados": 0,
-      "coletados": 0,
-      "sem_prazo": 0,
-      "erros_detalhe": [],
-      "diagnosticos": [],
-      "recuperados_documentalmente": [],
-      "status": "zero_nao_confirmado",
-      "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
-    },
-    "DECIT": {
-      "url": "https://www.gov.br/saude/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//www.gov.br/saude/pt-br/assuntos/noticias-ms",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
-      "encontrados": 0,
-      "coletados": 0,
-      "sem_prazo": 0,
-      "erros_detalhe": [],
-      "diagnosticos": [],
-      "recuperados_documentalmente": [],
-      "status": "zero_nao_confirmado",
-      "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
-    },
-    "FAPESP": {
-      "url": "https://fapesp.br/chamadas/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
-      "encontrados": 10,
-      "coletados": 10,
-      "sem_prazo": 0,
-      "erros_detalhe": [],
-      "diagnosticos": [],
-      "recuperados_documentalmente": [],
-      "status": "operacional",
-      "ultima_coleta_confirmada": "2026-12-19T15:59:50.685913-03:00",
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 0
-    },
-    "FAPERJ": {
-      "url": "https://www.faperj.br/?id=28.5.7",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
-      "encontrados": 33,
-      "coletados": 2,
-      "sem_prazo": 0,
-      "erros_detalhe": [],
-      "diagnosticos": [],
-      "recuperados_documentalmente": [],
-      "status": "operacional",
-      "ultima_coleta_confirmada": "2026-12-19T15:59:50.685913-03:00",
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 0
-    },
-    "FACEPE": {
-      "url": "https://www2.facepe.br/editais/todos/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -471,14 +374,350 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "falha_acesso",
-      "erro": "403 Client Error: Forbidden for url: https://www2.facepe.br/editais/todos/",
+      "erro": "HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Max retries exceeded with url: /wps/portal/site/home/conhecimento/pesquisaedados/estudos/bndes-fep (Caused by NewConnectionError(\"HTTPSConnection(host='www.bndes.gov.br', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "ultima_coleta_confirmada": null,
+      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
+      "ciclos_degradados_consecutivos": 4
+    },
+    "FINEP": {
+      "url": "https://www.finep.gov.br/oportunidades",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
+      "encontrados": 0,
+      "coletados": 0,
+      "sem_prazo": 0,
+      "erros_detalhe": [],
+      "diagnosticos": [],
+      "recuperados_documentalmente": [],
+      "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
+    },
+    "DECIT": {
+      "url": "https://www.gov.br/saude/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//www.gov.br/saude/pt-br/assuntos/noticias-ms",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
+      "encontrados": 0,
+      "coletados": 0,
+      "sem_prazo": 0,
+      "erros_detalhe": [],
+      "diagnosticos": [],
+      "recuperados_documentalmente": [],
+      "status": "zero_nao_confirmado",
+      "ultima_coleta_confirmada": null,
+      "ultima_coleta_com_itens": null,
+      "ciclos_degradados_consecutivos": 4
+    },
+    "FAPESP": {
+      "url": "https://fapesp.br/chamadas/",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
+      "encontrados": 10,
+      "coletados": 10,
+      "sem_prazo": 0,
+      "erros_detalhe": [],
+      "diagnosticos": [],
+      "recuperados_documentalmente": [],
+      "status": "operacional",
+      "ultima_coleta_confirmada": "2026-12-24T17:27:46.434784-03:00",
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 0
+    },
+    "FAPERJ": {
+      "url": "https://www.faperj.br/?id=28.5.7",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
+      "encontrados": 34,
+      "coletados": 2,
+      "sem_prazo": 0,
+      "erros_detalhe": [],
+      "diagnosticos": [],
+      "recuperados_documentalmente": [],
+      "status": "operacional",
+      "ultima_coleta_confirmada": "2026-12-24T17:27:46.434784-03:00",
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 0
+    },
+    "FACEPE": {
+      "url": "https://www2.facepe.br/editais/todos/?c=aberto",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
+      "encontrados": 63,
+      "coletados": 34,
+      "sem_prazo": 34,
+      "erros_detalhe": [],
+      "diagnosticos": [
+        "Diretório: inscrições e retificações exigem validação documental por edital."
+      ],
+      "recuperados_documentalmente": [],
+      "status": "cobertura_parcial",
+      "classificacoes_estaduais": [
+        {
+          "fonte": "FACEPE",
+          "link": "https://www.facepe.br/wp-content/uploads/2026/01/Edital_FACEPE_01_2026_PIBIC_2026.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-03-13",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/01/Edital_FACEPE_01_2026_PIBIC_2026.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www.facepe.br/wp-content/uploads/2026/02/FACEPE_Premio_CONFAP_2026_02.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-03-06",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/02/ERRATA-EDITAL-02_2026-1.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_FACEPE_03_2026_JornadaPIBIC_e_PRF.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-04-30",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_FACEPE_03_2026_JornadaPIBIC_e_PRF.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_04_2026_Conexão-PE-Sichuan-1.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-04-12",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/02/Rodada-1-Edital-04-2026-Conexão-PE-Sichuan.pdf",
+          "motivo": "Inscrição inicial/rodada documentada encerrada; fase posterior não constitui nova oportunidade para candidatos. Nova rodada independente exige revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pernambucanas-Inovadoras-5.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-05-11",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pernambucanas-Inovadoras-5.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Pró-Startups-Mulheres-2.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-06-01",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/05/Prorrogacao-Cronograma-_-Edital-07_2026-Pro-Startups-Mulheres-que-Inovam.docx-Google-Docs.pdf",
+          "motivo": "Inscrição inicial/rodada documentada encerrada; fase posterior não constitui nova oportunidade para candidatos. Nova rodada independente exige revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www.facepe.br/wp-content/uploads/2026/03/2026.03.03-Compet-Mulheres-31.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-06-08",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/05/Prorrogacao-Cronograma-_-Edital-08_2026-Compet-Mulheres.docx-CORRETO.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_PBPP_09_2026-2.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-05-01",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_PBPP_09_2026-2.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_Catedras__FACEPE.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-05-15",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_Catedras__FACEPE.pdf",
+          "motivo": "Cátedras franco-brasileiras: prazo de inscrição 15/05/2026; vigência do projeto não é prazo de inscrição."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www.facepe.br/wp-content/uploads/2026/04/2026.04.06_Global_PE_UK.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-04-22",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/04/2026.04.06_Global_PE_UK.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www.facepe.br/wp-content/uploads/2026/03/Edital-12-2026-BFP_2026-03-30FNAL-1.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-05-31",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/03/Edital-12-2026-BFP_2026-03-30FNAL-1.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www.facepe.br/wp-content/uploads/2026/04/Edital-13_2026_PBPG_2026.2.docx-2.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-05-29",
+          "documento": "https://www.facepe.br/wp-content/uploads/2026/04/Edital-13_2026_PBPG_2026.2.docx-2.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.04.28-Compet-Superior.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-07-27",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/07/Prorrogacao-de-submissao-do-Edital-14.2026-COMPET-Superior-1.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/07/Edital-15-2026-FACEPE-FAPESP-Final-1.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-08-31",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/07/Edital-15-2026-FACEPE-FAPESP-Final-1.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/05/Edital-FACEPE-16-2026-APQ-Maes-Cientistas-Pernambucanas_FINAL.docx-1.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-09-01",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/08/Edital_FACEPE_16-2026-APQ-Maes-Cientistas-Pernambucanas-PRORROGACAO-1.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.05.27-Compet-Medio.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-06-19",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.05.27-Compet-Medio.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/06/Edital_FACEPE_SNCT-2026.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-07-10",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/06/Edital_FACEPE_SNCT-2026.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/06/2026.06.07-Espacos-CRIA-1.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-06-29",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/06/2026.06.07-Espacos-CRIA-1.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/06/PROFIX_20_2026.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-08-23",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/06/PROFIX_20_2026.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/07/2026.07.15-Global-PE-Espanha-Ajustado.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-07-27",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/07/2026.07.15-Global-PE-Espanha-Ajustado.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/07/2026.07.01-Desafios-Digitais-1.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-09-21",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.07-Desafios-Digitais-Ajustado-1.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.15-POM-SEPLAG-3.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-11-30",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.05_Edital_25.2026_Missoes.SEPLAG___Prorrogacao-1.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.24-Global-PE-Portugal.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-09-16",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.24-Global-PE-Portugal.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/08/2026.08.27-Solano-Trindade.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-09-28",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/09/2026.09.21-Solano-Trindade-Atualizado.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/08/Edital_FACEPE___28_2026___APQ_Universal_Final__2_.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-09-16",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/09/ATENCAO-Prorrogacao-do-prazo-de-submissao-APQ-Universal.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/09/Edital_30_2026_Redes__CAPES-1.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-10-13",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_30-2026-PDPG-Redes-CAPES-ADENDO_01-1.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Cientista-Arretado-Atualizado.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-12-14",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.19_Adendo_01___2__Prorrogacao.pdf",
+          "motivo": "Inscrição inicial/rodada documentada encerrada; fase posterior não constitui nova oportunidade para candidatos. Nova rodada independente exige revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-DesafiosGov-Atualizado.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-12-14",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/11/2026.11.19_Edital_32.2026___Desafios.GOV___Prorrogacao.pdf",
+          "motivo": "Prazo da primeira inscrição/submissão encerrado; documentos associados conferidos. Novas rodadas ou retificações exigem nova revisão."
+        },
+        {
+          "fonte": "FACEPE",
+          "link": "https://www2.facepe.br/wp-content/uploads/2026/10/2026.10.22-Pro-Startups-Operacao-Atualizado.pdf",
+          "aliases": [],
+          "estado": "encerrado",
+          "prazo": "2026-12-21",
+          "documento": "https://www2.facepe.br/wp-content/uploads/2026/11/Prorrogacao-Cronograma-Pro-Startups-Operacao.docx.pdf",
+          "motivo": "Inscrição inicial/rodada documentada encerrada; fase posterior não constitui nova oportunidade para candidatos. Nova rodada independente exige revisão."
+        }
+      ],
+      "encerrados_documentados": 29,
+      "ultima_coleta_confirmada": null,
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPAC": {
       "url": "https://fapac.ac.gov.br/98-2/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 28,
       "coletados": 15,
       "sem_prazo": 15,
@@ -487,12 +726,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 3
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPEAL": {
       "url": "https://www.fapeal.br/pesquisador/editais/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 3,
       "coletados": 3,
       "sem_prazo": 3,
@@ -501,12 +740,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 3
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPEPI": {
       "url": "https://www.fapepi.pi.gov.br/editais-abertos/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -516,11 +755,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPES": {
       "url": "https://fapes.es.gov.br/Editais/Resultados",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -530,11 +769,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPEG": {
       "url": "https://goias.gov.br/fapeg/editais/inscricoes-abertas/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -544,11 +783,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPEMA": {
       "url": "https://www.fapema.br/category/editais-em-aberto/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -558,11 +797,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPEMAT": {
       "url": "https://www.fapemat.mt.gov.br/pt/aberto_old",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -572,11 +811,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FUNDECT": {
       "url": "https://www.fundect.ms.gov.br/category/chamadas-abertas/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -586,11 +825,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPESPA": {
       "url": "https://www.fapespa.pa.gov.br/category/editais/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 21,
       "coletados": 21,
       "sem_prazo": 21,
@@ -599,12 +838,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 3
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPESQ": {
-      "url": "https://fapesq.rpp.br/noticias/@@electoral_period_blocked",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "url": "https://fapesq.rpp.br/noticias/editais-com-prazo-de-submissao-de-propostas-aberto",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -612,14 +851,14 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "falha_acesso",
-      "erro": "HTTPSConnectionPool(host='fapesq.rpp.br', port=443): Max retries exceeded with url: /noticias/@@electoral_period_blocked (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapesq.rpp.br', port=443) at 0x7f254066c6d0>, 'Connection to fapesq.rpp.br timed out. (connect timeout=30)'))",
+      "erro": "HTTPSConnectionPool(host='fapesq.rpp.br', port=443): Max retries exceeded with url: /noticias/editais-com-prazo-de-submissao-de-propostas-aberto (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapesq.rpp.br', port=443) at 0x7fe3a452c750>, 'Connection to fapesq.rpp.br timed out. (connect timeout=30)'))",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPESB": {
       "url": "https://www.fapesb.ba.gov.br/category/edital/aberto/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -630,11 +869,11 @@
       "erro": "404 Client Error: Not Found for url: https://www.ba.gov.br/fapesb/category/edital/aberto/",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FUNCAP": {
       "url": "https://www.ce.gov.br/funcap/editais/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -644,11 +883,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPEAM": {
       "url": "https://www.fapeam.am.gov.br/editais/?aba=editais-abertos",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -658,11 +897,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPEAP": {
       "url": "https://fapeap.portal.ap.gov.br/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -673,11 +912,11 @@
       "erro": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPDF": {
       "url": "https://www.fap.df.gov.br/editais-fapdf-20261",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -688,11 +927,11 @@
       "erro": "HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPEMIG": {
       "url": "https://fapemig.br/oportunidades/chamadas-e-editais/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -703,11 +942,11 @@
       "erro": "404 Client Error: Not Found for url: https://api.site.fapemig.br/wp-json/fapemig-chamadas-novo/v1/chamadas/export?format=json",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPPR": {
       "url": "https://www.fappr.pr.gov.br/Programas-Abertos",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 3,
       "coletados": 3,
       "sem_prazo": 3,
@@ -716,12 +955,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 3
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPERGS": {
       "url": "https://fapergs.rs.gov.br/abertos",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -731,25 +970,201 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPERN": {
-      "url": "https://www.fapern.rn.gov.br/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "url": "https://www.fapern.rn.gov.br/documentos/Editais/",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
       "erros_detalhe": [],
       "diagnosticos": [],
       "recuperados_documentalmente": [],
-      "status": "zero_nao_confirmado",
+      "status": "falha_extracao",
+      "erro": "FAPERN: falha diretório 2026: HTTPSConnectionPool(host='www.fapern.rn.gov.br', port=443): Max retries exceeded with url: /documentos/Editais/Editais%202026/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fapern.rn.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); FAPERN: falha diretório 2025: HTTPSConnectionPool(host='www.fapern.rn.gov.br', port=443): Max retries exceeded with url: /documentos/Editais/Editais%202025/ (Caused by NewConnecti",
+      "classificacoes_estaduais": [
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2001-2026%20SEMI%C3%81RIDO%20MAIS%20CIENT%C3%8DFICO/",
+          "aliases": [
+            "https://www.fapern.rn.gov.br/materia/fapern-lanca-edital-para-vaga-remanescente-com-atuacao-em-mossoro/"
+          ],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2002-2026%20RN%20MAIS%20CIENT%C3%8DFICO/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2003-2026%20PROFUNDET/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2004-2026%20PRO-INFRA%20RN/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2005-2026%20CI%C3%8ANCIA%20EDUCA%C3%87%C3%83O%20B%C3%81SICA%20-%20PROPIN/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2006-2026%20PROF.%20VISITANTE%20-%20INSTITUTO%20DE%20F%C3%8DSICA/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2007-2026%20PESQUISADORES%20EMPARN-FAPERN/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2008-2026%20RAIZES%20DA%20INOVA%C3%87%C3%83O/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2009-2026%20SEAP/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2011-2026%20SEMI%C3%81RIDO%20-%20Chamada%20P%C3%BAblica/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2013-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20CAPES%20-%20Rede%20Nordeste/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2014-2026%20-%20PROFUNDET%20-%20VAGAS%20REMANESCENTES%20E%20FORMA%C3%87%C3%83O%20DE%20CADASTRO%20RESERVA%20EDITAL%2024-2024/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2015-2026%20-%20POL%C3%8DCIA%20CIVIL%20RN/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2016-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20Semi%C3%A1rido%20Mais%20Cient%C3%ADfico/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2017-2026%20-%20EDITAL%20%20DE%20%20CONVOCA%C3%87%C3%83O%20%20DE%20%20PLANOS%20%20DE%20%20TRABALHO%20%20EM%20%20ATENDIMENTO%20%20%C3%80%20%20META%20%20DO%20%20EIXO%20%202%20%20DOPROGRAMA%20SEMI%C3%81RIDO%20MAIS%20CIENT%C3%8DFICO/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2018-2026%20-%20ASS%C3%9A%20MAIS%20CIENT%C3%8DFICO/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2019-2026%20-%20META%201%20RN%20%2B%20P%C3%93S%20GRADUA%C3%87%C3%83O%20PROGRAMA%20RN%20MAIS%20CIENT%C3%8DFICO/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2020-2026%20-%20META%203%20RN%20%2B%20GEST%C3%83O%20E%20INOVA%C3%87%C3%83O/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        },
+        {
+          "fonte": "FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2021-2026%20-%20%20META%204%20RN%20%2B%20COORDENA%C3%87%C3%83O/",
+          "aliases": [],
+          "estado": "pendente_revalidacao",
+          "prazo": null,
+          "documento": null,
+          "motivo": "Documento ou diretório estadual mudou, está inacessível ou não comprova encerramento; renovar revisão."
+        }
+      ],
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPERO": {
       "url": "https://rondonia.ro.gov.br/fapero/publicacoes/2026-2/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -759,11 +1174,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPITEC": {
       "url": "https://fapitec.se.gov.br/editais-abertos/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -771,14 +1186,14 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "falha_acesso",
-      "erro": "HTTPSConnectionPool(host='fapitec.se.gov.br', port=443): Max retries exceeded with url: /editais-abertos/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapitec.se.gov.br', port=443) at 0x7f253f900150>, 'Connection to fapitec.se.gov.br timed out. (connect timeout=30)'))",
+      "erro": "HTTPSConnectionPool(host='fapitec.se.gov.br', port=443): Max retries exceeded with url: /editais-abertos/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapitec.se.gov.br', port=443) at 0x7fe3a473b110>, 'Connection to fapitec.se.gov.br timed out. (connect timeout=30)'))",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPT": {
       "url": "https://www.to.gov.br/fapt/01-editais-abertos/5sy36y0lf49g",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -786,14 +1201,14 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "falha_acesso",
-      "erro": "HTTPSConnectionPool(host='www.to.gov.br', port=443): Max retries exceeded with url: /fapt/01-editais-abertos/5sy36y0lf49g (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.to.gov.br', port=443) at 0x7f25403ff590>, 'Connection to www.to.gov.br timed out. (connect timeout=30)'))",
+      "erro": "HTTPSConnectionPool(host='www.to.gov.br', port=443): Max retries exceeded with url: /fapt/01-editais-abertos/5sy36y0lf49g (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.to.gov.br', port=443) at 0x7fe3a3c22590>, 'Connection to www.to.gov.br timed out. (connect timeout=30)'))",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 3
+      "ciclos_degradados_consecutivos": 4
     },
     "FAPESC": {
       "url": "https://fapesc.sc.gov.br/chamadas-abertas/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 3,
       "coletados": 3,
       "sem_prazo": 2,
@@ -802,12 +1217,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 3
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 4
     },
     "SERRAPILHEIRA": {
       "url": "https://serrapilheira.org/todas-as-chamadas/",
-      "consultada_em": "2026-12-19T15:59:50.685913-03:00",
+      "consultada_em": "2026-12-24T17:27:46.434784-03:00",
       "encontrados": 19,
       "coletados": 14,
       "sem_prazo": 14,
@@ -816,8 +1231,8 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 3
+      "ultima_coleta_com_itens": "2026-12-24T17:27:46.434784-03:00",
+      "ciclos_degradados_consecutivos": 4
     }
   }
 }

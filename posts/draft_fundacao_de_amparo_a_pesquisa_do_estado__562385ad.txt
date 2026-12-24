@@ -7,6 +7,7 @@ card_feed: draft_fundacao_de_amparo_a_pesquisa_do_estado__562385ad.jpg
 card_story: draft_fundacao_de_amparo_a_pesquisa_do_estado__562385ad_story.jpg
 
 Oportunidade no radar: Portaria FAPEMIG PRE nº 010/2023 - Credenciamento ao Programa de Capacitação de Recursos Humanos (PCRH)
+Prazo encerra em 7 dias.
 
 Estabelecer normas para o credenciamento e renovação de instituições públicas estaduais ao PCRH, que oferece bolsas e treinamentos para servidores envolvidos com ciência, tecnologia, inovação ou ensino superior.
 
