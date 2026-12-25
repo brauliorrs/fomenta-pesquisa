@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "gerado_em": "2026-12-24T15:56:26.545048-03:00",
+  "gerado_em": "2026-12-25T15:50:06.107705-03:00",
   "sumario": {
     "candidatos_para_validacao": 2,
     "rejeitados_por_ambiguidade": {},
@@ -49,5 +49,5 @@
     }
   },
   "observacao": "Candidato não é prazo oficial confirmado. Apenas o ledger documental aprovado é reconciliado sob HOLD.",
-  "catalogo_sha256": "11bb7916ae02344d995d4f1f470a416ce9dfa5e8d4119464242a3137935f87bc"
+  "catalogo_sha256": "50a748f023e4b80aa7dd7b19670c9563293c0ca9ac77bbeb4ee44a0ee16c5e2e"
 }

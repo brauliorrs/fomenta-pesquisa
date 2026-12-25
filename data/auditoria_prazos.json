@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T15:56:26.545048-03:00",
+  "generated_at": "2026-12-25T15:50:06.107705-03:00",
   "metodologia": "evidencia_textual_em_link_cadastrado_sem_alterar_publicacao",
-  "cursor_sem_prazo": 22,
+  "cursor_sem_prazo": 70,
   "sumario": {
-    "total_catalogo": 264,
-    "sem_prazo_catalogados": 211,
-    "sem_prazo_elegiveis_para_auditoria": 188,
-    "triados_com_prazo_vigente": 41,
+    "total_catalogo": 294,
+    "sem_prazo_catalogados": 245,
+    "sem_prazo_elegiveis_para_auditoria": 219,
+    "triados_com_prazo_vigente": 39,
     "consultados_nesta_execucao": 59,
     "fontes_distintas_sem_prazo_consultadas": 7,
     "revisoes_ambiguas_nesta_execucao": 3,
-    "novos_candidatos_a_recuperacao": 1,
+    "novos_candidatos_a_recuperacao": 0,
     "novas_divergencias": 0,
     "falhas_por_fonte": {
       "BNDES": {
@@ -50,7 +50,7 @@
       }
     },
     "falhas_de_acesso_recuperadas_na_execucao": 0,
-    "registros_auditados_acumulados": 272,
+    "registros_auditados_acumulados": 301,
     "classificacoes_acumuladas": {
       "documento_muito_grande": 1,
       "errata_pendente_de_revisao": 2,
@@ -61,13 +61,13 @@
       "falha_tls_verificacao": 17,
       "imagem_nao_e_documento_textual": 1,
       "multiplas_erratas_revisao": 1,
-      "multiplos_prazos_revisao": 5,
+      "multiplos_prazos_revisao": 6,
       "possivel_recuperacao": 3,
-      "prazo_corroborado_por_trecho": 5,
-      "prazo_de_inscricao_ja_decorrido": 61,
+      "prazo_corroborado_por_trecho": 6,
+      "prazo_de_inscricao_ja_decorrido": 78,
       "prazo_hoje_horario_nao_confirmado": 1,
       "redirecionamento_de_dominio_externo": 6,
-      "sem_evidencia_de_inscricao": 98,
+      "sem_evidencia_de_inscricao": 108,
       "timeout_http": 27,
       "tipo_de_documento_nao_suportado": 3
     }
@@ -422,7 +422,7 @@
       "fonte": "FUNDECT",
       "link_cadastrado": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/03/Programa-Centelha-3-MS.pdf",
       "url_consultada": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/03/Programa-Centelha-3-MS.pdf",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "prazo_cadastrado": "2026-12-30",
       "datas_identificadas": [],
       "evidencias": [],
@@ -436,7 +436,7 @@
       "fonte": "FAPAC",
       "link_cadastrado": "https://fapac.ac.gov.br/wp-content/uploads/2025/05/EDITAL.pdf",
       "url_consultada": "https://fapac.ac.gov.br/wp-content/uploads/2025/05/EDITAL.pdf",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "prazo_cadastrado": "2026-12-31",
       "datas_identificadas": [],
       "evidencias": [],
@@ -450,7 +450,7 @@
       "fonte": "FAPEMIG",
       "link_cadastrado": "https://api.site.fapemig.br/wp-content/uploads/10671_PORTARIA-PRE-N°-0102023.pdf",
       "url_consultada": "https://api.site.fapemig.br/wp-content/uploads/10671_PORTARIA-PRE-N°-0102023.pdf",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "prazo_cadastrado": "2026-12-31",
       "datas_identificadas": [],
       "evidencias": [],
@@ -464,7 +464,7 @@
       "fonte": "FAPESP",
       "link_cadastrado": "https://fapesp.br/18498",
       "url_consultada": "https://fapesp.br/18498",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "prazo_cadastrado": "2027-01-06",
       "datas_identificadas": [],
       "evidencias": [],
@@ -609,7 +609,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fap.df.gov.br/documents/d/fap/chamada-publica-fapdf-n-12-2026-selecao-de-bolsistas-para-atuacao-no-apoio-e-desenvolvimento-do-tecnova-iii-pdf",
       "url_consultada": "https://www.fap.df.gov.br/documents/d/fap/chamada-publica-fapdf-n-12-2026-selecao-de-bolsistas-para-atuacao-no-apoio-e-desenvolvimento-do-tecnova-iii-pdf",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -747,7 +747,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-avanca-em-deliberacoes-para-realizacao-de-concurso-publico/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-avanca-em-deliberacoes-para-realizacao-de-concurso-publico/",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -884,7 +884,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fap.df.gov.br/documents/d/fap/edital-de-chamamento-publico-de-servidores-n-01-2026-pdf",
       "url_consultada": "https://www.fap.df.gov.br/documents/d/fap/edital-de-chamamento-publico-de-servidores-n-01-2026-pdf",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1047,7 +1047,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fap.df.gov.br/documents/d/fap/edital-n-02-2026-fapdf-participa-pdf",
       "url_consultada": "https://www.fap.df.gov.br/documents/d/fap/edital-n-02-2026-fapdf-participa-pdf",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1060,7 +1060,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/asteroid-day-mobiliza-estudantes-em-angicos-com-apoio-da-fapern/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/asteroid-day-mobiliza-estudantes-em-angicos-com-apoio-da-fapern/",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1094,7 +1094,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://fapesq.rpp.br/../../editais/2026/edital-ndeg-38-2026-2013-iniciacao-cientifica-para-egressos-do-estado-da-paraiba-fapesq-secties",
       "url_consultada": "https://fapesq.rpp.br/../../editais/2026/edital-ndeg-38-2026-2013-iniciacao-cientifica-para-egressos-do-estado-da-paraiba-fapesq-secties",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1197,7 +1197,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fap.df.gov.br/documents/d/fap/edital-n-03-2026-fapdf-movimenta-pdf",
       "url_consultada": "https://www.fap.df.gov.br/documents/d/fap/edital-n-03-2026-fapdf-movimenta-pdf",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1210,7 +1210,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/desafios-da-mulher-na-pesquisa-cientifica-marcam-o-elas-na-ciencia/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/desafios-da-mulher-na-pesquisa-cientifica-marcam-o-elas-na-ciencia/",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1237,7 +1237,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://fapesq.rpp.br/../../editais/2025/chamada-confap-biodiversa-201c-biodivconnect-2025-2026201d-criterios-adotados-pela-fapesq-pb",
       "url_consultada": "https://fapesq.rpp.br/../../editais/2025/chamada-confap-biodiversa-201c-biodivconnect-2025-2026201d-criterios-adotados-pela-fapesq-pb",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1326,7 +1326,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fap.df.gov.br/documents/d/fap/sei_212973162_chamada_publica_63-pdf",
       "url_consultada": "https://www.fap.df.gov.br/documents/d/fap/sei_212973162_chamada_publica_63-pdf",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1339,7 +1339,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-tem-proposta-aprovada-em-chamamento-do-cnpq/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-tem-proposta-aprovada-em-chamamento-do-cnpq/",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1365,7 +1365,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://fapesq.rpp.br/../../editais/2026/edital-no-022-2026-programa-nacional-de-apoio-a-geracao-de-empreendimentos-inovadores-programa-centelha-3-paraiba",
       "url_consultada": "https://fapesq.rpp.br/../../editais/2026/edital-no-022-2026-programa-nacional-de-apoio-a-geracao-de-empreendimentos-inovadores-programa-centelha-3-paraiba",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1480,7 +1480,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=%2Fremote.php%2Fdav%2Ffiles%2Fgovernodorn%2FFAPERN-GOVRN%2FEditais%2FEditais%25202026%2FEdital%252008-2026%2520RAIZES%2520DA%2520INOVA%25c3%2587%25c3%2583O%2FEdital%2520de%2520Abertura.pdf",
       "url_consultada": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=%2Fremote.php%2Fdav%2Ffiles%2Fgovernodorn%2FFAPERN-GOVRN%2FEditais%2FEditais%25202026%2FEdital%252008-2026%2520RAIZES%2520DA%2520INOVA%25c3%2587%25c3%2583O%2FEdital%2520de%2520Abertura.pdf",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1648,7 +1648,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-participa-de-reuniao-que-avalia-fecitern-2025-e-projeta-2026/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-participa-de-reuniao-que-avalia-fecitern-2025-e-projeta-2026/",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1782,7 +1782,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://fapesq.rpp.br/../../editais/2026/chamada-erc-confap-2026-criterios-adotados-pela-fapesq",
       "url_consultada": "https://fapesq.rpp.br/../../editais/2026/chamada-erc-confap-2026-criterios-adotados-pela-fapesq",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1871,7 +1871,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-inicia-ciclo-de-encontros-do-mais-cultura-cientifica-no-rn/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-inicia-ciclo-de-encontros-do-mais-cultura-cientifica-no-rn/",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1897,7 +1897,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://fapesq.rpp.br/../../editais/2026/chamada-marie-sklodowska-curie-intercambio-de-pessoal-2026-criterios-adotados-pela-fapesq-pb",
       "url_consultada": "https://fapesq.rpp.br/../../editais/2026/chamada-marie-sklodowska-curie-intercambio-de-pessoal-2026-criterios-adotados-pela-fapesq-pb",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -1998,7 +1998,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/inscricoes-do-ppsus-encerram-nesta-sexta-feira-27/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/inscricoes-do-ppsus-encerram-nesta-sexta-feira-27/",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3221,10 +3221,10 @@
       "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_271e831e",
       "titulo": "Fapern lança edital para vaga remanescente com atuação em Mossoró",
       "fonte": "FAPERN",
-      "prazo_cadastrado": "2028-10-31",
+      "prazo_cadastrado": null,
       "link_cadastrado": "https://www.fapern.rn.gov.br/materia/fapern-lanca-edital-para-vaga-remanescente-com-atuacao-em-mossoro/",
       "url_consultada": "https://www.fapern.rn.gov.br/materia/fapern-lanca-edital-para-vaga-remanescente-com-atuacao-em-mossoro/",
-      "verificado_em": "2026-11-29T19:25:09.438544-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "falha_conexao_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3747,7 +3747,7 @@
       "prazo_cadastrado": null,
       "link_cadastrado": "https://fapesq.rpp.br/editais/2026/edital-no-42-2026-concessao-de-bolsas-de-pos-doutorado",
       "url_consultada": "https://fapesq.rpp.br/editais/2026/edital-no-42-2026-concessao-de-bolsas-de-pos-doutorado",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "classificacao": "timeout_http",
       "publicacao_autorizada_pela_auditoria": false,
       "datas_identificadas": [],
@@ -3857,7 +3857,7 @@
       "fonte": "CONFAP",
       "link_cadastrado": "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-sede-018-2026-hubmg-gov-resolucao-de-desafios-publicos-por-meio-de-inovacao-aberta",
       "url_consultada": "https://fapemig.br/oportunidades/chamadas-e-editais/chamada-fapemig-sede-018-2026-hubmg-gov-resolucao-de-desafios-publicos-por-meio-de-inovacao-aberta",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "prazo_cadastrado": null,
       "datas_identificadas": [
         "2026-12-21",
@@ -3925,7 +3925,7 @@
       "fonte": "SERRAPILHEIRA",
       "link_cadastrado": "https://serrapilheira.org/ano/chamada-publica-no-10-2026-ciencia/",
       "url_consultada": "https://serrapilheira.org/ano/chamada-publica-no-10-2026-ciencia/",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "prazo_cadastrado": null,
       "datas_identificadas": [
         "2027-02-15",
@@ -3951,7 +3951,7 @@
       "fonte": "SERRAPILHEIRA",
       "link_cadastrado": "https://serrapilheira.org/ano/chamada-colaborativa-2026/",
       "url_consultada": "https://serrapilheira.org/ano/chamada-colaborativa-2026/",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "prazo_cadastrado": "2027-01-08",
       "datas_identificadas": [
         "2027-01-08",
@@ -4320,7 +4320,7 @@
       "fonte": "CAPES",
       "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/reino-unido/programa-capes-catedra-chico-mendes-universidade-de-birmingham",
       "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/reino-unido/programa-capes-catedra-chico-mendes-universidade-de-birmingham",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "prazo_cadastrado": "2027-02-24",
       "datas_identificadas": [
         "2026-02-19",
@@ -4461,7 +4461,7 @@
       "fonte": "CAPES",
       "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
       "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "prazo_cadastrado": "2026-12-30",
       "datas_identificadas": [
         "2026-12-18"
@@ -4503,7 +4503,7 @@
       "fonte": "CNPQ",
       "link_cadastrado": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
       "url_consultada": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
-      "verificado_em": "2026-12-24T15:56:26.545048-03:00",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
       "prazo_cadastrado": "2027-01-07",
       "datas_identificadas": [
         "2027-01-07"
@@ -4538,7 +4538,578 @@
       "classificacao": "possivel_recuperacao",
       "publicacao_autorizada_pela_auditoria": false,
       "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "instituto_de_pesquisa_economica_aplicada_36f49983": {
+      "id": "instituto_de_pesquisa_economica_aplicada_36f49983",
+      "titulo": "Chamada Pública 039/2026",
+      "fonte": "IPEA",
+      "link_cadastrado": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16650-chamada-publica-039-2026",
+      "url_consultada": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16650-chamada-publica-039-2026",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": "2027-01-05",
+      "datas_identificadas": [
+        "2027-01-05"
+      ],
+      "evidencias": [
+        {
+          "data": "2027-01-05",
+          "trecho": "Prazo de inscrição: 22/12/2026 a 05/01/2027"
+        }
+      ],
+      "classificacao": "prazo_corroborado_por_trecho",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_0660c650": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_0660c650",
+      "titulo": "30/2025 - PROGRAMA JOVEM CIENTISTA DA PESCA ARTESANAL (PIBIC JÚNIOR – 2ª EDIÇÃO)",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/11/Edital_FACEPE_30-2025_Programa_Jovem_Pesca_Artesanal-4.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/11/Edital_FACEPE_30-2025_Programa_Jovem_Pesca_Artesanal-4.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2025-09-30"
+      ],
+      "evidencias": [
+        {
+          "data": "2025-09-30",
+          "trecho": "Limite para submissão eletrônica das propostas (Sistema AgilFAP) Até 30/09/2025"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_54c215ed": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_54c215ed",
+      "titulo": "Programa Move Africa",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-move-africa-projetos",
+      "url_consultada": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-move-africa-projetos",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2027-04-15",
+        "2027-05-31",
+        "2027-07-30",
+        "2028-02-15",
+        "2028-03-30",
+        "2028-05-30"
+      ],
+      "evidencias": [
+        {
+          "data": "2027-04-15",
+          "trecho": "de Inscrições da CAPE Até 15 de abril de 2027"
+        },
+        {
+          "data": "2027-05-31",
+          "trecho": "https://inscricao.capes.gov.br De 03 a 31 de maio de 2027, até 17h (horário oficial de Brasília)"
+        },
+        {
+          "data": "2027-07-30",
+          "trecho": "Até 15 dias úteis após o encerramento das inscrições | Até 30 de julho de 2027",
+          "contexto": "rotulo_fim_cronograma"
+        },
+        {
+          "data": "2028-02-15",
+          "trecho": "de Inscrições da CAPES Até 15 de fevereiro de 2028"
+        },
+        {
+          "data": "2028-03-30",
+          "trecho": "https://inscricao.capes.gov.br De 02 a 30 de março de 2028, até 17h (horário oficial de Brasília)"
+        }
+      ],
+      "classificacao": "multiplos_prazos_revisao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_06bbe3ea": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_06bbe3ea",
+      "titulo": "42/2025 - Lançamento do Edital nº 42/2025 – Compet Soluções",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/11/2025.11.28-Compet-Soluções.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/11/2025.11.28-Compet-Soluções.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2026-01-26"
+      ],
+      "evidencias": [
+        {
+          "data": "2026-01-26",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 26/01/2026 (até 23h59,"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_129118ec": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_129118ec",
+      "titulo": "37/2024 - Compet Soluções – Edital",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2024/11/2024.11.28-Compet-Soluções.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2024/11/2024.11.28-Compet-Soluções.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2025-01-20"
+      ],
+      "evidencias": [
+        {
+          "data": "2025-01-20",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 20/01/2025 (até 23h59,"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_14bfc026": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_14bfc026",
+      "titulo": "18/2025 - Pró-Startups Operação",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/04/2025.04.29-Pró-Startups-Operação.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/04/2025.04.29-Pró-Startups-Operação.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2025-06-09",
+        "2025-10-27",
+        "2026-02-23"
+      ],
+      "evidencias": [
+        {
+          "data": "2025-06-09",
+          "trecho": "Limite para submissão à primeira fase (Sistema AgilFAP) 09/06/2025 (até 23h59,"
+        },
+        {
+          "data": "2025-10-27",
+          "trecho": "Limite para submissão à segunda fase (Sistema AgilFAP) 27/10/2025 (até 23h59,"
+        },
+        {
+          "data": "2026-02-23",
+          "trecho": "Limite para submissão à terceira fase (Sistema AgilFAP) 23/02/2026 (até 23h59,"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_1f76fc47": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_1f76fc47",
+      "titulo": "• Lista preliminar dos trabalhos selecionados Edital 37/2025 Prêmio Naíde Teodósio de Estudos de Gênero Ano XV",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2026/04/LISTA-PARCIAL-PREMIADOS-PNT-XV-1.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2026/04/LISTA-PARCIAL-PREMIADOS-PNT-XV-1.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "coordenacao_de_aperfeicoamento_de_pessoa_c4fbf034": {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_c4fbf034",
+      "titulo": "Edital 32/2026 - Seleção de Propostas de Novação no Âmbito da Política de Novação",
+      "fonte": "CAPES",
+      "link_cadastrado": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950948_sei___edital_32_23038-008761_2026_25.pdf/@@display-file/file",
+      "url_consultada": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950948_sei___edital_32_23038-008761_2026_25.pdf/@@display-file/file",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_29d9a242": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_29d9a242",
+      "titulo": "30/2024 - Water4All 2024 (Chamada transnacional conjunta Water for Circular Economy 2024) – Requisitos da FACEPE",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2024/10/Minuta-finalizada-Edital-FACEPE-30-2024-Water4All-2024.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2024/10/Minuta-finalizada-Edital-FACEPE-30-2024-Water4All-2024.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_2e150b15": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_2e150b15",
+      "titulo": "37/2025 - Prêmio Naíde Teodósio de Estudos de Gênero Ano XV",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/10/EDITAL_PNT_ANO_XV___03.11.2025-DEFINITIVO1.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/10/EDITAL_PNT_ANO_XV___03.11.2025-DEFINITIVO1.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2026-01-03"
+      ],
+      "evidencias": [
+        {
+          "data": "2026-01-03",
+          "trecho": "Art. 22º. As inscrições para o concurso são gratuitas e poderão ser realizadas no período de 03 de novembro de 2025 a 03 de janeiro de 2026 , conforme descrito"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_2ece484f": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_2ece484f",
+      "titulo": "23/2024 - Tecnova III",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2024/07/2024.07.04-Tecnova-III.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2024/07/2024.07.04-Tecnova-III.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2023-10-31"
+      ],
+      "evidencias": [
+        {
+          "data": "2023-10-31",
+          "trecho": "de sua jurisdição ou inscrição no Regime Especial do Inova Simples, até 31/10/2023;"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_3188d7d7": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_3188d7d7",
+      "titulo": "33/2024 - Compet Superior – Edital",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2024/11/2024.11.22-Compet-Superior.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2024/11/2024.11.22-Compet-Superior.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2025-01-20"
+      ],
+      "evidencias": [
+        {
+          "data": "2025-01-20",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 20/01/2025 (até 23h59,"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_36143bd8": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_36143bd8",
+      "titulo": "21/2025 - Lançamento Edital PBPG 2025/2",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/05/Edital_FACEPE_21-2025_PBPG_2025.22.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/05/Edital_FACEPE_21-2025_PBPG_2025.22.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2025-06-19"
+      ],
+      "evidencias": [
+        {
+          "data": "2025-06-19",
+          "trecho": "Limite para submissão eletrônica das propostas 19/06/2025"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_44a53915": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_44a53915",
+      "titulo": "39/2025 - Ciência, Tecnologia e Inovação nos Museus",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/10/39_2025_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2026-1.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/10/39_2025_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2026-1.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2025-12-02"
+      ],
+      "evidencias": [
+        {
+          "data": "2025-12-02",
+          "trecho": "Limite para submissão eletrônica das propostas (Sistema AgilFAP) Até às 23h59 de 02/12/2025"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_57168b50": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_57168b50",
+      "titulo": "19/2025 - Compet Médio-Tec",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.22-Compet-Médio1.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.22-Compet-Médio1.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2025-07-07"
+      ],
+      "evidencias": [
+        {
+          "data": "2025-07-07",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 07/07/2025 (até 23h59,"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_611ce91a": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_611ce91a",
+      "titulo": "03/2025 - Edital CONFAP-FACEPE Marie Sklodowska-Curie Intercâmbio de Pessoal 2024",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/01/2025.01.03-Marie-Curie.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/01/2025.01.03-Marie-Curie.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_68c19e7b": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_68c19e7b",
+      "titulo": "28/2024 - Confederação do Equador: Pernambuco conta uma história de 200 anos – Edital",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2024/10/2024.10.03-Bicentenário-Confederação.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2024/10/2024.10.03-Bicentenário-Confederação.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2024-11-25"
+      ],
+      "evidencias": [
+        {
+          "data": "2024-11-25",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 25/11/2024 (até 23h59,"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "instituto_de_pesquisa_economica_aplicada_cf98fb23": {
+      "id": "instituto_de_pesquisa_economica_aplicada_cf98fb23",
+      "titulo": "Seleção Pública Ipead nº 007/2026 – “Projeto 536 – Contrato IPEA – ICS – Programa Transversal de Pesquisa na Área de Clima e Meio Ambiente”",
+      "fonte": "IPEA",
+      "link_cadastrado": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16521-selecao-publica-ipead-n-007-2026-projeto-536-contrato-ipea-ics-programa-transversal-de-pesquisa-na-area-de-clima-e-meio-ambiente",
+      "url_consultada": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16521-selecao-publica-ipead-n-007-2026-projeto-536-contrato-ipea-ics-programa-transversal-de-pesquisa-na-area-de-clima-e-meio-ambiente",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2026-10-22"
+      ],
+      "evidencias": [
+        {
+          "data": "2026-10-22",
+          "trecho": "Prazo de inscrição: 15/10/2026 a 22/10/2026"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_72d39d74": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_72d39d74",
+      "titulo": "40/2025 - Enquadramento do edital de Bolsa de Incentivo Acadêmico (BIA 2026) (Fluxo Contínuo)",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2026/02/Enquadramento_BIA40_2025-1.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2026/02/Enquadramento_BIA40_2025-1.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_8f17c374": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_8f17c374",
+      "titulo": "27/2024 - Chamada CONFAP & MAECI 2024: Pesquisa Brasil-Itália",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2024/10/Edital_FACEPE_27_2024___Chamada_CONFAP__0_MAECI_2024_final.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2024/10/Edital_FACEPE_27_2024___Chamada_CONFAP__0_MAECI_2024_final.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_93315e29": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_93315e29",
+      "titulo": "14/2024 - Cientista Arretado – Edital",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2024/05/2024.05.17-Cientista-Arretado.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2024/05/2024.05.17-Cientista-Arretado.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_991bc1ac": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_991bc1ac",
+      "titulo": "33/2025 - Cronograma Edital 33/2025 Desafios Sociais",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/12/Cronograma-após-a-prorrogação_Edital-N-33_2025-Inovacao-Aberta-para-Desafios-Sociais.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/12/Cronograma-após-a-prorrogação_Edital-N-33_2025-Inovacao-Aberta-para-Desafios-Sociais.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_af370fdd": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_af370fdd",
+      "titulo": "25/2024 - Pró-Startups Incubadoras",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2024/10/2024.10.31-Pró-Incubadoras.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2024/10/2024.10.31-Pró-Incubadoras.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2024-12-30"
+      ],
+      "evidencias": [
+        {
+          "data": "2024-12-30",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 30/12/2024 (até 23h59,"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_b609692f": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_b609692f",
+      "titulo": "25/2025 - Espaços CRIA – Atualizado em 03/06/2025",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.26-Espaços-Cria-Atualizado-em-2025.06.03.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.26-Espaços-Cria-Atualizado-em-2025.06.03.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2025-06-25"
+      ],
+      "evidencias": [
+        {
+          "data": "2025-06-25",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 25/06/2025 (até 23h59,"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_b95df6c7": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_b95df6c7",
+      "titulo": "05/2025 - Global PE – Edital",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/01/2025.01.22-Global-PE-UK1.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/01/2025.01.22-Global-PE-UK1.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2025-02-17"
+      ],
+      "evidencias": [
+        {
+          "data": "2025-02-17",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 17/02/2025 (até 23h59,"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_bdb7b397": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_bdb7b397",
+      "titulo": "32/2025 - Programa Centelha 3 Pernambuco Prorrogação",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/12/2.12_Edital_CENTELHA-PE-3_FACEPE_Prorrogacao-Fase1__assinado-1.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/12/2.12_Edital_CENTELHA-PE-3_FACEPE_Prorrogacao-Fase1__assinado-1.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_ed69ca1b": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_ed69ca1b",
+      "titulo": "20/2025 - PIBITI-PE",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.13-PIBITI-PE1.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.13-PIBITI-PE1.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2025-06-30"
+      ],
+      "evidencias": [
+        {
+          "data": "2025-06-30",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 30/06/2025 (até 23h59,"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_f43662f7": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_f43662f7",
+      "titulo": "23/2025 - Segunda Rodada Transforma PE Adendo nº 02",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2025/11/2025.10.31_Transforma_PE_Adendo_2.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2025/11/2025.10.31_Transforma_PE_Adendo_2.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [
+        "2025-12-29"
+      ],
+      "evidencias": [
+        {
+          "data": "2025-12-29",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 29/12/2025 (até 23h59,"
+        }
+      ],
+      "classificacao": "prazo_de_inscricao_ja_decorrido",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_038a5b3d": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_038a5b3d",
+      "titulo": "41/2025 - Lista de candidaturas homologadas para o processo eleitoral que definirá novos membros do Conselho Superior da Facepe (Fluxo Contínuo)",
+      "fonte": "FACEPE",
+      "link_cadastrado": "https://www.facepe.br/wp-content/uploads/2026/02/HOMOLOGAÇÃO-DAS-INSCRIÇÕES-EDITAL-41-2025-ELEIÇÃO-MCS.pdf",
+      "url_consultada": "https://www.facepe.br/wp-content/uploads/2026/02/HOMOLOGAÇÃO-DAS-INSCRIÇÕES-EDITAL-41-2025-ELEIÇÃO-MCS.pdf",
+      "verificado_em": "2026-12-25T15:50:06.107705-03:00",
+      "prazo_cadastrado": null,
+      "datas_identificadas": [],
+      "evidencias": [],
+      "classificacao": "sem_evidencia_de_inscricao",
+      "publicacao_autorizada_pela_auditoria": false,
+      "observacao": "Evidencia automatica no link cadastrado; verificar fase, documento completo, erratas e oficialidade antes de corrigir a base."
     }
   },
-  "catalogo_sha256": "11bb7916ae02344d995d4f1f470a416ce9dfa5e8d4119464242a3137935f87bc"
+  "catalogo_sha256": "50a748f023e4b80aa7dd7b19670c9563293c0ca9ac77bbeb4ee44a0ee16c5e2e"
 }

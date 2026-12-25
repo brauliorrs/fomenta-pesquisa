@@ -1,24 +1,24 @@
 {
-  "gerado_em": "2026-12-24T15:56:26.545048-03:00",
+  "gerado_em": "2026-12-25T15:50:06.107705-03:00",
   "etapa": 2,
   "status_etapa": "EM_ANDAMENTO",
   "metodo": "inventario_todos_sem_prazo_com_diagnostico_sem_promocao_automatica",
   "sumario": {
-    "total_catalogo": 264,
-    "sem_prazo_atuais": 211,
+    "total_catalogo": 294,
+    "sem_prazo_atuais": 245,
     "linha_de_base_historica": 168,
-    "com_auditoria_de_link": 188,
-    "nao_visitados_automaticamente": 23,
+    "com_auditoria_de_link": 219,
+    "nao_visitados_automaticamente": 26,
     "status_por_categoria": {
-      "bloqueio_editorial_a_conferir": 14,
-      "datas_ambiguas": 2,
+      "bloqueio_editorial_a_conferir": 17,
+      "datas_ambiguas": 3,
       "falha_de_acesso_ou_formato": 74,
       "inscricoes_encerradas_confirmadas_por_errata": 1,
       "inscricoes_encerradas_confirmadas_por_resultado_final": 1,
-      "nao_extraido_do_link": 60,
+      "nao_extraido_do_link": 70,
       "noticia_institucional_sem_inscricoes": 7,
       "pagina_agregadora_nao_e_edital": 1,
-      "prazo_de_inscricao_encerrado": 49,
+      "prazo_de_inscricao_encerrado": 69,
       "prazo_localizado_revisao_humana": 2
     },
     "confrontos_oficiais_no_catalogo": 2,
@@ -139,12 +139,49 @@
       "publicacao_autorizada": false
     },
     {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_54c215ed",
+      "titulo": "Programa Move Africa",
+      "fonte": "CAPES",
+      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-move-africa-projetos",
+      "status": "datas_ambiguas",
+      "motivo": "Prazos distintos requerem reconciliacao oficial.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2028-05-30",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo final nao identificado.",
+        "Publico-alvo nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2027-04-15",
+          "trecho": "de Inscrições da CAPE Até 15 de abril de 2027"
+        },
+        {
+          "data": "2027-05-31",
+          "trecho": "https://inscricao.capes.gov.br De 03 a 31 de maio de 2027, até 17h (horário oficial de Brasília)"
+        },
+        {
+          "data": "2027-07-30",
+          "trecho": "Até 15 dias úteis após o encerramento das inscrições | Até 30 de julho de 2027",
+          "contexto": "rotulo_fim_cronograma"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_6294797f",
       "titulo": "Programa Caminhos Amefricanos",
       "fonte": "CAPES",
       "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
-      "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Prazo recuperado: revisao editorial de fase e publico pendente.; Edital encerrado.; Publico-alvo nao identificado. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": "2026-07-13",
@@ -152,11 +189,11 @@
       "pendencias_editoriais_de_origem": [
         "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo recuperado: revisao editorial de fase e publico pendente.",
-        "Edital encerrado.",
+        "Resumo curto para postagem automatica.",
         "Prazo final nao identificado.",
         "Publico-alvo nao identificado."
       ],
-      "auditoria_automatica_executada": false,
+      "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
       "evidencia_extrator": [
         {
@@ -295,6 +332,58 @@
       "publicacao_autorizada": false
     },
     {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_c4fbf034",
+      "titulo": "Edital 32/2026 - Seleção de Propostas de Novação no Âmbito da Política de Novação",
+      "fonte": "CAPES",
+      "link_catalogado": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950948_sei___edital_32_23038-008761_2026_25.pdf/@@display-file/file",
+      "status": "nao_extraido_do_link",
+      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo final nao identificado.",
+        "Publico-alvo nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_caeabc1a",
+      "titulo": "Plano Nacional de Formação de Professores da Educação Básica (Parfor)",
+      "fonte": "CAPES",
+      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2026-11-17",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2026-11-17",
+          "trecho": "Envio de propostas no SiCapes pelas IES até 17h do dia 17/11/2026 (Horário Oficial de"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_d19e4449",
       "titulo": "CAPES e Supremo Tribunal Federal divulgam resultado de edital para pesquisas jurídicas",
       "fonte": "CAPES",
@@ -313,6 +402,42 @@
       "auditoria_automatica_executada": false,
       "ultima_verificacao_automatica": null,
       "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "coordenacao_de_aperfeicoamento_de_pessoa_d6839c22",
+      "titulo": "Política de Novação para Bolsistas e Ex-bolsistas no Exterior",
+      "fonte": "CAPES",
+      "link_catalogado": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2026-07-15",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado.",
+        "Publico-alvo nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-18T14:45:33.747247-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2026-02-05",
+          "trecho": "https://inscricao.capes.gov.br | Até às 17h do dia 05 de fevereiro de 2026,",
+          "contexto": "rotulo_fim_cronograma"
+        },
+        {
+          "data": "2026-07-15",
+          "trecho": "https://inscricao.capes.gov.br | Até às 17h do dia 15 de julho de 2026,",
+          "contexto": "rotulo_fim_cronograma"
+        }
+      ],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
       "publicacao_autorizada": false
@@ -421,7 +546,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [
         {
           "data": "2026-12-21",
@@ -559,7 +684,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1002,6 +1127,86 @@
       "publicacao_autorizada": false
     },
     {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_038a5b3d",
+      "titulo": "41/2025 - Lista de candidaturas homologadas para o processo eleitoral que definirá novos membros do Conselho Superior da Facepe (Fluxo Contínuo)",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/02/HOMOLOGAÇÃO-DAS-INSCRIÇÕES-EDITAL-41-2025-ELEIÇÃO-MCS.pdf",
+      "status": "nao_extraido_do_link",
+      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_0660c650",
+      "titulo": "30/2025 - PROGRAMA JOVEM CIENTISTA DA PESCA ARTESANAL (PIBIC JÚNIOR – 2ª EDIÇÃO)",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/11/Edital_FACEPE_30-2025_Programa_Jovem_Pesca_Artesanal-4.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2025-09-30",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2025-09-30",
+          "trecho": "Limite para submissão eletrônica das propostas (Sistema AgilFAP) Até 30/09/2025"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_06bbe3ea",
+      "titulo": "42/2025 - Lançamento do Edital nº 42/2025 – Compet Soluções",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/11/2025.11.28-Compet-Soluções.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2026-01-26",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2026-01-26",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 26/01/2026 (até 23h59,"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_0cf96fa2",
       "titulo": "01/2026 -",
       "fonte": "FACEPE",
@@ -1013,8 +1218,9 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-10T00:19:47.816232-03:00",
@@ -1035,8 +1241,9 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-05T17:41:46.877920-03:00",
@@ -1046,22 +1253,88 @@
       "publicacao_autorizada": false
     },
     {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_129118ec",
+      "titulo": "37/2024 - Compet Soluções – Edital",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/11/2024.11.28-Compet-Soluções.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2025-01-20",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2025-01-20",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 20/01/2025 (até 23h59,"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_14bfc026",
+      "titulo": "18/2025 - Pró-Startups Operação",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/04/2025.04.29-Pró-Startups-Operação.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2026-02-23",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2025-06-09",
+          "trecho": "Limite para submissão à primeira fase (Sistema AgilFAP) 09/06/2025 (até 23h59,"
+        },
+        {
+          "data": "2025-10-27",
+          "trecho": "Limite para submissão à segunda fase (Sistema AgilFAP) 27/10/2025 (até 23h59,"
+        },
+        {
+          "data": "2026-02-23",
+          "trecho": "Limite para submissão à terceira fase (Sistema AgilFAP) 23/02/2026 (até 23h59,"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_1f76fc47",
       "titulo": "• Lista preliminar dos trabalhos selecionados Edital 37/2025 Prêmio Naíde Teodósio de Estudos de Gênero Ano XV",
       "fonte": "FACEPE",
       "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/04/LISTA-PARCIAL-PREMIADOS-PNT-XV-1.pdf",
-      "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Noticia de resultados, finalistas ou premiacoes; nao e uma oportunidade de inscricao. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "status": "nao_extraido_do_link",
+      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Noticia de resultados, finalistas ou premiacoes; nao e uma oportunidade de inscricao.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
-      "auditoria_automatica_executada": false,
-      "ultima_verificacao_automatica": null,
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1079,10 +1352,203 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-05T17:41:46.877920-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_29d9a242",
+      "titulo": "30/2024 - Water4All 2024 (Chamada transnacional conjunta Water for Circular Economy 2024) – Requisitos da FACEPE",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/10/Minuta-finalizada-Edital-FACEPE-30-2024-Water4All-2024.pdf",
+      "status": "nao_extraido_do_link",
+      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_2e150b15",
+      "titulo": "37/2025 - Prêmio Naíde Teodósio de Estudos de Gênero Ano XV",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/10/EDITAL_PNT_ANO_XV___03.11.2025-DEFINITIVO1.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2026-01-03",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2026-01-03",
+          "trecho": "Art. 22º. As inscrições para o concurso são gratuitas e poderão ser realizadas no período de 03 de novembro de 2025 a 03 de janeiro de 2026 , conforme descrito"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_2ece484f",
+      "titulo": "23/2024 - Tecnova III",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/07/2024.07.04-Tecnova-III.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2023-10-31",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2023-10-31",
+          "trecho": "de sua jurisdição ou inscrição no Regime Especial do Inova Simples, até 31/10/2023;"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_3188d7d7",
+      "titulo": "33/2024 - Compet Superior – Edital",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/11/2024.11.22-Compet-Superior.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2025-01-20",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2025-01-20",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 20/01/2025 (até 23h59,"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_36143bd8",
+      "titulo": "21/2025 - Lançamento Edital PBPG 2025/2",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/05/Edital_FACEPE_21-2025_PBPG_2025.22.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2025-06-19",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2025-06-19",
+          "trecho": "Limite para submissão eletrônica das propostas 19/06/2025"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_44a53915",
+      "titulo": "39/2025 - Ciência, Tecnologia e Inovação nos Museus",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/10/39_2025_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2026-1.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2025-12-02",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2025-12-02",
+          "trecho": "Limite para submissão eletrônica das propostas (Sistema AgilFAP) Até às 23h59 de 02/12/2025"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_50bf92fd",
+      "titulo": "40/2024 - Resultado preliminar da 1ª fase da 21ª Rodada do Programa Cientista Arretado (Balanço Energético) SDEC-PE",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www2.facepe.br/wp-content/uploads/2026/05/2026.05.08-Resultado-preliminar-da-1°-Fase-da-21°-Rodada.pdf",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Prazo recuperado: revisao editorial de fase e publico pendente.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo final nao identificado.",
+        "Titulo com perfil de noticia lateral ou institucional."
+      ],
+      "auditoria_automatica_executada": false,
+      "ultima_verificacao_automatica": null,
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1099,7 +1565,11 @@
       "fonte_de_evidencia": [],
       "data_candidata": "2027-02-12",
       "fase": null,
-      "pendencias_editoriais_de_origem": [],
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo final nao identificado."
+      ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
       "evidencia_extrator": [
@@ -1124,8 +1594,9 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
@@ -1135,22 +1606,103 @@
       "publicacao_autorizada": false
     },
     {
-      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_78aceb08",
-      "titulo": "40/2025 -",
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_57168b50",
+      "titulo": "19/2025 - Compet Médio-Tec",
       "fonte": "FACEPE",
-      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/02/Enquadramento_BIA40_2025-1.pdf",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.22-Compet-Médio1.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2025-07-07",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2025-07-07",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 07/07/2025 (até 23h59,"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_611ce91a",
+      "titulo": "03/2025 - Edital CONFAP-FACEPE Marie Sklodowska-Curie Intercâmbio de Pessoal 2024",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/01/2025.01.03-Marie-Curie.pdf",
+      "status": "nao_extraido_do_link",
+      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-10T00:19:47.816232-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_68c19e7b",
+      "titulo": "28/2024 - Confederação do Equador: Pernambuco conta uma história de 200 anos – Edital",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/10/2024.10.03-Bicentenário-Confederação.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2024-11-25",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2024-11-25",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 25/11/2024 (até 23h59,"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_72d39d74",
+      "titulo": "40/2025 - Enquadramento do edital de Bolsa de Incentivo Acadêmico (BIA 2026) (Fluxo Contínuo)",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/02/Enquadramento_BIA40_2025-1.pdf",
+      "status": "nao_extraido_do_link",
+      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1168,8 +1720,9 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-13T01:41:11.117685-03:00",
@@ -1190,8 +1743,9 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
@@ -1201,22 +1755,25 @@
       "publicacao_autorizada": false
     },
     {
-      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_84d5f14a",
-      "titulo": "14/2024 -",
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_82ce226f",
+      "titulo": "34/2025 - Resultado Preliminar- Desafios Gov",
       "fonte": "FACEPE",
-      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/05/2024.05.17-Cientista-Arretado.pdf",
-      "status": "falha_de_acesso_ou_formato",
-      "motivo": "Coleta nao concluiu: falha_tls_verificacao.",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/11/Resultaado_Preliminar_Desafios_Gov.pdf",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Prazo recuperado: revisao editorial de fase e publico pendente.; Resumo curto para postagem automatica.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
         "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Titulo com perfil de noticia lateral ou institucional."
       ],
-      "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
+      "auditoria_automatica_executada": false,
+      "ultima_verificacao_automatica": null,
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1234,11 +1791,84 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_8f17c374",
+      "titulo": "27/2024 - Chamada CONFAP & MAECI 2024: Pesquisa Brasil-Itália",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/10/Edital_FACEPE_27_2024___Chamada_CONFAP__0_MAECI_2024_final.pdf",
+      "status": "nao_extraido_do_link",
+      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_93315e29",
+      "titulo": "14/2024 - Cientista Arretado – Edital",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/05/2024.05.17-Cientista-Arretado.pdf",
+      "status": "nao_extraido_do_link",
+      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_991bc1ac",
+      "titulo": "33/2025 - Cronograma Edital 33/2025 Desafios Sociais",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/12/Cronograma-após-a-prorrogação_Edital-N-33_2025-Inovacao-Aberta-para-Desafios-Sociais.pdf",
+      "status": "nao_extraido_do_link",
+      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1256,11 +1886,148 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-05T17:41:46.877920-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_af370fdd",
+      "titulo": "25/2024 - Pró-Startups Incubadoras",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2024/10/2024.10.31-Pró-Incubadoras.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2024-12-30",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2024-12-30",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 30/12/2024 (até 23h59,"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_b609692f",
+      "titulo": "25/2025 - Espaços CRIA – Atualizado em 03/06/2025",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.26-Espaços-Cria-Atualizado-em-2025.06.03.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2025-06-25",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2025-06-25",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 25/06/2025 (até 23h59,"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_b95df6c7",
+      "titulo": "05/2025 - Global PE – Edital",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/01/2025.01.22-Global-PE-UK1.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2025-02-17",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2025-02-17",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 17/02/2025 (até 23h59,"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_bb5659c8",
+      "titulo": "38/2025 - Resultado complementar edital do PBPG 2026.1",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/03/Edital_FACEPE_38_2025_PBPG_2026.1___Resultado_Complementar___Convocacao_da_Lista_de_Espera__23_03_2026_.pdf",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Prazo recuperado: revisao editorial de fase e publico pendente.; Resumo curto para postagem automatica.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado.",
+        "Titulo com perfil de noticia lateral ou institucional."
+      ],
+      "auditoria_automatica_executada": false,
+      "ultima_verificacao_automatica": null,
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_bdb7b397",
+      "titulo": "32/2025 - Programa Centelha 3 Pernambuco Prorrogação",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/12/2.12_Edital_CENTELHA-PE-3_FACEPE_Prorrogacao-Fase1__assinado-1.pdf",
+      "status": "nao_extraido_do_link",
+      "motivo": "Leitura nao encontrou prazo; isso NAO prova que o orgao omitiu a informacao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1278,10 +2045,36 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_d0fba054",
+      "titulo": "15/2023 - Resultado Complementar PDCTR 2025 (Fluxo Contínuo)",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/12/Edital_FACEPE_15.2_2023_PDCTR___Resultado_Complementar___27_11_2025.pdf",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Prazo recuperado: revisao editorial de fase e publico pendente.; Resumo curto para postagem automatica.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado.",
+        "Titulo com perfil de noticia lateral ou institucional."
+      ],
+      "auditoria_automatica_executada": false,
+      "ultima_verificacao_automatica": null,
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1299,10 +2092,35 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_d829f292",
+      "titulo": "01/2025 - Terceiro Resultado Complementar de Convocação da Lista de Espera do Edital 01/2025 – Programa Institucional de Bolsas de Iniciação Científica (Pibic) 2025 (Fluxo Contínuo)",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2026/02/Edital_FACEPE_01_2025_PIBIC_2025___Resultado_Complementar___Convocacao_da_Lista_de_Espera___Janeiro_2026.pdf",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Prazo recuperado: revisao editorial de fase e publico pendente.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo final nao identificado.",
+        "Titulo com perfil de noticia lateral ou institucional."
+      ],
+      "auditoria_automatica_executada": false,
+      "ultima_verificacao_automatica": null,
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1322,7 +2140,7 @@
       "data_candidata": null,
       "fase": "resultado_final",
       "pendencias_editoriais_de_origem": [
-        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo recuperado: revisao editorial de fase e publico pendente.",
         "Edital encerrado.",
         "Prazo final nao identificado."
@@ -1346,8 +2164,9 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
@@ -1368,12 +2187,42 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-04T17:59:24.766038-03:00",
       "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_ed69ca1b",
+      "titulo": "20/2025 - PIBITI-PE",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/05/2025.05.13-PIBITI-PE1.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2025-06-30",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2025-06-30",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 30/06/2025 (até 23h59,"
+        }
+      ],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
       "publicacao_autorizada": false
@@ -1390,11 +2239,66 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo final nao identificado.",
-        "Resumo curto para postagem automatica."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-06T17:42:34.129409-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_f43662f7",
+      "titulo": "23/2025 - Segunda Rodada Transforma PE Adendo nº 02",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/11/2025.10.31_Transforma_PE_Adendo_2.pdf",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2025-12-29",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2025-12-29",
+          "trecho": "Limite para submissão (Sistema AgilFAP) 29/12/2025 (até 23h59,"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_f8b0b210",
+      "titulo": "12/2025 - Homologação – Resultado Final",
+      "fonte": "FACEPE",
+      "link_catalogado": "https://www.facepe.br/wp-content/uploads/2025/09/2025.07.22-PE-Inovadoras-Resultado.pdf",
+      "status": "bloqueio_editorial_a_conferir",
+      "motivo": "Excluido pela triagem editorial: Publico-alvo precisa de comprovacao no edital oficial.; Prazo recuperado: revisao editorial de fase e publico pendente.; Resumo curto para postagem automatica.; Titulo com perfil de noticia lateral ou institucional. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado.",
+        "Titulo com perfil de noticia lateral ou institucional."
+      ],
+      "auditoria_automatica_executada": false,
+      "ultima_verificacao_automatica": null,
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -1412,7 +2316,7 @@
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Publico-alvo precisa de comprovacao no edital oficial.",
         "Prazo recuperado: revisao editorial de fase e publico pendente.",
         "Resumo curto para postagem automatica.",
         "Prazo final nao identificado."
@@ -2138,7 +3042,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2159,7 +3063,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2180,7 +3084,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2201,7 +3105,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2222,7 +3126,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2317,16 +3221,18 @@
       "titulo": "Fapern abre edital com 10 bolsas para atuação no Programa Semiárido Mais Científico",
       "fonte": "FAPERN",
       "link_catalogado": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2011-2026%20SEMI%C3%81RIDO%20-%20Chamada%20P%C3%BAblica/",
-      "status": "bloqueio_editorial_a_conferir",
-      "motivo": "Excluido pela triagem editorial: Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado. Confirmar o enquadramento antes de qualquer reconsideracao.",
+      "status": "falha_de_acesso_ou_formato",
+      "motivo": "Coleta nao concluiu: falha_conexao_http.",
       "origem_do_diagnostico": "auditoria_automatica",
       "fonte_de_evidencia": [],
       "data_candidata": null,
       "fase": null,
       "pendencias_editoriais_de_origem": [
-        "Termo oficial de homologação/resultado final da seleção; sem nova inscrição comprovada no conjunto documental observado."
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Prazo final nao identificado."
       ],
-      "auditoria_automatica_executada": false,
+      "auditoria_automatica_executada": true,
       "ultima_verificacao_automatica": "2026-12-19T14:11:16.954839-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
@@ -2349,7 +3255,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2393,7 +3299,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2415,7 +3321,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2437,7 +3343,31 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
+      "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_271e831e",
+      "titulo": "Fapern lança edital para vaga remanescente com atuação em Mossoró",
+      "fonte": "FAPERN",
+      "link_catalogado": "https://www.fapern.rn.gov.br/materia/fapern-lanca-edital-para-vaga-remanescente-com-atuacao-em-mossoro/",
+      "status": "falha_de_acesso_ou_formato",
+      "motivo": "Coleta nao concluiu: falha_conexao_http.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": null,
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Publico-alvo precisa de comprovacao no edital oficial.",
+        "Prazo recuperado: revisao editorial de fase e publico pendente.",
+        "Resumo curto para postagem automatica.",
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2459,7 +3389,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2481,7 +3411,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2525,7 +3455,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -2547,7 +3477,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3538,7 +4468,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3560,7 +4490,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3582,7 +4512,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3648,7 +4578,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -3671,7 +4601,7 @@
         "Prazo final nao identificado."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [],
       "confronto_oficial": false,
       "revisao_editorial_concluida": false,
@@ -4433,6 +5363,32 @@
       "publicacao_autorizada": false
     },
     {
+      "id": "instituto_de_pesquisa_economica_aplicada_cf98fb23",
+      "titulo": "Seleção Pública Ipead nº 007/2026 – “Projeto 536 – Contrato IPEA – ICS – Programa Transversal de Pesquisa na Área de Clima e Meio Ambiente”",
+      "fonte": "IPEA",
+      "link_catalogado": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16521-selecao-publica-ipead-n-007-2026-projeto-536-contrato-ipea-ics-programa-transversal-de-pesquisa-na-area-de-clima-e-meio-ambiente",
+      "status": "prazo_de_inscricao_encerrado",
+      "motivo": "A fonte visitada inclui prazo de inscricao ja passado; verificar retificacoes.",
+      "origem_do_diagnostico": "auditoria_automatica",
+      "fonte_de_evidencia": [],
+      "data_candidata": "2026-10-22",
+      "fase": null,
+      "pendencias_editoriais_de_origem": [
+        "Prazo final nao identificado."
+      ],
+      "auditoria_automatica_executada": true,
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
+      "evidencia_extrator": [
+        {
+          "data": "2026-10-22",
+          "trecho": "Prazo de inscrição: 15/10/2026 a 22/10/2026"
+        }
+      ],
+      "confronto_oficial": false,
+      "revisao_editorial_concluida": false,
+      "publicacao_autorizada": false
+    },
+    {
       "id": "instituto_de_pesquisa_economica_aplicada_d7089fd9",
       "titulo": "Chamada Pública 019/2026",
       "fonte": "IPEA",
@@ -4560,7 +5516,7 @@
         "Resumo curto para postagem automatica."
       ],
       "auditoria_automatica_executada": true,
-      "ultima_verificacao_automatica": "2026-12-24T15:56:26.545048-03:00",
+      "ultima_verificacao_automatica": "2026-12-25T15:50:06.107705-03:00",
       "evidencia_extrator": [
         {
           "data": "2027-02-15",
@@ -5019,5 +5975,5 @@
       "publicacao_autorizada": false
     }
   ],
-  "catalogo_sha256": "11bb7916ae02344d995d4f1f470a416ce9dfa5e8d4119464242a3137935f87bc"
+  "catalogo_sha256": "50a748f023e4b80aa7dd7b19670c9563293c0ca9ac77bbeb4ee44a0ee16c5e2e"
 }
