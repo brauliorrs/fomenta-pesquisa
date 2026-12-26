@@ -58,7 +58,15 @@ class EditorialReleaseTest(unittest.TestCase):
             year=url.rstrip('/').rsplit('%20',1)[-1]
             return SimpleNamespace(url=url,text=f'<a href="{url}Edital%2001-{year}/" title="Edital 01-{year}">Chamada</a>')
         with patch.object(source,'request',side_effect=requests.ConnectionError('falha')):
+            with self.assertRaises(requests.RequestException): source.collect()
+        with patch.object(source,'request',side_effect=lambda method,url,**kw: SimpleNamespace(url=url,text='<html>sem pastas</html>')):
             with self.assertRaises(SourceParseError): source.collect()
+        def folder_offline(method,url,**kwargs):
+            if 'Edital%20' in url.split('/Editais%20')[-1]:
+                raise requests.Timeout('pasta inacessível')
+            return request(method,url,**kwargs)
+        with patch.object(source,'request',side_effect=folder_offline):
+            with self.assertRaises(requests.RequestException): source.collect()
         with patch.object(source,'request',side_effect=request):
             rows=source.collect()
             self.assertTrue(rows)
