@@ -45,6 +45,7 @@ class FAPERNSource(BaseSource):
         year = datetime.now(ZoneInfo('America/Sao_Paulo')).year
         root = 'https://www.fapern.rn.gov.br/documentos/Editais/'
         folders = {}
+        directory_access_failures = 0
         for edition in (year, year - 1):
             directory = f'{root}Editais%20{edition}/'
             try:
@@ -67,9 +68,13 @@ class FAPERNSource(BaseSource):
                 if not count:
                     self.diagnostics.append(f'FAPERN: diretório {edition} sem pastas reconhecidas')
             except (requests.RequestException, SourceParseError) as exc:
+                directory_access_failures += int(isinstance(exc, requests.RequestException))
                 self.diagnostics.append(f'FAPERN: falha diretório {edition}: {exc}')
         if not folders:
-            raise SourceParseError('; '.join(self.diagnostics) or 'FAPERN: nenhum diretório reconhecido')
+            message = '; '.join(self.diagnostics) or 'FAPERN: nenhum diretório reconhecido'
+            if directory_access_failures == 2:
+                raise requests.RequestException(message)
+            raise SourceParseError(message)
 
         def examine(pair):
             link, title = pair
@@ -91,17 +96,22 @@ class FAPERNSource(BaseSource):
                             data_abertura=None, data_expiracao=None, status="pendente_revalidacao", bloqueio_recuperacao_prazo=True,
                             _state_listing_sha=folder_digest(soup, response.url)), None
             except (requests.RequestException, SourceParseError) as exc:
-                return None, f'FAPERN: {link}: {exc}'
+                return None, (f'FAPERN: {link}: {exc}', isinstance(exc, requests.RequestException))
         with ThreadPoolExecutor(max_workers=6) as pool:
             results = list(pool.map(examine, folders.items()))
         items = []
+        folder_access_failures = 0
         for item, error in results:
             if error:
-                self.diagnostics.append(error)
+                message, access_failure = error
+                folder_access_failures += int(access_failure)
+                self.diagnostics.append(message)
             else:
                 items.append(item)
         self.diagnostics.append(f'{len(items)}/{len(folders)} pastas oficiais: cronogramas e público exigem revisão documental.')
         if not items:
+            if folder_access_failures == len(folders):
+                raise requests.RequestException('; '.join(self.diagnostics))
             raise SourceParseError('; '.join(self.diagnostics))
         return items
 
