@@ -1,34 +1,21 @@
 {
-  "generated_at": "2026-12-26T06:26:49.735457-03:00",
+  "generated_at": "2026-12-26T07:07:43.688361-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
-  "total_elegiveis_automaticamente": 2,
+  "total_elegiveis_automaticamente": 0,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-26T07:06:38.171451-03:00",
+    "gerado_em": "2026-12-26T07:08:57.381352-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
-    "publicacoes_feed_hoje": 0,
-    "carrossel_ja_publicado_hoje": false,
-    "capacidade_restante_hoje": 10,
-    "total_ineditos": 2,
-    "previstos_no_horizonte": 2,
+    "publicacoes_feed_hoje": 2,
+    "carrossel_ja_publicado_hoje": true,
+    "capacidade_restante_hoje": 0,
+    "total_ineditos": 0,
+    "previstos_no_horizonte": 0,
     "em_risco_antes_do_vencimento": 0,
     "itens_em_risco": [],
     "fora_do_horizonte": 0,
     "ids_fora_do_horizonte": [],
-    "previsoes": [
-      {
-        "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_a999578f",
-        "data_prevista": "2026-12-26",
-        "prazo": "2026-12-27T23:59:00-03:00",
-        "horario_publicacao_confirmado": false
-      },
-      {
-        "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_b46fd5e4",
-        "data_prevista": "2026-12-26",
-        "prazo": "2027-02-15T23:59:00-03:00",
-        "horario_publicacao_confirmado": false
-      }
-    ],
+    "previsoes": [],
     "alerta_gargalo": false,
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
@@ -37,11 +24,37 @@
   "total_bloqueados_ou_sem_prazo": 247,
   "total_encerrados_monitorados": 6,
   "tipo_fila": "fila_2_ja_publicados",
-  "total_ja_publicados": 45,
-  "total_ineditos": 2,
+  "total_ja_publicados": 47,
+  "total_ineditos": 0,
   "itens": [
     {
       "posicao_fila": 1,
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_a999578f",
+      "titulo": "Edital nº 36/2026 — Ciência, Tecnologia e Inovação nos Museus de Pernambuco",
+      "fonte": "FACEPE",
+      "orgao": "Fundação de Amparo a Ciencia e Tecnologia do Estado de Pernambuco",
+      "prazo": "2026-12-27T23:59:00-03:00",
+      "status": "atualizado",
+      "score_editorial": 100,
+      "ultima_postagem": "2026-12-26T07:07:43.688361-03:00",
+      "quantidade_postagens": 1,
+      "instagram_feed_publicado": true,
+      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
+      "repostagem_bloqueada": true,
+      "urgencia_dias": 1,
+      "risco_vencimento": "prazo_futuro_confirmado_com_horario",
+      "prazo_com_horario": true,
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/11/36_2026_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2027.pdf",
+      "caption": "Oportunidade no radar: Edital nº 36/2026 — Ciência, Tecnologia e Inovação nos Museus de Pernambuco\nPrazo encerra amanhã.\n\nApoio a projetos de ciência, tecnologia e inovação em museus de Pernambuco. Inscrições por formulário eletrônico até 27/12/2026, às 23h59, conforme errata de 23/12.\n\nInstituição: Fundação de Amparo a Ciencia e Tecnologia do Estado de Pernambuco\nPúblico-alvo: Coordenadores com mestrado ou doutorado e vínculo formal com instituição pública ou privada sem fins lucrativos que abrigue museu em Pernambuco, em funcionamento e criado antes de 01/01/2025\nTipo: Inovacao\nAbertura das inscrições: 13/11/2026\nPrazo final: 27/12/2026\n\nLink oficial do edital:\nhttps://www2.facepe.br/wp-content/uploads/2026/11/36_2026_EDITAL_FACEPE_CTI-nos-Museus-de-PE-2027.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Facepe #Chamadapublica #Inovacao #Empreendedorismo #Instituicoesdepesquisa",
+      "card_header": "EDITAL FACEPE",
+      "card_title": "Edital nº 36/2026 — Ciência, Tecnologia e Inovação nos Museus de Pernambuco",
+      "card_deadline": "PRAZO: AMANHÃ",
+      "card_summary": "Apoio a projetos de ciência, tecnologia e inovação em museus de Pernambuco.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    },
+    {
+      "posicao_fila": 2,
       "id": "fundacao_de_apoio_ao_desenvolvimento_do__9e4e6a8b",
       "titulo": "PROGRAMA CENTELHA MS",
       "fonte": "FUNDECT",
@@ -67,7 +80,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 2,
+      "posicao_fila": 3,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_48cc8eaa",
       "titulo": "Pé-de-meia Licenciaturas",
       "fonte": "CAPES",
@@ -93,7 +106,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 3,
+      "posicao_fila": 4,
       "id": "fundacao_de_amparo_a_pesquisa_do_acre_ed_d2203dce",
       "titulo": "EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025",
       "fonte": "FAPAC",
@@ -119,7 +132,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 4,
+      "posicao_fila": 5,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__562385ad",
       "titulo": "Portaria FAPEMIG PRE nº 010/2023 - Credenciamento ao Programa de Capacitação de Recursos Humanos (PCRH)",
       "fonte": "FAPEMIG",
@@ -145,7 +158,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 5,
+      "posicao_fila": 6,
       "id": "instituto_de_pesquisa_economica_aplicada_36f49983",
       "titulo": "Chamada Pública 039/2026",
       "fonte": "IPEA",
@@ -171,7 +184,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 6,
+      "posicao_fila": 7,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__8fa9c825",
       "titulo": "Edital Comunicar Ciência – 2026",
       "fonte": "FAPESP",
@@ -197,7 +210,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 7,
+      "posicao_fila": 8,
       "id": "conselho_nacional_de_desenvolvimento_cie_768de8a0",
       "titulo": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
       "fonte": "CNPQ",
@@ -223,7 +236,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 8,
+      "posicao_fila": 9,
       "id": "instituto_serrapilheira_1a_chamada_publi_1eaac62c",
       "titulo": "1ª chamada pública de colaboração",
       "fonte": "SERRAPILHEIRA",
@@ -249,7 +262,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 9,
+      "posicao_fila": 10,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_6822bd84",
       "titulo": "Programa Brasileiro de Professores no CERN",
       "fonte": "CAPES",
@@ -275,7 +288,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 10,
+      "posicao_fila": 11,
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_e3276423",
       "titulo": "35/2026 -",
       "fonte": "FACEPE",
@@ -301,7 +314,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 11,
+      "posicao_fila": 12,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__9a978eb6",
       "titulo": "PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1",
       "fonte": "FAPESP",
@@ -327,7 +340,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 12,
+      "posicao_fila": 13,
       "id": "fundacao_carlos_chagas_filho_de_amparo_a_2cfe607e",
       "titulo": "Edital FAPERJ Nº 37/2026 – Programa Bolsa de Pós-Doutorado Sênior (PDS)",
       "fonte": "FAPERJ",
@@ -353,7 +366,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 13,
+      "posicao_fila": 14,
       "id": "conselho_nacional_de_desenvolvimento_cie_507fe90e",
       "titulo": "Chamada Pública CNPq/Petrobras nº 31/2026 - Projeto InspirAÇÃO",
       "fonte": "CNPQ",
@@ -379,7 +392,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 14,
+      "posicao_fila": 15,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_277fb150",
       "titulo": "Projetos de Cooperação entre Instituições para Qualificação de Profissionais de Nível Superior (PCI)",
       "fonte": "CAPES",
@@ -405,7 +418,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 15,
+      "posicao_fila": 16,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_315be8dc",
       "titulo": "Chamada Pública de Unidades Embrapii nº 01/2026 – 3 Institutos Federais",
       "fonte": "EMBRAPII",
@@ -431,7 +444,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 16,
+      "posicao_fila": 17,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__87ba0e73",
       "titulo": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
       "fonte": "FAPESP",
@@ -457,7 +470,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 17,
+      "posicao_fila": 18,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__fb4efa9f",
       "titulo": "Auxílio à Inovação Regular – Iniciação Tecnológica: Bolsa FAPESP de Iniciação Tecnológica (IT)",
       "fonte": "FAPESP",
@@ -483,7 +496,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 18,
+      "posicao_fila": 19,
       "id": "conselho_nacional_de_desenvolvimento_cie_53a09d36",
       "titulo": "Chamada Pública CNPq/Embrapii nº 39/2026 - Programa de Mestrado e Doutorado para Inovação (MAI/DAI) CNPq/Embrapii",
       "fonte": "CNPQ",
@@ -509,7 +522,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 19,
+      "posicao_fila": 20,
       "id": "conselho_nacional_de_desenvolvimento_cie_58f61a96",
       "titulo": "Chamada Pública CNPq/MCTI N° 36/2026 - Apoio a cursos de curta duração em biodiversidade, no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica (CFBBA)",
       "fonte": "CNPQ",
@@ -535,7 +548,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 20,
+      "posicao_fila": 21,
       "id": "conselho_nacional_de_desenvolvimento_cie_96ed289a",
       "titulo": "Chamada CNPq/MIR Nº 22/2026 - Ciência e Tecnologia para Fortalecimento do Sistema Nacional de Promoção da Igualdade Racial",
       "fonte": "CNPQ",
@@ -561,7 +574,33 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 21,
+      "posicao_fila": 22,
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_b46fd5e4",
+      "titulo": "Edital nº 39/2026 — Programa de Bolsas de Incentivo Acadêmico(BIA 2027)",
+      "fonte": "FACEPE",
+      "orgao": "Fundação de Amparo a Ciencia e Tecnologia do Estado de Pernambuco",
+      "prazo": "2027-02-15T23:59:00-03:00",
+      "status": "atualizado",
+      "score_editorial": 100,
+      "ultima_postagem": "2026-12-26T07:07:43.688361-03:00",
+      "quantidade_postagens": 1,
+      "instagram_feed_publicado": true,
+      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
+      "repostagem_bloqueada": true,
+      "urgencia_dias": 51,
+      "risco_vencimento": "prazo_futuro_confirmado_com_horario",
+      "prazo_com_horario": true,
+      "link": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf",
+      "caption": "Oportunidade no radar: Edital nº 39/2026 — Programa de Bolsas de Incentivo Acadêmico(BIA 2027)\n\nPrograma de Bolsas de Incentivo Acadêmico (BIA 2027): propostas institucionais via AgilFAP para apoiar ingressantes oriundos de escolas públicas.\n\nInstituição: Fundação de Amparo a Ciencia e Tecnologia do Estado de Pernambuco\nPúblico-alvo: Instituições públicas de ensino superior de Pernambuco, por coordenador institucional do BIA designado pelo dirigente máximo; estudantes ingressantes de graduação que atendam ao edital são beneficiários.\nTipo: Bolsa\nAbertura das inscrições: 23/12/2026\nPrazo final: 15/02/2027\n\nLink oficial do edital:\nhttps://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Facepe #Bolsapesquisa #Chamadapublica #Instituicoesdepesquisa #Estudantes",
+      "card_header": "EDITAL FACEPE",
+      "card_title": "Edital nº 39/2026 — Programa de Bolsas de Incentivo Acadêmico(BIA 2027)",
+      "card_deadline": "PRAZO: 15/02",
+      "card_summary": "Programa de Bolsas de Incentivo Acadêmico (BIA 2027): propostas institucionais via AgilFAP para apoiar ingressantes oriundos de escolas públicas.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    },
+    {
+      "posicao_fila": 23,
       "id": "conselho_nacional_das_fundacoes_estaduai_2ec029ee",
       "titulo": "Serrapilheira lança edital com R$ 3 milhões em apoio a cinco jovens cientistas",
       "fonte": "CONFAP",
@@ -587,7 +626,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 22,
+      "posicao_fila": 24,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_7eeb3dd0",
       "titulo": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026",
       "fonte": "CAPES",
@@ -613,7 +652,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 23,
+      "posicao_fila": 25,
       "id": "fundacao_carlos_chagas_filho_de_amparo_a_78c265b3",
       "titulo": "Edital FAPERJ Nº 42/2026 – Programa de Mobilidade Internacional FAPERJ-FRANÇA (6ª edição)",
       "fonte": "FAPERJ",
@@ -639,7 +678,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 24,
+      "posicao_fila": 26,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_3761be4a",
       "titulo": "Chamada Pública Centro de Competência Embrapii nº 02/2026 – Inteligência Artificial para Produtividade Industrial",
       "fonte": "EMBRAPII",
@@ -665,7 +704,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 25,
+      "posicao_fila": 27,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__ee23fe8c",
       "titulo": "Chamada Pesquisa e Desenvolvimento de Plataformas Digitais Baseadas em Software Livre e Protocolos Abertos",
       "fonte": "FAPESP",
@@ -691,7 +730,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 26,
+      "posicao_fila": 28,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__c286716f",
       "titulo": "SPRINT 2026",
       "fonte": "FAPESP",
@@ -717,7 +756,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 27,
+      "posicao_fila": 29,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__09bd0d35",
       "titulo": "Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação",
       "fonte": "FAPESP",
@@ -743,7 +782,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 28,
+      "posicao_fila": 30,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__89a27b18",
       "titulo": "Edital do Programa FICA-SP (Fixação e Incentivo à Carreira Acadêmica em São Paulo)",
       "fonte": "FAPESP",
@@ -769,7 +808,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 29,
+      "posicao_fila": 31,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_4e806dfe",
       "titulo": "Chamada Interna nº 03 para Projetos de Alto Impacto em Descarbonização e Circularidade nos Setores de Aço e Cimento – GIZ/IKI",
       "fonte": "EMBRAPII",
@@ -795,7 +834,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 30,
+      "posicao_fila": 32,
       "id": "conselho_nacional_de_desenvolvimento_cie_56c23fd2",
       "titulo": "Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
       "fonte": "CNPQ",
@@ -821,7 +860,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 31,
+      "posicao_fila": 33,
       "id": "conselho_nacional_de_desenvolvimento_cie_648e9f22",
       "titulo": "CHAMADA CNPq N° 38/2026 - CIÊNCIA, TECNOLOGIA E INOVAÇÃO PARA ENFRENTAMENTO AO FEMINICÍDIO E ÀS VIOLÊNCIAS DE GÊNERO CONTRA AS MULHERES NO BRASIL",
       "fonte": "CNPQ",
@@ -847,7 +886,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 32,
+      "posicao_fila": 34,
       "id": "conselho_nacional_de_desenvolvimento_cie_545acf93",
       "titulo": "Chamada CNPq/MCTI/FNDCT - CT-HIDRO Nº 27/2026 – Vulnerabilidades em Eventos Climáticos Extremos",
       "fonte": "CNPQ",
@@ -873,7 +912,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 33,
+      "posicao_fila": 35,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__aff197c3",
       "titulo": "Chamada de Propostas FAPESP e Instituto Pasteur de Montevideo 2026",
       "fonte": "FAPESP",
@@ -899,7 +938,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 34,
+      "posicao_fila": 36,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_8306f6f9",
       "titulo": "Chamada Pública Centro de Competência Embrapii nº 01/2026 – Minerais Críticos para Transição Energética",
       "fonte": "EMBRAPII",
@@ -925,7 +964,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 35,
+      "posicao_fila": 37,
       "id": "conselho_nacional_de_desenvolvimento_cie_7eedb51d",
       "titulo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
       "fonte": "CNPQ",
@@ -951,7 +990,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 36,
+      "posicao_fila": 38,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_9a543277",
       "titulo": "Programa de Mobilidade Brasillinois",
       "fonte": "CAPES",
@@ -977,7 +1016,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 37,
+      "posicao_fila": 39,
       "id": "conselho_nacional_de_desenvolvimento_cie_14e1e4ae",
       "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
       "fonte": "CNPQ",
@@ -1003,7 +1042,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 38,
+      "posicao_fila": 40,
       "id": "conselho_nacional_de_desenvolvimento_cie_cdd4ed91",
       "titulo": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
       "fonte": "CNPQ",
@@ -1029,7 +1068,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 39,
+      "posicao_fila": 41,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__fe0a452e",
       "titulo": "Chamada de Propostas CEPID – Ciências da Saúde, Biológicas, Agronomia e Veterinária",
       "fonte": "FAPESP",
@@ -1055,7 +1094,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 40,
+      "posicao_fila": 42,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__0ad58335",
       "titulo": "DIRETRIZES ESPECÍFICAS DA FAPEAM - CHAMADA TRANSNACIONAL CONJUNTA TRAJETÓRIAS PARA AS FLORESTAS: CONSTRUINDO CONHECIMENTO E SOLUÇÕES PARA FLORESTAS RESILIENTES E UM FUTURO SUSTENTÁVEL DE BASE FLORESTAL - “CHAMADA FOREST 2026”",
       "fonte": "FAPEAM",
@@ -1081,7 +1120,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 41,
+      "posicao_fila": 43,
       "id": "fundacao_de_amparo_a_pesquisa_e_inovacao_77bc2ae8",
       "titulo": "EDITAL SUPLEMENTAR FAPESC N.º 66/2025 PROGRAMA HORIZONTE EUROPA (2026–2027)",
       "fonte": "FAPESC",
@@ -1107,7 +1146,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 42,
+      "posicao_fila": 44,
       "id": "fundacao_de_amparo_a_pesquisa_e_inovacao_8e9b374d",
       "titulo": "EDITAL SUPLEMENTAR DE SUBVENÇÃO ECONÔMICA FAPESC N.º 65/2025 PROGRAMA HORIZONTE EUROPA (2026–2027)",
       "fonte": "FAPESC",
@@ -1133,7 +1172,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 43,
+      "posicao_fila": 45,
       "id": "instituto_de_pesquisa_economica_aplicada_b39f146d",
       "titulo": "Processo Seletivo Simplificado PROCIN 002/2026 -",
       "fonte": "IPEA",
@@ -1159,7 +1198,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 44,
+      "posicao_fila": 46,
       "id": "instituto_de_pesquisa_economica_aplicada_8f2f8b18",
       "titulo": "Processo Seletivo Simplificado PROCIN 003/2026 -",
       "fonte": "IPEA",
@@ -1185,7 +1224,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 45,
+      "posicao_fila": 47,
       "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_271e831e",
       "titulo": "Fapern lança edital para vaga remanescente com atuação em Mossoró",
       "fonte": "FAPERN",
