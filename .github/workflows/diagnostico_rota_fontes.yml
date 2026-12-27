@@ -1,0 +1,99 @@
+name: Diagnostico de conectividade das fontes
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/diagnostico_rota_fontes.yml'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: DNS, rota, TCP 443, TLS com SNI e HTTP por familia
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures
+          import os
+          import socket
+          import ssl
+          import subprocess
+          import time
+          from urllib.parse import urlsplit
+
+          urls = {
+              "FAPERN": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/",
+              "FAPESQ": "https://fapesq.rpp.br/noticias/editais-com-prazo-de-submissao-de-propostas-aberto",
+              "CNPQ-controle": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+              "FAPESP-controle": "https://fapesp.br/chamadas/",
+          }
+          print("Proxy configurado:", any(os.environ.get(k) for k in ("HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY", "http_proxy", "https_proxy", "all_proxy")), flush=True)
+          context = ssl.create_default_context()
+
+          def diagnose(pair):
+              name, url = pair
+              host = urlsplit(url).hostname
+              lines = [f"### {name}: {host}"]
+              def note(msg):
+                  lines.append(msg)
+              try:
+                  resolved = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+                  unique = {}
+                  for family, socktype, proto, canonname, sockaddr in resolved:
+                      if family in (socket.AF_INET, socket.AF_INET6):
+                          unique.setdefault((family, sockaddr[0]), sockaddr)
+                  note(f"DNS: {list((('IPv4' if f == socket.AF_INET else 'IPv6'), addr) for f, addr in unique)}")
+              except OSError as exc:
+                  note(f"DNS: {type(exc).__name__}: {exc}")
+                  unique = {}
+              for family in (socket.AF_INET, socket.AF_INET6):
+                  version = "IPv4" if family == socket.AF_INET else "IPv6"
+                  addresses = [(ip, sa) for (fam, ip), sa in unique.items() if fam == family][:2]
+                  for ip, sockaddr in addresses:
+                      try:
+                          route = subprocess.run(
+                              ["ip", "-4" if family == socket.AF_INET else "-6", "route", "get", ip],
+                              text=True, capture_output=True, timeout=3)
+                          note(f"{version} {ip}: rota local {'disponivel' if route.returncode == 0 else 'indisponivel'}")
+                      except (OSError, subprocess.TimeoutExpired) as exc:
+                          note(f"{version} {ip}: consulta de rota indisponivel ({type(exc).__name__})")
+                      started = time.monotonic()
+                      try:
+                          with socket.socket(family, socket.SOCK_STREAM) as conn:
+                              conn.settimeout(6)
+                              conn.connect(sockaddr)
+                              note(f"{version} {ip}: TCP 443 OK em {time.monotonic()-started:.2f}s")
+                              try:
+                                  with context.wrap_socket(conn, server_hostname=host) as secured:
+                                      note(f"{version} {ip}: TLS OK {secured.version()}")
+                              except (OSError, ssl.SSLError) as exc:
+                                  note(f"{version} {ip}: TLS {type(exc).__name__}: {exc}")
+                      except OSError as exc:
+                          note(f"{version} {ip}: TCP 443 {type(exc).__name__} errno={exc.errno}: {exc} ({time.monotonic()-started:.2f}s)")
+                  if not addresses:
+                      note(f"{version}: nenhum endereco retornado pelo resolvedor")
+                  try:
+                      result = subprocess.run(
+                          ["curl", "-4" if family == socket.AF_INET else "-6", "--silent", "--show-error",
+                           "--connect-timeout", "7", "--max-time", "12", "--output", "/dev/null",
+                           "--user-agent", "editais-bot/1.0",
+                           "--write-out", "HTTP=%{http_code} remote=%{remote_ip} DNS=%{time_namelookup} TCP=%{time_connect} TLS=%{time_appconnect} total=%{time_total} bytes=%{size_download}",
+                           url], text=True, capture_output=True, timeout=15)
+                      note(f"{version} curl: exit={result.returncode} {result.stdout} {result.stderr.strip()}")
+                  except (OSError, subprocess.TimeoutExpired) as exc:
+                      note(f"{version} curl: {type(exc).__name__}")
+              return "\n".join(lines)
+
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              reports = list(pool.map(diagnose, urls.items()))
+          summary = "\n\n".join(reports)
+          print(summary, flush=True)
+          if os.environ.get("GITHUB_STEP_SUMMARY"):
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+                  out.write(summary + "\n")
+          PY
