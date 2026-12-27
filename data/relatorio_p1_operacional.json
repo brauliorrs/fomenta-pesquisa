@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-26T14:44:48.561375-03:00",
+  "gerado_em": "2026-12-27T15:08:04.197436-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
   "catalogo_total": 294,
@@ -18,10 +18,14 @@
   },
   "novos_links_visitados_nesta_execucao": 0,
   "ids_primeira_visita": [],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
-  "ids_acesso_recuperado": [],
-  "erros_de_acesso_ou_formato_atuais": 77,
-  "fontes_sem_prazo_extraivel_atuais": 69,
+  "falhas_de_acesso_recuperadas_nesta_execucao": 3,
+  "ids_acesso_recuperado": [
+    "coordenacao_de_aperfeicoamento_de_pessoa_54c215ed",
+    "coordenacao_de_aperfeicoamento_de_pessoa_90383b61",
+    "instituto_de_pesquisa_economica_aplicada_45b97278"
+  ],
+  "erros_de_acesso_ou_formato_atuais": 74,
+  "fontes_sem_prazo_extraivel_atuais": 70,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -37,12 +41,13 @@
       "visitados": 2
     },
     "CAPES": {
+      "acesso_recuperado_na_execucao": 2,
       "elegiveis_para_visita": 12,
       "excluidos_da_auditoria": 3,
-      "falha_de_acesso_ou_formato": 2,
+      "outra_classificacao": 1,
       "prazo_encerrado": 3,
       "sem_prazo": 15,
-      "sem_prazo_extraivel": 7,
+      "sem_prazo_extraivel": 8,
       "visitados": 12
     },
     "CONFAP": {
@@ -153,9 +158,10 @@
       "visitados": 2
     },
     "IPEA": {
+      "acesso_recuperado_na_execucao": 1,
       "elegiveis_para_visita": 24,
-      "falha_de_acesso_ou_formato": 3,
-      "prazo_encerrado": 18,
+      "falha_de_acesso_ou_formato": 2,
+      "prazo_encerrado": 19,
       "sem_prazo": 24,
       "sem_prazo_extraivel": 3,
       "visitados": 24
@@ -170,5 +176,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "6f2f93d8e36a1ce3005d783e8d64d5a85bb01c852ff1110c52e301a705cee0a4"
+  "catalogo_sha256": "6e8b9c2b548a08893c446b30f57688da4c3a2fe8bd5873a7442726847d06cfcb"
 }
