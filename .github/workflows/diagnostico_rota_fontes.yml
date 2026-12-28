@@ -1,0 +1,155 @@
+name: Diagnostico de conectividade das fontes
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/diagnostico_rota_fontes.yml'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  diagnostico:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
+    steps:
+      - name: Verificar disponibilidade de traceroute TCP
+        shell: bash
+        run: |
+          if ! command -v traceroute >/dev/null; then
+            timeout 35s sudo -n apt-get install -y --no-install-recommends traceroute || true
+          fi
+      - name: Comparar acesso das fontes e caminho TCP
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures
+          import ipaddress
+          import json
+          import os
+          import shutil
+          import socket
+          import ssl
+          import subprocess
+          import time
+          from urllib.parse import urlsplit
+          from urllib.request import urlopen
+          
+          URLS = {
+              "CNPQ": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+              "CAPES": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
+              "FIOCRUZ": "https://fomentoapesquisa.fiocruz.br/editais",
+              "EMBRAPA": "https://www.embrapa.br/chamadas-de-projetos",
+              "BNDES": "https://www.bndes.gov.br/wps/portal/site/home/conhecimento/pesquisaedados/estudos/bndes-fep",
+              "FAPESP": "https://fapesp.br/chamadas/",
+              "FAPERJ": "https://www.faperj.br/?id=28.5.7",
+              "FACEPE": "https://www2.facepe.br/editais/todos/?c=aberto",
+              "FAPESQ": "https://fapesq.rpp.br/noticias/editais-com-prazo-de-submissao-de-propostas-aberto",
+              "FAPESB": "https://www.fapesb.ba.gov.br/category/edital/aberto/",
+              "FAPEAP": "https://fapeap.portal.ap.gov.br/",
+              "FAPDF": "https://www.fap.df.gov.br/editais-fapdf-20261",
+              "FAPEMIG": "https://fapemig.br/oportunidades/chamadas-e-editais/",
+              "FAPERN": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/",
+              "FAPITEC": "https://fapitec.se.gov.br/editais-abertos/",
+              "FAPT": "https://www.to.gov.br/fapt/01-editais-abertos/5sy36y0lf49g"
+          }
+          PRIMARY = {"FAPERN", "FAPESQ", "CNPQ"}
+          ctx = ssl.create_default_context()
+          
+          def cmd(args, seconds):
+              try:
+                  r = subprocess.run(args, capture_output=True, text=True, timeout=seconds)
+                  return r.returncode, r.stdout.strip(), r.stderr.strip()
+              except (OSError, subprocess.TimeoutExpired) as exc:
+                  return -1, "", f"{type(exc).__name__}: {exc}"
+          
+          def tcp(ip, port, host=None):
+              t = time.monotonic()
+              with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+                  s.settimeout(6)
+                  try:
+                      s.connect((ip, port))
+                  except OSError as e:
+                      return f"{port}: {type(e).__name__} errno={e.errno} ({time.monotonic()-t:.2f}s)"
+                  result = f"{port}: OK ({time.monotonic()-t:.2f}s)"
+                  if host:
+                      try:
+                          with ctx.wrap_socket(s, server_hostname=host) as tls:
+                              result += f" TLS={tls.version()}"
+                      except OSError as e:
+                          result += f" TLS={type(e).__name__}: {e}"
+                  return result
+          
+          def diagnose(pair):
+              sigla, url = pair
+              host = urlsplit(url).hostname
+              lines = [f"### {sigla} ({host})"]
+              try:
+                  resolved = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+                  ips = list(dict.fromkeys(sa[0] for af, _, _, _, sa in resolved if af == socket.AF_INET))
+                  v6 = list(dict.fromkeys(sa[0] for af, _, _, _, sa in resolved if af == socket.AF_INET6))
+                  lines.append(f"DNS A={ips} AAAA={v6}")
+              except OSError as e:
+                  return "\n".join(lines+[f"DNS {type(e).__name__}: {e}"])
+              if not ips:
+                  return "\n".join(lines+["Sem IPv4; teste TCP omitido"])
+              for ip in ips[:2]:
+                  if not ipaddress.ip_address(ip).is_global:
+                      lines.append("Endereco nao publico: teste direto omitido")
+                      continue
+                  if sigla in PRIMARY:
+                      rc, _, err = cmd(["ip","-4","route","get",ip], 3)
+                      lines.append(f"Rota local para {ip}: {'OK' if rc == 0 else err}")
+                      lines.append(f"{ip}: {tcp(ip, 80)}")
+                  lines.append(f"{ip}: {tcp(ip, 443, host)}")
+              rc, out, err = cmd(["curl","-4","-sS","--connect-timeout","8","--max-time","15",
+                  "--user-agent","editais-bot/1.0","-o","/dev/null","-w",
+                  "HTTP=%{http_code} TCP=%{time_connect} TLS=%{time_appconnect} total=%{time_total} bytes=%{size_download}",
+                  url], 18)
+              lines.append(f"HTTPS curl IPv4 exit={rc} {out} {err}")
+              return "\n".join(lines)
+          
+          def trace(pair):
+              name, url = pair
+              host = urlsplit(url).hostname
+              try:
+                  ip = socket.gethostbyname(host)
+              except OSError as e:
+                  return f"{name}: DNS falhou: {e}"
+              if not ipaddress.ip_address(ip).is_global:
+                  return f"{name}: destino nao publico omitido"
+              if shutil.which("traceroute"):
+                  rc, out, err = cmd(["sudo","-n","traceroute","-4","-n","-T","-p","443","-q","1","-w","1","-m","24",ip], 33)
+                  result = f"### TCP traceroute {name} {ip} exit={rc}\n{out}\n{err}"
+              else:
+                  result = f"### TCP traceroute {name}: ferramenta indisponivel"
+              try:
+                  with urlopen("https://stat.ripe.net/data/network-info/data.json?resource="+ip,timeout=8) as r:
+                      data=json.load(r)["data"]
+                  result += f"\nRIPEstat: prefixo={data.get('prefix')} ASNs={data.get('asns')}"
+              except (OSError, ValueError, KeyError) as e:
+                  result+=f"\nRIPEstat indisponivel: {type(e).__name__}"
+              return result
+          
+          print("Proxy configurado:", any(os.environ.get(k) for k in ("HTTP_PROXY","HTTPS_PROXY","ALL_PROXY","http_proxy","https_proxy","all_proxy")),flush=True)
+          try:
+              with urlopen("https://checkip.amazonaws.com/",timeout=5) as r:
+                  ip = ipaddress.ip_address(r.read(100).decode().strip())
+              print("IP publico de saida do runner:", ip, flush=True)
+          except (OSError, ValueError) as e:
+              print("IP de saida nao observado:", type(e).__name__, flush=True)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+              reports=list(pool.map(diagnose,URLS.items()))
+          print("\n\n".join(reports),flush=True)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+              traces=list(pool.map(trace,[(k,URLS[k]) for k in sorted(PRIMARY)]))
+          print("\n\n".join(traces),flush=True)
+          if os.environ.get("GITHUB_STEP_SUMMARY"):
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+                  f.write("\n\n".join(reports+traces)+"\n")
+          PY

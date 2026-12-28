@@ -1,0 +1,70 @@
+name: Diagnostico de canais oficiais alternativos
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/diagnostico_canais_publicos.yml'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  fontes-publicas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Testar paginas e documentos publicos oficiais
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures
+          import hashlib
+          import re
+          import shutil
+          import subprocess
+          import tempfile
+          from pathlib import Path
+
+          targets = {
+              "FAPERN portal": ("https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/", None),
+              "FAPESQ portal": ("https://fapesq.rpp.br/noticias/editais-com-prazo-de-submissao-de-propostas-aberto",None),
+              "DOE RN indice": ("https://diariooficial.rn.gov.br/dei/dorn3/default.aspx",None),
+              "DOE RN PDF retificacao": ("https://webdisk.diariooficial.rn.gov.br/Jornal/12026-11-13.pdf","FAPERN"),
+              "DOE PB indice": ("https://auniao.pb.gov.br/servicos/doe/2026",""),
+              "DOE PB PDF edital": ("https://auniao.pb.gov.br/servicos/doe/2026/junho/diario-oficial-12-06-2026-portal.pdf","FAPESQ"),
+              "SIGFAPESQ somente pagina publica": ("https://sigfapesq.ledes.net/",None),
+              "CONFAP noticia RN": ("https://news.confap.org.br/fapern-e-emparn-lancam-edital-para-selecionar-pesquisadores-no-rn/",None),
+              "CONFAP noticia PB": ("https://news.confap.org.br/governo-da-paraiba-lanca-tres-editais-para-bolsas-de-pos-graduacao-com-investimento-de-r-371-milhoes/",None),
+          }
+
+          def run(entry):
+              name, (url, marker) = entry
+              report = [f"### {name}"]
+              with tempfile.TemporaryDirectory() as tmp:
+                  path = Path(tmp) / "response"
+                  args=["curl","-sS","-L","--max-redirs","3","--proto","=https","--proto-redir","=https","--connect-timeout","8","--max-time","45","--max-filesize","35000000","--user-agent","editais-bot/1.0","-o",str(path),"-w","HTTP=%{http_code} final=%{url_effective} bytes=%{size_download} tipo=%{content_type}",url]
+                  result=subprocess.run(args,capture_output=True,text=True,timeout=50)
+                  report.append(f"curl exit={result.returncode} {result.stdout} {result.stderr.strip()}")
+                  if result.returncode or not path.exists():
+                      return "\n".join(report)
+                  with path.open("rb") as f:
+                      start=f.read(5)
+                  if marker:
+                      report.append(f"PDF magic={start==b'%PDF-'} sha256={hashlib.sha256(path.read_bytes()).hexdigest()}")
+                      if start==b"%PDF-" and shutil.which("pdftotext"):
+                          result=subprocess.run(["pdftotext","-layout",str(path),"-"],capture_output=True,text=True,timeout=20)
+                          report.append(f"Texto extraido exit={result.returncode}; mencoes institucionais={len(re.findall(marker,result.stdout,re.I))}; mencoes edital={len(re.findall('edital',result.stdout,re.I))}")
+                      else:
+                          report.append("Texto nao validado")
+                  else:
+                      raw=path.read_bytes()[:2_000_000].decode("utf-8","replace")
+                      report.append(f"Sinais textuais: edital={len(re.findall('edital',raw,re.I))}; FAPERN={len(re.findall('FAPERN',raw,re.I))}; FAPESQ={len(re.findall('FAPESQ',raw,re.I))}; formulario/login={'login' in raw.lower()}")
+              return "\n".join(report)
+
+          def safe_run(entry):
+              try:
+                  return run(entry)
+              except (OSError,subprocess.TimeoutExpired) as exc:
+                  return f"### {entry[0]}: {type(exc).__name__}: {exc}"
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              result=list(pool.map(safe_run,targets.items()))
+          print("\n\n".join(result),flush=True)
+          PY
