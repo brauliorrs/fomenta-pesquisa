@@ -1,0 +1,256 @@
+{
+  "capturado_em": "2026-12-28T17:52:54.191000+00:00",
+  "regiao": "gru1",
+  "escopo": "inventario_regional_somente_leitura",
+  "homologacao_editorial": false,
+  "fontes": [
+    {
+      "fonte": "FAPERN",
+      "robots_http": 200,
+      "pagina_http": 200,
+      "latencia_ms": 2463,
+      "status": "estrutura_observada",
+      "candidatos": [
+        {
+          "titulo": "Edital 06-2026 PROF. VISITANTE - INSTITUTO DE FÍSICA",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2006-2026%20PROF.%20VISITANTE%20-%20INSTITUTO%20DE%20F%C3%8DSICA/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 20-2026 - META 3 RN + GESTÃO E INOVAÇÃO",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2020-2026%20-%20META%203%20RN%20%2B%20GEST%C3%83O%20E%20INOVA%C3%87%C3%83O/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 19-2026 - META 1 RN + PÓS GRADUAÇÃO PROGRAMA RN MAIS CIENTÍFICO",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2019-2026%20-%20META%201%20RN%20%2B%20P%C3%93S%20GRADUA%C3%87%C3%83O%20PROGRAMA%20RN%20MAIS%20CIENT%C3%8DFICO/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 21-2026 - META 4 RN + COORDENAÇÃO",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2021-2026%20-%20%20META%204%20RN%20%2B%20COORDENA%C3%87%C3%83O/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 10-2026 PROREG",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2010-2026%20PROREG/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 16-2026 - CHAMADA PÚBLICA - Semiárido Mais Científico",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2016-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20Semi%C3%A1rido%20Mais%20Cient%C3%ADfico/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 17-2026 - EDITAL DE CONVOCAÇÃO DE PLANOS DE TRABALHO EM ATENDIMENTO À META DO EIXO 2 DOPROGRAMA SEMIÁRIDO MAIS CIENTÍFICO",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2017-2026%20-%20EDITAL%20%20DE%20%20CONVOCA%C3%87%C3%83O%20%20DE%20%20PLANOS%20%20DE%20%20TRABALHO%20%20EM%20%20ATENDIMENTO%20%20%C3%80%20%20META%20%20DO%20%20EIXO%20%202%20%20DOPROGRAMA%20SEMI%C3%81RIDO%20MAIS%20CIENT%C3%8DFICO/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 18-2026 - ASSÚ MAIS CIENTÍFICO",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2018-2026%20-%20ASS%C3%9A%20MAIS%20CIENT%C3%8DFICO/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 15-2026 - POLÍCIA CIVIL RN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2015-2026%20-%20POL%C3%8DCIA%20CIVIL%20RN/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 13-2026 - CHAMADA PÚBLICA - CAPES - Rede Nordeste",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2013-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20CAPES%20-%20Rede%20Nordeste/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 14-2026 - PROFUNDET - VAGAS REMANESCENTES E FORMAÇÃO DE CADASTRO RESERVA EDITAL 24-2024",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2014-2026%20-%20PROFUNDET%20-%20VAGAS%20REMANESCENTES%20E%20FORMA%C3%87%C3%83O%20DE%20CADASTRO%20RESERVA%20EDITAL%2024-2024/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 08-2026 RAIZES DA INOVAÇÃO",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2008-2026%20RAIZES%20DA%20INOVA%C3%87%C3%83O/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 03-2026 PROFUNDET",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2003-2026%20PROFUNDET/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 12-2026 FIERN - SEBRAE",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2012-2026%20FIERN%20-%20SEBRAE/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 11-2026 SEMIÁRIDO - Chamada Pública",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2011-2026%20SEMI%C3%81RIDO%20-%20Chamada%20P%C3%BAblica/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 01-2026 SEMIÁRIDO MAIS CIENTÍFICO",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2001-2026%20SEMI%C3%81RIDO%20MAIS%20CIENT%C3%8DFICO/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 09-2026 SEAP",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2009-2026%20SEAP/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 07-2026 PESQUISADORES EMPARN-FAPERN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2007-2026%20PESQUISADORES%20EMPARN-FAPERN/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 04-2026 PRO-INFRA RN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2004-2026%20PRO-INFRA%20RN/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 05-2026 CIÊNCIA EDUCAÇÃO BÁSICA - PROPIN",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2005-2026%20CI%C3%8ANCIA%20EDUCA%C3%87%C3%83O%20B%C3%81SICA%20-%20PROPIN/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "Edital 02-2026 RN MAIS CIENTÍFICO",
+          "link": "https://www.fapern.rn.gov.br/documentos/Editais/Editais%202026/Edital%2002-2026%20RN%20MAIS%20CIENT%C3%8DFICO/",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        }
+      ],
+      "sha256": "fc3b5ff9bf995f0c11c1b1d599c791e24b4d8321d0e3cefb8b17707a1842e0b5"
+    },
+    {
+      "fonte": "FAPESQ",
+      "robots_http": 200,
+      "pagina_http": 200,
+      "latencia_ms": 111,
+      "status": "estrutura_observada",
+      "candidatos": [
+        {
+          "titulo": "CHAMADA TRANSNACIONAL CONJUNTA FOREST 2026 – FOREST PATHWAYS - DIRETRIZES ESPECÍFICAS DA FAPESQ-PB",
+          "link": "https://fapesq.rpp.br/editais/2026/chamada-transnacional-conjunta-forest-2026-2013-forest-pathways-diretrizes-especificas-da-fapesq-pb",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "EDITAL Nº 72/2026 - SELEÇÃO DE EQUIPES PARA O CIRCUITO GAME DEV QUEST 3° EDIÇÃO - DESENVOLVIMENTO DE JOGOS DIGITAIS",
+          "link": "https://fapesq.rpp.br/editais/2026/edital-no-72-2026-selecao-de-equipes-para-o-circuito-game-dev-quest-3deg-edicao-desenvolvimento-de-jogos-digitais",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "EDITAL Nº 71/2026 - APOIO À ORGANIZAÇÃO E REALIZAÇÃO DE EVENTOS CIENTÍFICOS, TECNOLÓGICOS E DE INOVAÇÃO",
+          "link": "https://fapesq.rpp.br/editais/2026/edital-no-71-2026-apoio-a-organizacao-e-realizacao-de-eventos-cientificos-tecnologicos-e-de-inovacao",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "EDITAL Nº 33/2026 - SELEÇÃO DE EQUIPES PARA O PROGRAMA CELSO FURTADO DE INOVAÇÃO EDUCACIONAL E DESENVOLVIMENTO REGIONAL NO SISTEMA PRISIONAL",
+          "link": "https://fapesq.rpp.br/editais/2026/edital-no-33-2026-selecao-de-equipes-para-o-programa-celso-furtado-de-inovacao-educacional-e-desenvolvimento-regional-no-sistema-prisional",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/2026/edital-no-32-2026-2013-edital-de-fluxo-continuo-fapesq-e-unidades-embrapii",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/2026/chamada-erc-confap-2026-criterios-adotados-pela-fapesq",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/2026/edital-no-26-2026-secties-fapesq-pb-selecao-de-equipes-para-o-programa-celso-furtado-de-inovacao-educacional-e-desenvolvimento-regional",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/2026/chamada-2026-confap-brasillinois-criterios-adotados-pela-fapesq-pb",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/2026/edital-no-08-2026-quarta-chamada-desafios-tecnologicos-e-inovacao-2013-conectando-startups-2013-seguranca-alimentar-e-nutricional-san",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/2025/edital-no-66-2025-2013-apoio-a-organizacao-e-realizacao-de-eventos-cientificos-tecnologicos-e-de-inovacao",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/2025/chamada-confap-biodiversa-201c-biodivconnect-2025-2026201d-criterios-adotados-pela-fapesq-pb",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/2025/edital-no-50-2025-2013-selecao-de-equipes-para-participacao-no-programa-de-educacao-para-inovacao-e-empreendedorismo-na-rede-estadual-de-ensino-ouse-criar",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/editais-2025/marie-curie-staff-exchange-2025-horizon-europe-msca-2025_-chamada_internacional-fapesq-confap.pdf/view",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/2025/chamada-confap-cdti-2025-2026-criterios-especificos-adotados-pela-fapesq-pb-apoio-a-projetos-colaborativos-de-pesquisa-e-inovacao-tecnologica-entre-o-brasil-e-a-espanha",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/2025/edital-no-13-2025-2013-processo-seletivo-de-estudantes-para-o-projeto-limite-do-visivel",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/editais-2025/eu-lac-2025-confap-fapesq-docx-docx.pdf",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        },
+        {
+          "titulo": "",
+          "link": "https://fapesq.rpp.br/editais/editais-abertos/2024_water4all-chamada_internacional-fapesq-confap-cnpq.pdf/view",
+          "estado": "pendente_revalidacao",
+          "data_expiracao": null
+        }
+      ],
+      "sha256": "f5ba845e9931d254e7dce4cdc257b061fc2b6b812e73b77e44b2ab04233a3074"
+    }
+  ]
+}
