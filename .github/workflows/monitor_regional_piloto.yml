@@ -23,6 +23,11 @@ jobs:
           python-version: '3.11'
       - run: python -m pip install requests
       - run: python -m unittest discover -s tests -p 'test_regional_probe.py' -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --prefix regional-probe --ignore-scripts --no-audit --no-fund
+      - run: node --test regional-probe/tests/evidence.test.js
 
   regional_read_only:
     if: github.event_name == 'workflow_dispatch' && vars.REGIONAL_PROBE_ENABLED == 'true'
@@ -46,3 +51,19 @@ jobs:
           path: regional-observations.json
           if-no-files-found: warn
           retention-days: 14
+
+  editorial_read_only:
+    if: github.event_name == 'workflow_dispatch' && vars.REGIONAL_EDITORIAL_ENABLED == 'true'
+    needs: contract
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - name: Conferir fingerprints oficiais, sem catálogo/publicação
+        env:
+          REGIONAL_PROBE_BYPASS_SECRET: ${{ secrets.REGIONAL_PROBE_BYPASS_SECRET }}
+        run: python -m src.regional_editorial_check

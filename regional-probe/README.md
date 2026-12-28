@@ -61,3 +61,53 @@ https://fapesq.rpp.br/editais/editais-2026/11_06_26-edital-no-32-2026-2013-secti
 Todos os outros links ainda exigem triagem documental primária; treze
 candidatos FAPESQ não tinham título no link listado. Não inferir prazo ou
 título oficial pela URL, nem confundir resultado com inscrição aberta.
+
+## Revalidação de evidências oficiais (extensão em HOLD)
+
+A função `api/evidence.js` usa uma lista finita de chaves do manifesto,
+sem aceitar URLs externas. A primeira homologação cobre somente o FAPESQ
+33/2026, único registro aprovado de FAPERN/FAPESQ no livro editorial nesta
+revisão. A proteção Vercel e a região gru1 foram preservadas. A consulta
+sequencial verifica robots por origem, respeita crawl-delay (mínimo 1 s),
+não segue redirecionamentos, não repete requisições e interrompe a origem
+em falha de acesso/política/formato. Limites: 2 MiB por documento e 3 MiB
+de bytes por lote; limite excedido mantém HOLD. Não envia credenciais aos
+portais. Transmite bytes com SHA-256 de integridade, sem persistir seus
+corpos nem aprovar editais. O cliente rejeita resposta incompleta, antiga,
+de outra região, identidade divergente, tipo incorreto ou hash inválido.
+
+`src/services/regional_editorial.py` é um transporte opcional, não um
+validador paralelo. A aprovação continua exclusivamente em
+`editorial_release.fingerprint` + `apply_releases` + `opportunity_gate`.
+O SHA bruto dos PDFs já é o fingerprint oficial; para HTML, conserva-se
+a normalização BeautifulSoup e lista de links, exatamente como antes.
+A rota direta permanece padrão. Quando explicitamente habilitado, só
+falhas de conexão inicial/DNS comprovadas permitem consultar a chave
+regional correspondente. Não recorrer à região em HTTP 401/403/429,
+qualquer outro status, redirecionamento, erro de TLS/proxy, timeout de
+leitura ou conteúdo inesperado; uma falha não elegível interrompe
+a alternativa para aquela fonte no lote. Um documento modificado nunca
+aciona fallback por divergência de hash.
+
+A configuração `REGIONAL_EDITORIAL_ENABLED=true` e o secret
+`REGIONAL_PROBE_BYPASS_SECRET` são necessários para ativação nas etapas
+de coleta e publicação do Bot Editais. PR em rascunho: nenhuma variável
+ou credencial criada, nenhum merge nem ativação automática. Somente após
+três dias distintos de estabilidade, revisão do PR e autorização de acesso
+da automação. Para testar manualmente sem catálogo ou publicação, o job
+`editorial_read_only` realiza a comparação real de fingerprints com o
+registro aprovado; não cria artefatos de corpos. Proteja a credencial
+dedicada; não utilize tokens temporários de compartilhamento.
+
+Live 28/12/2026 15:13:45 BRT: três respostas HTTP 200 (listagem, página e
+PDF retificado FAPESQ 33/2026), robots HTTP 200, três fingerprints locais
+iguais aos aprovados. Simulação em memória com o registro existente:
+recheck de item ainda bloqueado = HOLD; coleta = aprovado; recheck
+posterior = aprovado; PDF alterado = HOLD. Nenhuma alteração de prazo,
+regra, catálogo ou publicação. Evidência sem corpos em
+`docs/auditorias/2026-12-28-regional-revalidacao.json`.
+Para ampliar a cobertura FAPERN/FAPESQ, cadastrar chaves exatas e revisadas
+no manifesto a partir do livro editorial aprovado, testar e reimplantar
+preview protegido; não introduzir proxy genérico nem aumentar o escopo
+sem revisão. A automação de saúde anterior permanece no preview original
+para manter a comparabilidade dos ciclos.

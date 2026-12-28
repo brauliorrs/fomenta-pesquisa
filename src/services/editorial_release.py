@@ -101,7 +101,7 @@ def fetch_official(source, url):
     return None
 
 
-def apply_releases(catalog, rules, now: datetime, *, fetch=fetch_official, recheck_only=False):
+def apply_releases(catalog, rules, now: datetime, *, fetch=None, recheck_only=False):
     """Return per-ID outcomes; never bypass the independent opportunity gate."""
     now = now.replace(tzinfo=ZONE) if now.tzinfo is None else now.astimezone(ZONE)
     jobs = set()
@@ -111,8 +111,12 @@ def apply_releases(catalog, rules, now: datetime, *, fetch=fetch_official, reche
             for evidence in rule.get('evidencias', []):
                 jobs.add((rule['fonte'], evidence['url']))
     jobs = sorted(jobs)
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        results = dict(zip(jobs, pool.map(lambda job: fetch(*job), jobs)))
+    if fetch is None:
+        from src.services.regional_editorial import collect_evidence
+        results = collect_evidence(jobs, fetch_official)
+    else:
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            results = dict(zip(jobs, pool.map(lambda job: fetch(*job), jobs)))
     outcomes = {}
     for item in catalog:
         key = item.get('id')

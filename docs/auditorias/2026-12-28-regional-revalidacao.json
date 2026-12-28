@@ -1,0 +1,61 @@
+{
+  "capturado_em": "2026-12-28T18:13:45.393Z",
+  "regiao": "gru1",
+  "deploy": "dpl_QebUBvzBB4p4iCeAnY15qXZFCp1R",
+  "escopo": "somente_leitura_revalidacao_documental",
+  "edital_id": "fundacao_de_apoio_a_pesquisa_do_estado_d_d0266329",
+  "prazo_registrado": "2027-01-11T17:00:00-03:00",
+  "evidencias": [
+    {
+      "key": "fapesq33_listing",
+      "source": "FAPESQ",
+      "url": "https://fapesq.rpp.br/noticias/editais-com-prazo-de-submissao-de-propostas-aberto",
+      "kind": "html",
+      "http": 200,
+      "robots_http": 200,
+      "bytes": 79042,
+      "sha256": "f5ba845e9931d254e7dce4cdc257b061fc2b6b812e73b77e44b2ab04233a3074",
+      "content_type": "text/html;charset=utf-8",
+      "fingerprint_calculado": "553f3e3a96a61f85f89afb8fee907ca969ccdeed82919434f2c4cf09a160ee85",
+      "fingerprint_aprovado": "553f3e3a96a61f85f89afb8fee907ca969ccdeed82919434f2c4cf09a160ee85",
+      "coincide": true
+    },
+    {
+      "key": "fapesq33_page",
+      "source": "FAPESQ",
+      "url": "https://fapesq.rpp.br/editais/2026/edital-no-33-2026-selecao-de-equipes-para-o-programa-celso-furtado-de-inovacao-educacional-e-desenvolvimento-regional-no-sistema-prisional",
+      "kind": "html",
+      "http": 200,
+      "robots_http": 200,
+      "bytes": 77570,
+      "sha256": "ac14faaa163b2d7df18faa6d075c2bc71c5f09214ae69a0d11faeb68df208891",
+      "content_type": "text/html;charset=utf-8",
+      "fingerprint_calculado": "84f57b3e257991ad8650b5590a094a905c39bbf417f6a63b24e40dd0fcd19d42",
+      "fingerprint_aprovado": "84f57b3e257991ad8650b5590a094a905c39bbf417f6a63b24e40dd0fcd19d42",
+      "coincide": true
+    },
+    {
+      "key": "fapesq33_pdf",
+      "source": "FAPESQ",
+      "url": "https://fapesq.rpp.br/editais/editais-2026/08_10_26-edital-no-33-2026-processo-de-selecao-de-equipes-para-o-programa-celso-furtado-no-sistema-prisional-retificado-em-08-10-2026.pdf",
+      "kind": "pdf",
+      "http": 200,
+      "robots_http": 200,
+      "bytes": 356697,
+      "sha256": "684ae751ab8507fb274573c032f891684b81aad23062ac5de09acdc0e0685042",
+      "content_type": "application/pdf",
+      "fingerprint_calculado": "684ae751ab8507fb274573c032f891684b81aad23062ac5de09acdc0e0685042",
+      "fingerprint_aprovado": "684ae751ab8507fb274573c032f891684b81aad23062ac5de09acdc0e0685042",
+      "coincide": true
+    }
+  ],
+  "simulacao_registro_existente": {
+    "recheck_sem_coleta": "hold",
+    "coleta": "aprovado",
+    "recheck_apos_coleta": "aprovado",
+    "pdf_alterado": "hold"
+  },
+  "alteracao_catalogo": false,
+  "publicacao": false,
+  "homologacao_producao": false
+}
