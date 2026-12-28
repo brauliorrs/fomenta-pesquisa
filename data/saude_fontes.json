@@ -1,11 +1,11 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-27T16:26:35.216381-03:00",
+  "gerado_em": "2026-12-28T07:51:49.408346-03:00",
   "escopo": "coleta_completa",
   "fontes": {
     "ANP": {
       "url": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/pesquisa-desenvolvimento-inovacao",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 1,
       "coletados": 1,
       "sem_prazo": 1,
@@ -14,12 +14,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
-      "ciclos_degradados_consecutivos": 10
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 11
     },
     "CNPQ": {
       "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 12,
       "coletados": 12,
       "sem_prazo": 0,
@@ -27,13 +27,13 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "operacional",
-      "ultima_coleta_confirmada": "2026-12-27T16:26:35.216381-03:00",
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
+      "ultima_coleta_confirmada": "2026-12-28T07:51:49.408346-03:00",
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
       "ciclos_degradados_consecutivos": 0
     },
     "CAPES": {
       "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 37,
       "coletados": 13,
       "sem_prazo": 6,
@@ -260,12 +260,12 @@
       "encerrados_documentados": 7,
       "agendados_documentados": 1,
       "ultima_coleta_confirmada": "2026-12-18T16:28:59.749962-03:00",
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
-      "ciclos_degradados_consecutivos": 8
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 9
     },
     "CONFAP": {
       "url": "https://news.confap.org.br/tag/editais/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 8,
       "coletados": 6,
       "sem_prazo": 5,
@@ -274,12 +274,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
-      "ciclos_degradados_consecutivos": 10
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 11
     },
     "IPEA": {
       "url": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 10,
       "coletados": 4,
       "sem_prazo": 3,
@@ -290,12 +290,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
-      "ciclos_degradados_consecutivos": 10
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 11
     },
     "FIOCRUZ": {
       "url": "https://fomentoapesquisa.fiocruz.br/editais",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 7,
       "coletados": 0,
       "sem_prazo": 0,
@@ -303,13 +303,13 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "operacional",
-      "ultima_coleta_confirmada": "2026-12-27T16:26:35.216381-03:00",
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
+      "ultima_coleta_confirmada": "2026-12-28T07:51:49.408346-03:00",
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
       "ciclos_degradados_consecutivos": 0
     },
     "EMBRAPA": {
       "url": "https://www.embrapa.br/chamadas-de-projetos",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -317,14 +317,14 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "falha_acesso",
-      "erro": "404 Client Error: 404 for url: https://www.embrapa.br/chamadas-de-projetos",
+      "erro": "HTTPSConnectionPool(host='www.embrapa.br', port=443): Max retries exceeded with url: /chamadas-de-projetos (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.embrapa.br', port=443) at 0x7f2b08a51610>, 'Connection to www.embrapa.br timed out. (connect timeout=30)'))",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "EMBRAPII": {
       "url": "https://embrapii.org.br/chamadas-publicas/chamada-publica-para-capacitacao-em-maturidade-para-grupos-de-pesquisa-em-icts-da-regiao-norte-n01-2026/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 13,
       "coletados": 5,
       "sem_prazo": 1,
@@ -333,12 +333,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
-      "ciclos_degradados_consecutivos": 10
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 11
     },
     "FUNDECI": {
       "url": "https://www.bnb.gov.br/fundeci/editais",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -348,11 +348,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "BASA": {
       "url": "https://www.bancoamazonia.com.br/edital-de-pesquisa-cientifica",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -362,26 +362,29 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "BNDES": {
       "url": "https://www.bndes.gov.br/wps/portal/site/home/conhecimento/pesquisaedados/estudos/bndes-fep",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
-      "encontrados": 0,
-      "coletados": 0,
-      "sem_prazo": 0,
-      "erros_detalhe": [],
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
+      "encontrados": 8,
+      "coletados": 8,
+      "sem_prazo": 8,
+      "erros_detalhe": [
+        "https://www.bndes.gov.br?1dmy&urile=wcm%3apath%3a%2Fbndes_institucional%2Fhome%2Fconhecimento%2Fpesquisa%2Be%2Bdados%2Festudos%2Fbndes-fep%2Ffepsegfinanceira: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Read timed out. (read timeout=30)",
+        "https://www.bndes.gov.br?1dmy&urile=wcm%3apath%3a%2Fbndes_institucional%2Fhome%2Fconhecimento%2Fpesquisa%2Be%2Bdados%2Festudos%2Fbndes-fep%2Ffep-fomento-01-2026-certificacao-credito-de-carbono: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Read timed out. (read timeout=30)",
+        "https://www.bndes.gov.br?1dmy&urile=wcm%3apath%3a%2Fbndes_institucional%2Fhome%2Fconhecimento%2Fpesquisa%2Be%2Bdados%2Festudos%2Fbndes-fep%2Ffep-fomento-01-2025-fep-naval: HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Read timed out. (read timeout=30)"
+      ],
       "diagnosticos": [],
       "recuperados_documentalmente": [],
-      "status": "falha_acesso",
-      "erro": "HTTPSConnectionPool(host='www.bndes.gov.br', port=443): Max retries exceeded with url: /wps/portal/site/home/conhecimento/pesquisaedados/estudos/bndes-fep (Caused by NewConnectionError(\"HTTPSConnection(host='www.bndes.gov.br', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-19T15:59:50.685913-03:00",
-      "ciclos_degradados_consecutivos": 10
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 11
     },
     "FINEP": {
       "url": "https://www.finep.gov.br/oportunidades",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -391,11 +394,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "DECIT": {
       "url": "https://www.gov.br/saude/acl_users/credentials_cookie_auth/require_login?came_from=https%3A//www.gov.br/saude/pt-br/assuntos/noticias-ms",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -405,11 +408,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPESP": {
       "url": "https://fapesp.br/chamadas/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 10,
       "coletados": 10,
       "sem_prazo": 0,
@@ -417,13 +420,13 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "operacional",
-      "ultima_coleta_confirmada": "2026-12-27T16:26:35.216381-03:00",
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
+      "ultima_coleta_confirmada": "2026-12-28T07:51:49.408346-03:00",
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
       "ciclos_degradados_consecutivos": 0
     },
     "FAPERJ": {
       "url": "https://www.faperj.br/?id=28.5.7",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 34,
       "coletados": 2,
       "sem_prazo": 0,
@@ -431,13 +434,13 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "operacional",
-      "ultima_coleta_confirmada": "2026-12-27T16:26:35.216381-03:00",
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
+      "ultima_coleta_confirmada": "2026-12-28T07:51:49.408346-03:00",
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
       "ciclos_degradados_consecutivos": 0
     },
     "FACEPE": {
       "url": "https://www2.facepe.br/editais/todos/?c=aberto",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 63,
       "coletados": 34,
       "sem_prazo": 34,
@@ -712,12 +715,12 @@
       ],
       "encerrados_documentados": 29,
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
-      "ciclos_degradados_consecutivos": 10
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPAC": {
       "url": "https://fapac.ac.gov.br/98-2/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 28,
       "coletados": 15,
       "sem_prazo": 15,
@@ -726,12 +729,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
-      "ciclos_degradados_consecutivos": 10
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPEAL": {
       "url": "https://www.fapeal.br/pesquisador/editais/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 3,
       "coletados": 3,
       "sem_prazo": 3,
@@ -740,12 +743,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
-      "ciclos_degradados_consecutivos": 10
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPEPI": {
       "url": "https://www.fapepi.pi.gov.br/editais-abertos/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -755,11 +758,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPES": {
       "url": "https://fapes.es.gov.br/Editais/Resultados",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -769,11 +772,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPEG": {
       "url": "https://goias.gov.br/fapeg/editais/inscricoes-abertas/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -783,11 +786,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPEMA": {
       "url": "https://www.fapema.br/category/editais-em-aberto/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -797,11 +800,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPEMAT": {
       "url": "https://www.fapemat.mt.gov.br/pt/aberto_old",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -811,11 +814,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FUNDECT": {
       "url": "https://www.fundect.ms.gov.br/category/chamadas-abertas/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -825,11 +828,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPESPA": {
       "url": "https://www.fapespa.pa.gov.br/category/editais/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 21,
       "coletados": 21,
       "sem_prazo": 21,
@@ -838,12 +841,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
-      "ciclos_degradados_consecutivos": 10
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPESQ": {
       "url": "https://fapesq.rpp.br/noticias/editais-com-prazo-de-submissao-de-propostas-aberto",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -851,14 +854,14 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "falha_acesso",
-      "erro": "HTTPSConnectionPool(host='fapesq.rpp.br', port=443): Max retries exceeded with url: /noticias/editais-com-prazo-de-submissao-de-propostas-aberto (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapesq.rpp.br', port=443) at 0x7fade9114e50>, 'Connection to fapesq.rpp.br timed out. (connect timeout=30)'))",
+      "erro": "HTTPSConnectionPool(host='fapesq.rpp.br', port=443): Max retries exceeded with url: /noticias/editais-com-prazo-de-submissao-de-propostas-aberto (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapesq.rpp.br', port=443) at 0x7f2b08c37850>, 'Connection to fapesq.rpp.br timed out. (connect timeout=30)'))",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPESB": {
       "url": "https://www.fapesb.ba.gov.br/category/edital/aberto/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -869,11 +872,11 @@
       "erro": "404 Client Error: Not Found for url: https://www.ba.gov.br/fapesb/category/edital/aberto/",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FUNCAP": {
       "url": "https://www.ce.gov.br/funcap/editais/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -883,11 +886,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPEAM": {
       "url": "https://www.fapeam.am.gov.br/editais/?aba=editais-abertos",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -897,11 +900,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPEAP": {
       "url": "https://fapeap.portal.ap.gov.br/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -912,11 +915,11 @@
       "erro": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPDF": {
       "url": "https://www.fap.df.gov.br/editais-fapdf-20261",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -927,11 +930,11 @@
       "erro": "HTTPSConnectionPool(host='www.fap.df.gov.br', port=443): Read timed out. (read timeout=30)",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPEMIG": {
       "url": "https://fapemig.br/oportunidades/chamadas-e-editais/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -942,11 +945,11 @@
       "erro": "404 Client Error: Not Found for url: https://api.site.fapemig.br/wp-json/fapemig-chamadas-novo/v1/chamadas/export?format=json",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPPR": {
       "url": "https://www.fappr.pr.gov.br/Programas-Abertos",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 3,
       "coletados": 3,
       "sem_prazo": 3,
@@ -955,12 +958,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
-      "ciclos_degradados_consecutivos": 10
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPERGS": {
       "url": "https://fapergs.rs.gov.br/abertos",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -970,11 +973,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPERN": {
       "url": "https://www.fapern.rn.gov.br/documentos/Editais/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -982,7 +985,7 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "falha_acesso",
-      "erro": "FAPERN: falha diretório 2026: HTTPSConnectionPool(host='www.fapern.rn.gov.br', port=443): Max retries exceeded with url: /documentos/Editais/Editais%202026/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.fapern.rn.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); FAPERN: falha diretório 2025: HTTPSConnectionPool(host='www.fapern.rn.gov.br', port=443): Max retries exceeded with url: /documentos/Editais/Editais%202025/ (Caused by NewConnecti",
+      "erro": "FAPERN: falha diretório 2026: HTTPSConnectionPool(host='www.fapern.rn.gov.br', port=443): Max retries exceeded with url: /documentos/Editais/Editais%202026/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.fapern.rn.gov.br', port=443): Failed to resolve 'www.fapern.rn.gov.br' ([Errno -3] Temporary failure in name resolution)\")); FAPERN: falha diretório 2025: HTTPSConnectionPool(host='www.fapern.rn.gov.br', port=443): Max retries exceeded with url: /documentos/Editais/Editais%202025/ (Ca",
       "classificacoes_estaduais": [
         {
           "fonte": "FAPERN",
@@ -1160,11 +1163,11 @@
       ],
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPERO": {
       "url": "https://rondonia.ro.gov.br/fapero/publicacoes/2026-2/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -1174,11 +1177,11 @@
       "status": "zero_nao_confirmado",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPITEC": {
       "url": "https://fapitec.se.gov.br/editais-abertos/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -1186,14 +1189,14 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "falha_acesso",
-      "erro": "HTTPSConnectionPool(host='fapitec.se.gov.br', port=443): Max retries exceeded with url: /editais-abertos/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapitec.se.gov.br', port=443) at 0x7fade98b1310>, 'Connection to fapitec.se.gov.br timed out. (connect timeout=30)'))",
+      "erro": "HTTPSConnectionPool(host='fapitec.se.gov.br', port=443): Max retries exceeded with url: /editais-abertos/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapitec.se.gov.br', port=443) at 0x7f2b09eab510>, 'Connection to fapitec.se.gov.br timed out. (connect timeout=30)'))",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPT": {
       "url": "https://www.to.gov.br/fapt/01-editais-abertos/5sy36y0lf49g",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 0,
       "coletados": 0,
       "sem_prazo": 0,
@@ -1201,14 +1204,14 @@
       "diagnosticos": [],
       "recuperados_documentalmente": [],
       "status": "falha_acesso",
-      "erro": "HTTPSConnectionPool(host='www.to.gov.br', port=443): Max retries exceeded with url: /fapt/01-editais-abertos/5sy36y0lf49g (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.to.gov.br', port=443) at 0x7fade90c2790>, 'Connection to www.to.gov.br timed out. (connect timeout=30)'))",
+      "erro": "HTTPSConnectionPool(host='www.to.gov.br', port=443): Max retries exceeded with url: /fapt/01-editais-abertos/5sy36y0lf49g (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.to.gov.br', port=443) at 0x7f2b09c159d0>, 'Connection to www.to.gov.br timed out. (connect timeout=30)'))",
       "ultima_coleta_confirmada": null,
       "ultima_coleta_com_itens": null,
-      "ciclos_degradados_consecutivos": 10
+      "ciclos_degradados_consecutivos": 11
     },
     "FAPESC": {
       "url": "https://fapesc.sc.gov.br/chamadas-abertas/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 3,
       "coletados": 3,
       "sem_prazo": 2,
@@ -1217,12 +1220,12 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
-      "ciclos_degradados_consecutivos": 10
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 11
     },
     "SERRAPILHEIRA": {
       "url": "https://serrapilheira.org/todas-as-chamadas/",
-      "consultada_em": "2026-12-27T16:26:35.216381-03:00",
+      "consultada_em": "2026-12-28T07:51:49.408346-03:00",
       "encontrados": 19,
       "coletados": 14,
       "sem_prazo": 14,
@@ -1231,8 +1234,8 @@
       "recuperados_documentalmente": [],
       "status": "cobertura_parcial",
       "ultima_coleta_confirmada": null,
-      "ultima_coleta_com_itens": "2026-12-27T16:26:35.216381-03:00",
-      "ciclos_degradados_consecutivos": 10
+      "ultima_coleta_com_itens": "2026-12-28T07:51:49.408346-03:00",
+      "ciclos_degradados_consecutivos": 11
     }
   }
 }
