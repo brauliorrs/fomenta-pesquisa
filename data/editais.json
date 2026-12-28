@@ -582,13 +582,12 @@
     "card_handle": "@editais.pesquisa",
     "card_footer_note": "Link do edital e detalhes abaixo.",
     "pronto_para_postagem": false,
-    "motivo_bloqueio_postagem": "Prazo recuperado: revisao editorial de fase e publico pendente.",
+    "motivo_bloqueio_postagem": "Identidade ou documento oficial alterado; nova revisão editorial necessária.",
     "revisao_humana_obrigatoria": true,
     "bloqueio_editorial_definitivo": false,
     "score_editorial": 0,
     "pendencias_editoriais": [
-      "Prazo recuperado: revisao editorial de fase e publico pendente.",
-      "Prazo recuperado: revisao editorial de fase e publico pendente."
+      "Identidade ou documento oficial alterado; nova revisão editorial necessária."
     ],
     "bloqueio_recuperacao_prazo": true,
     "prazo_fase_recuperada": "Candidatura à cátedra",
@@ -13107,13 +13106,12 @@
     "card_handle": "@editais.pesquisa",
     "card_footer_note": "Link do edital e detalhes abaixo.",
     "pronto_para_postagem": false,
-    "motivo_bloqueio_postagem": "Prazo recuperado: revisao editorial de fase e publico pendente.",
+    "motivo_bloqueio_postagem": "Identidade ou documento oficial alterado; nova revisão editorial necessária.",
     "revisao_humana_obrigatoria": true,
     "bloqueio_editorial_definitivo": false,
     "score_editorial": 0,
     "pendencias_editoriais": [
-      "Prazo recuperado: revisao editorial de fase e publico pendente.",
-      "Prazo recuperado: revisao editorial de fase e publico pendente."
+      "Identidade ou documento oficial alterado; nova revisão editorial necessária."
     ],
     "bloqueio_recuperacao_prazo": true,
     "prazo_fase_recuperada": "Inscrição de equipes de pesquisa",
