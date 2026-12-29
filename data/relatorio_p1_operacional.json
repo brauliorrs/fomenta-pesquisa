@@ -1,27 +1,30 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-28T19:41:57.879882-03:00",
+  "gerado_em": "2026-12-29T17:09:00.002095-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
-  "catalogo_total": 293,
-  "sem_prazo": 245,
-  "elegiveis_para_visita": 220,
-  "visitados_elegiveis": 219,
+  "catalogo_total": 294,
+  "sem_prazo": 246,
+  "elegiveis_para_visita": 222,
+  "visitados_elegiveis": 221,
   "pendentes_de_visita_elegiveis": 1,
   "ids_pendentes_visita": [
     "fundacao_de_amparo_a_ciencia_e_tecnologi_d96f3a3d"
   ],
   "excluidos_da_visita_por_filtro_editorial": {
-    "bloqueio_editorial_a_conferir": 17,
+    "bloqueio_editorial_a_conferir": 16,
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
   "novos_links_visitados_nesta_execucao": 0,
   "ids_primeira_visita": [],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
-  "ids_acesso_recuperado": [],
-  "erros_de_acesso_ou_formato_atuais": 74,
-  "fontes_sem_prazo_extraivel_atuais": 70,
+  "falhas_de_acesso_recuperadas_nesta_execucao": 2,
+  "ids_acesso_recuperado": [
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_daf0515c",
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_f435d922"
+  ],
+  "erros_de_acesso_ou_formato_atuais": 72,
+  "fontes_sem_prazo_extraivel_atuais": 73,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -37,13 +40,13 @@
       "visitados": 2
     },
     "CAPES": {
-      "elegiveis_para_visita": 12,
-      "excluidos_da_auditoria": 3,
+      "elegiveis_para_visita": 13,
+      "excluidos_da_auditoria": 2,
       "outra_classificacao": 1,
       "prazo_encerrado": 3,
       "sem_prazo": 15,
-      "sem_prazo_extraivel": 8,
-      "visitados": 12
+      "sem_prazo_extraivel": 9,
+      "visitados": 13
     },
     "CONFAP": {
       "elegiveis_para_visita": 23,
@@ -56,15 +59,16 @@
       "visitados": 23
     },
     "FACEPE": {
+      "acesso_recuperado_na_execucao": 2,
       "ainda_nao_visitados": 1,
-      "elegiveis_para_visita": 41,
+      "elegiveis_para_visita": 42,
       "excluidos_da_auditoria": 6,
-      "falha_de_acesso_ou_formato": 14,
+      "falha_de_acesso_ou_formato": 12,
       "outra_classificacao": 1,
-      "prazo_encerrado": 16,
-      "sem_prazo": 47,
-      "sem_prazo_extraivel": 9,
-      "visitados": 40
+      "prazo_encerrado": 17,
+      "sem_prazo": 48,
+      "sem_prazo_extraivel": 11,
+      "visitados": 41
     },
     "FAPAC": {
       "elegiveis_para_visita": 28,
@@ -170,5 +174,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "bfd949e0a6179afb4b1293f7695733b98be4f3e2043aa3f1c3123fb70262d9f9"
+  "catalogo_sha256": "d0575b1548d7b99f1a56148ebbce6b1ace1dc6d7aea550789db3ae5dfcd92d33"
 }
