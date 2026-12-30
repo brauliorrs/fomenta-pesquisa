@@ -1,12 +1,12 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-29T17:09:00.002095-03:00",
+  "gerado_em": "2026-12-30T16:42:58.927786-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
-  "catalogo_total": 294,
-  "sem_prazo": 246,
-  "elegiveis_para_visita": 222,
-  "visitados_elegiveis": 221,
+  "catalogo_total": 295,
+  "sem_prazo": 247,
+  "elegiveis_para_visita": 223,
+  "visitados_elegiveis": 222,
   "pendentes_de_visita_elegiveis": 1,
   "ids_pendentes_visita": [
     "fundacao_de_amparo_a_ciencia_e_tecnologi_d96f3a3d"
@@ -16,15 +16,14 @@
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
-  "novos_links_visitados_nesta_execucao": 0,
-  "ids_primeira_visita": [],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 2,
-  "ids_acesso_recuperado": [
-    "fundacao_de_amparo_a_ciencia_e_tecnologi_daf0515c",
-    "fundacao_de_amparo_a_ciencia_e_tecnologi_f435d922"
+  "novos_links_visitados_nesta_execucao": 1,
+  "ids_primeira_visita": [
+    "coordenacao_de_aperfeicoamento_de_pessoa_493dad70"
   ],
-  "erros_de_acesso_ou_formato_atuais": 72,
-  "fontes_sem_prazo_extraivel_atuais": 73,
+  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
+  "ids_acesso_recuperado": [],
+  "erros_de_acesso_ou_formato_atuais": 74,
+  "fontes_sem_prazo_extraivel_atuais": 72,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -40,13 +39,14 @@
       "visitados": 2
     },
     "CAPES": {
-      "elegiveis_para_visita": 13,
+      "elegiveis_para_visita": 14,
       "excluidos_da_auditoria": 2,
       "outra_classificacao": 1,
-      "prazo_encerrado": 3,
-      "sem_prazo": 15,
+      "prazo_encerrado": 4,
+      "primeira_visita_nesta_execucao": 1,
+      "sem_prazo": 16,
       "sem_prazo_extraivel": 9,
-      "visitados": 13
+      "visitados": 14
     },
     "CONFAP": {
       "elegiveis_para_visita": 23,
@@ -59,7 +59,6 @@
       "visitados": 23
     },
     "FACEPE": {
-      "acesso_recuperado_na_execucao": 2,
       "ainda_nao_visitados": 1,
       "elegiveis_para_visita": 42,
       "excluidos_da_auditoria": 6,
@@ -131,9 +130,9 @@
     },
     "FAPESQ": {
       "elegiveis_para_visita": 15,
-      "falha_de_acesso_ou_formato": 8,
+      "falha_de_acesso_ou_formato": 9,
       "sem_prazo": 15,
-      "sem_prazo_extraivel": 7,
+      "sem_prazo_extraivel": 6,
       "visitados": 15
     },
     "FAPITEC": {
@@ -158,8 +157,8 @@
     },
     "IPEA": {
       "elegiveis_para_visita": 24,
-      "falha_de_acesso_ou_formato": 2,
-      "prazo_encerrado": 19,
+      "falha_de_acesso_ou_formato": 3,
+      "prazo_encerrado": 18,
       "sem_prazo": 24,
       "sem_prazo_extraivel": 3,
       "visitados": 24
@@ -174,5 +173,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "d0575b1548d7b99f1a56148ebbce6b1ace1dc6d7aea550789db3ae5dfcd92d33"
+  "catalogo_sha256": "9e805fdf01d87463f5daa711e11261fb5a954abd9ca08343f0aeaa9e5f7c1a98"
 }
