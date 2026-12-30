@@ -1,31 +1,65 @@
 {
-  "generated_at": "2026-12-30T07:50:45.113821-03:00",
+  "generated_at": "2026-12-30T20:01:29.471619-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
-  "total_elegiveis_automaticamente": 0,
+  "total_elegiveis_automaticamente": 1,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-30T07:51:14.469817-03:00",
+    "gerado_em": "2026-12-30T20:33:40.987224-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
     "publicacoes_feed_hoje": 0,
     "carrossel_ja_publicado_hoje": false,
     "capacidade_restante_hoje": 10,
-    "total_ineditos": 0,
-    "previstos_no_horizonte": 0,
+    "total_ineditos": 1,
+    "previstos_no_horizonte": 1,
     "em_risco_antes_do_vencimento": 0,
     "itens_em_risco": [],
     "fora_do_horizonte": 0,
     "ids_fora_do_horizonte": [],
-    "previsoes": [],
+    "previsoes": [
+      {
+        "id": "fundacao_carlos_chagas_filho_de_amparo_a_dee3d643",
+        "data_prevista": "2026-12-30",
+        "prazo": "2027-02-04",
+        "horario_publicacao_confirmado": false
+      }
+    ],
     "alerta_gargalo": false,
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
   },
-  "total_registros_catalogo_distintos": 295,
-  "total_bloqueados_ou_sem_prazo": 248,
-  "total_encerrados_monitorados": 9,
+  "total_registros_catalogo_distintos": 299,
+  "total_bloqueados_ou_sem_prazo": 251,
+  "total_encerrados_monitorados": 10,
   "tipo_fila": "fila_1_ineditos",
-  "total_prontos": 0,
-  "total_ineditos": 0,
+  "total_prontos": 1,
+  "total_ineditos": 1,
   "total_ja_publicados": 47,
-  "itens": []
+  "itens": [
+    {
+      "posicao_fila": 1,
+      "id": "fundacao_carlos_chagas_filho_de_amparo_a_dee3d643",
+      "titulo": "Edital FAPERJ Nº 43/2026 – Programa Luiz Pinguelli Rosa de Apoio à Mobilidade e Instalação de Pesquisadores Originários de Regiões em Conflitos em ICTs do Estado do Rio de Janeiro – 4ª Edição 2027/2028",
+      "fonte": "FAPERJ",
+      "orgao": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro",
+      "prazo": "2027-02-04",
+      "status": "novo",
+      "score_editorial": 90,
+      "ultima_postagem": null,
+      "quantidade_postagens": 0,
+      "instagram_feed_publicado": false,
+      "validacao_inscricoes": "triagem_automatica_sem_homologacao_do_prazo_oficial",
+      "repostagem_bloqueada": false,
+      "urgencia_dias": 36,
+      "risco_vencimento": "prazo_futuro_sem_horario",
+      "prazo_com_horario": false,
+      "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_43_2026_–_Programa_Luiz_Pinguelli_Rosa_de_Apoio_à_Mobilidade_e_Instalação_de_Pesquisadores_Originários_de_Regiões_em_Conflito_ou_Refugiados_-_4ª_edição_-_2027-2028.pdf",
+      "caption": "Oportunidade no radar: Edital FAPERJ Nº 43/2026 – Programa Luiz Pinguelli Rosa de Apoio à Mobilidade e Instalação de Pesquisadores Originários de Regiões em Conflitos em ICTs do Estado do Rio de Janeiro – 4ª Edição 2027/2028\n\nLançamento em 30/12/2026 e submissão aberta até 04/02/2027.\n\nInstituição: Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro\nPúblico-alvo: Pesquisadores, grupos de pesquisa e instituições do Rio de Janeiro\nTipo: Pesquisa\nAbertura das inscrições: 30/12/2026\nPrazo final: 04/02/2027\n\nLink oficial do edital:\nhttps://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_43_2026_–_Programa_Luiz_Pinguelli_Rosa_de_Apoio_à_Mobilidade_e_Instalação_de_Pesquisadores_Originários_de_Regiões_em_Conflito_ou_Refugiados_-_4ª_edição_-_2027-2028.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Faperj #Projetosdepesquisa #Chamadapublica #Pesquisadores #Instituicoesdepesquisa",
+      "card_header": "EDITAL FAPERJ",
+      "card_title": "FAPERJ Nº 43/2026 – Programa Luiz Pinguelli Rosa de Apoio à Mobilidade e Instalação de",
+      "card_deadline": "PRAZO: 04/02",
+      "card_summary": "Lançamento em 30/12/2026 e submissão aberta até 04/02/2027.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    }
+  ]
 }
