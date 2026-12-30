@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": [
+    "gru1"
+  ],
+  "functions": {
+    "api/probe.js": {
+      "maxDuration": 35
+    },
+    "api/evidence.js": {
+      "maxDuration": 60
+    }
+  }
+}

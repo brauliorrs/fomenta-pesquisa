@@ -17,20 +17,23 @@ concurrency:
 
 jobs:
   run-bot:
+    # Nunca executar o bot com escrita/publicação a partir de uma branch de teste.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      id-token: write # OIDC exclusivo para o transporte regional quando habilitado
     env:
       HAS_REPOSITORY_SECRETS_PAT: ${{ secrets.REPOSITORY_SECRETS_PAT }}
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           fetch-depth: 0
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.11"
 
@@ -72,6 +75,7 @@ jobs:
       - name: Validate documented editorial releases
         run: |
           python -m unittest discover -s tests -p 'test_editorial_release.py'
+          python -m unittest discover -s tests -p 'test_regional_editorial.py'
           python -m unittest discover -s tests -p 'test_state_review.py'
 
       - name: Validate published editorial holds
@@ -79,6 +83,9 @@ jobs:
 
       - name: Run bot
         env:
+          REGIONAL_EDITORIAL_ENABLED: ${{ vars.REGIONAL_EDITORIAL_ENABLED || 'false' }}
+          REGIONAL_AUTH_MODE: oidc
+          REGIONAL_OIDC_AUDIENCE: fomenta-regional-production
           INSTAGRAM_PUBLISH_MODE: ${{ vars.INSTAGRAM_PUBLISH_MODE || 'mock' }}
           INSTAGRAM_DEFER_PUBLISH: "true"
           INSTAGRAM_ACCESS_TOKEN: ${{ steps.instagram_token.outputs.access_token || secrets.INSTAGRAM_ACCESS_TOKEN }}
@@ -130,6 +137,9 @@ jobs:
 
       - name: Publish ready items
         env:
+          REGIONAL_EDITORIAL_ENABLED: ${{ vars.REGIONAL_EDITORIAL_ENABLED || 'false' }}
+          REGIONAL_AUTH_MODE: oidc
+          REGIONAL_OIDC_AUDIENCE: fomenta-regional-production
           INSTAGRAM_PUBLISH_MODE: ${{ vars.INSTAGRAM_PUBLISH_MODE || 'mock' }}
           INSTAGRAM_ACCESS_TOKEN: ${{ steps.instagram_token.outputs.access_token || secrets.INSTAGRAM_ACCESS_TOKEN }}
           INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}

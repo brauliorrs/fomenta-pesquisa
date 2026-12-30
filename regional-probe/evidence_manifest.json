@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "evidence": {
+    "fapesq33_listing": {
+      "source": "FAPESQ",
+      "url": "https://fapesq.rpp.br/noticias/editais-com-prazo-de-submissao-de-propostas-aberto",
+      "kind": "html"
+    },
+    "fapesq33_page": {
+      "source": "FAPESQ",
+      "url": "https://fapesq.rpp.br/editais/2026/edital-no-33-2026-selecao-de-equipes-para-o-programa-celso-furtado-de-inovacao-educacional-e-desenvolvimento-regional-no-sistema-prisional",
+      "kind": "html"
+    },
+    "fapesq33_pdf": {
+      "source": "FAPESQ",
+      "url": "https://fapesq.rpp.br/editais/editais-2026/08_10_26-edital-no-33-2026-processo-de-selecao-de-equipes-para-o-programa-celso-furtado-no-sistema-prisional-retificado-em-08-10-2026.pdf",
+      "kind": "pdf"
+    }
+  }
+}
