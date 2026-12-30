@@ -32,7 +32,7 @@ A automação diária separada está ativa às 14h55 BRT. Evidências no PR #56.
 O workflow de PR testa somente o contrato. O workflow manual
 `Monitor regional (piloto em HOLD)` exige a variável de autorização
 `REGIONAL_PROBE_ENABLED=true` e o secret dedicado
-`REGIONAL_PROBE_BYPASS_SECRET` da proteção Vercel, a configurar somente
+`REGIONAL_PILOT_BYPASS_SECRET` da proteção Vercel, a configurar somente
 após a homologação. Não reutilizar tokens de compartilhamento temporário.
 Não desativar a proteção da implantação. O endpoint é fixado ao preview
 testado; atualizar o pin após nova implantação validada. Nenhum secret ou
@@ -89,15 +89,47 @@ leitura ou conteúdo inesperado; uma falha não elegível interrompe
 a alternativa para aquela fonte no lote. Um documento modificado nunca
 aciona fallback por divergência de hash.
 
-A configuração `REGIONAL_EDITORIAL_ENABLED=true` e o secret
-`REGIONAL_PROBE_BYPASS_SECRET` são necessários para ativação nas etapas
-de coleta e publicação do Bot Editais. PR em rascunho: nenhuma variável
-ou credencial criada, nenhum merge nem ativação automática. Somente após
-três dias distintos de estabilidade, revisão do PR e autorização de acesso
-da automação. Para testar manualmente sem catálogo ou publicação, o job
-`editorial_read_only` realiza a comparação real de fingerprints com o
-registro aprovado; não cria artefatos de corpos. Proteja a credencial
-dedicada; não utilize tokens temporários de compartilhamento.
+A integração editorial usa OIDC de curta duração pelo GitHub Actions,
+sem secret estático no workflow. O teste de autenticação é separado da
+ativação do bot: `REGIONAL_EDITORIAL_TEST_ENABLED=true` + execução manual
+do monitor com entrada `editorial_shadow=true`, exclusivamente em main,
+não habilitam `REGIONAL_EDITORIAL_ENABLED` nem escrevem no catálogo.
+
+### Sequência controlada após homologação
+
+A estabilidade de conectividade foi homologada em 30/12/2026 (PR #56 e
+declaração no #57). O preview documental protegido continua fixado ao
+deployment testado em gru1. Antes de qualquer habilitação, revisar o PR e
+executar seus testes offline. O merge inicial, se autorizado, deve manter
+`REGIONAL_EDITORIAL_ENABLED=false` (ou ausente).
+
+1. No projeto Vercel **fomenta-fontes-probe**, Settings > Deployment
+   Protection > Trusted Sources > External Services, cadastrar GitHub
+   Actions exclusivamente para o repositório `brauliorrs/fomenta-pesquisa`,
+   branch `main`, workflow `Monitor regional (piloto em HOLD)`, audiência
+   personalizada `fomenta-regional-test`, destino **Preview**. Preservar
+   Vercel Authentication. Não autorizar todo o usuário/organização.
+2. Definir somente a variável GitHub `REGIONAL_EDITORIAL_TEST_ENABLED=true`
+   e executar manualmente o monitor com `editorial_shadow=true` em main,
+   após merge inerte e revisão. Exigir 3/3 fingerprints coincidentes.
+   Falha de autenticação, política, acesso ou fingerprint não autoriza
+   nova tentativa por chave estática ou fallback alternativo.
+3. Após revisão do teste real, cadastrar regra OIDC independente para
+   workflow `Bot Editais`, branch `main`, mesmo repositório e destino
+   Preview, audiência `fomenta-regional-production`. Só então autorizar
+   `REGIONAL_EDITORIAL_ENABLED=true` para coleta e rechecagem de
+   publicação. O bot recusa execução de branch diferente de main.
+4. Rollback: definir `REGIONAL_EDITORIAL_ENABLED=false` e remover a
+   regra OIDC de produção se necessário; a rota compatível anterior e
+   todos os bloqueios editoriais permanecem. Não alterar o monitor diário.
+
+Não reutilizar credenciais temporárias, imprimir tokens, nem desativar
+Deployment Protection. No caminho OIDC, falha do emissor é HOLD, sem
+retorno à chave estática. A permissão `id-token: write` emite identidade
+efêmera, e não autoriza acesso à Vercel sem a regra correspondente.
+Cobertura de revalidação continua limitada ao FAPESQ 33/2026: FAPERN e
+demais candidatos não podem ser promovidos com base no inventário.
+Nenhuma regra, variável, credencial ou ativação é criada pelo código.
 
 Live 28/12/2026 15:13:45 BRT: três respostas HTTP 200 (listagem, página e
 PDF retificado FAPESQ 33/2026), robots HTTP 200, três fingerprints locais

@@ -153,12 +153,50 @@ def validate(payload, entries, keys, now):
     return responses
 
 
+OIDC_AUDIENCES = {"fomenta-regional-test", "fomenta-regional-production"}
+
+
+def credential():
+    """Get a short-lived GitHub OIDC token on demand; never log or persist it."""
+    if os.environ.get("REGIONAL_AUTH_MODE") != "oidc":
+        return os.environ.get("REGIONAL_PROBE_BYPASS_SECRET", "")
+    audience = os.environ.get("REGIONAL_OIDC_AUDIENCE", "")
+    url = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL", "")
+    request_token = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_TOKEN", "")
+    try:
+        parsed = urlsplit(url)
+        host = parsed.hostname or ""
+        if (audience not in OIDC_AUDIENCES or not request_token or
+                parsed.scheme != "https" or not host.endswith(".actions.githubusercontent.com") or
+                parsed.username or parsed.password or parsed.port not in (None, 443) or parsed.fragment):
+            raise EvidenceError("Identidade OIDC regional não configurada")
+        with requests.get(url, params={"audience": audience}, headers={
+            "Authorization": "Bearer " + request_token, "Accept": "application/json",
+        }, allow_redirects=False, stream=True, timeout=(5, 10)) as response:
+            if response.status_code != 200:
+                raise EvidenceError("Emissor OIDC não confirmou identidade")
+            payload = json.loads(_bounded(response, 65536))
+        value = payload.get("value") if isinstance(payload, dict) else None
+        if (not isinstance(value, str) or len(value) > 16384 or
+                not all(value.split(".")) or len(value.split(".")) != 3):
+            raise EvidenceError("Token OIDC inválido")
+        return value
+    except (requests.RequestException, ValueError, TypeError, OSError):
+        raise EvidenceError("Autenticação OIDC regional indisponível") from None
+
+
+def auth_header(secret):
+    if os.environ.get("REGIONAL_AUTH_MODE") == "oidc":
+        return {"x-vercel-trusted-oidc-idp-token": secret}
+    return {"x-vercel-protection-bypass": secret}
+
+
 def relay(entries, keys, secret):
     if not secret or not keys or len(keys) > 3:
         raise EvidenceError("Credencial ou escopo regional inválido")
     try:
         with requests.get(ENDPOINT, params={"keys": ",".join(keys)}, headers={
-            "x-vercel-protection-bypass": secret, "Accept": "application/json", "Cache-Control": "no-cache",
+            **auth_header(secret), "Accept": "application/json", "Cache-Control": "no-cache",
         }, stream=True, allow_redirects=False, timeout=(5, 65)) as r:
             if r.status_code != 200 or "application/json" not in r.headers.get("Content-Type", "").lower():
                 raise EvidenceError("Endpoint protegido não confirmou acesso")
@@ -202,7 +240,12 @@ def collect_evidence(jobs, legacy_fetch, *, direct_fetch=direct, regional_fetch=
             stopped.add(source)
             LOG.warning("Revalidação regional %s: acesso direto não elegível; sem rota alternativa", source)
         pause(1)
-    secret = os.environ.get("REGIONAL_PROBE_BYPASS_SECRET", "")
+    secret = ""
+    if any(source not in stopped for source in failures):
+        try:
+            secret = credential()
+        except EvidenceError:
+            LOG.warning("Autenticação regional não confirmada; preservando HOLD")
     if failures and not secret:
         LOG.warning("Revalidação regional não configurada; preservando HOLD por falha de conexão")
     for source, keys in failures.items():

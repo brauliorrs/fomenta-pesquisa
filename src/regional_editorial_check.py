@@ -1,8 +1,6 @@
 """Manual read-only transport/fingerprint smoke check. No catalog writes or publication."""
-import os
-
 from src.services.editorial_release import fingerprint, read_releases
-from src.services.regional_editorial import EvidenceError, read_manifest, relay
+from src.services.regional_editorial import EvidenceError, credential, read_manifest, relay
 
 
 def main():
@@ -17,7 +15,7 @@ def main():
         for e in entries.values():
             if len(approvals.get((e["source"], e["url"]), ())) != 1:
                 raise EvidenceError("Evidência não vinculada a aprovação inequívoca")
-        responses = relay(entries, list(entries), os.environ.get("REGIONAL_PROBE_BYPASS_SECRET", ""))
+        responses = relay(entries, list(entries), credential())
         ok = 0
         for identity, response in responses.items():
             expected, anchor = next(iter(approvals[identity]))

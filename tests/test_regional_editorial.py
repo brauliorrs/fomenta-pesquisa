@@ -134,3 +134,53 @@ class RegionalEditorialTest(unittest.TestCase):
             regional.relay(self.entries,self.keys,"secret")
         self.assertFalse(get.call_args.kwargs["allow_redirects"])
         self.assertEqual(get.call_args.args[0],regional.ENDPOINT)
+
+    @patch("src.services.regional_editorial.requests.get")
+    def test_oidc_credential_is_lazy_and_restricted_to_github(self, get):
+        import json
+        response = get.return_value.__enter__.return_value
+        response.status_code = 200
+        response.iter_content.return_value = [json.dumps({"value": "test.jwt.signature"}).encode()]
+        env = {"REGIONAL_AUTH_MODE": "oidc", "REGIONAL_OIDC_AUDIENCE": "fomenta-regional-test",
+               "ACTIONS_ID_TOKEN_REQUEST_URL": "https://pipelines.actions.githubusercontent.com/idtoken?api-version=2.0",
+               "ACTIONS_ID_TOKEN_REQUEST_TOKEN": "test-request"}
+        with patch.dict(os.environ, env, clear=True):
+            self.assertEqual(regional.credential(), "test.jwt.signature")
+            self.assertEqual(get.call_args.kwargs["params"], {"audience": "fomenta-regional-test"})
+            self.assertFalse(get.call_args.kwargs["allow_redirects"])
+            self.assertEqual(regional.auth_header("test.jwt.signature"),
+                             {"x-vercel-trusted-oidc-idp-token": "test.jwt.signature"})
+            get.reset_mock()
+            with patch.dict(os.environ, {"ACTIONS_ID_TOKEN_REQUEST_URL": "https://example.org/idtoken"}):
+                with self.assertRaises(regional.EvidenceError):
+                    regional.credential()
+                get.assert_not_called()
+            with patch.dict(os.environ, {"REGIONAL_OIDC_AUDIENCE": "unexpected"}):
+                with self.assertRaises(regional.EvidenceError):
+                    regional.credential()
+                get.assert_not_called()
+            response.status_code = 302
+            with self.assertRaises(regional.EvidenceError):
+                regional.credential()
+
+    def test_oidc_failure_preserves_hold_without_legacy_secret(self):
+        with patch.dict(os.environ, {"REGIONAL_AUTH_MODE": "oidc", "REGIONAL_EDITORIAL_ENABLED": "true",
+                                     "REGIONAL_PROBE_BYPASS_SECRET": "legacy"}, clear=True):
+            regional_fetch = Mock()
+            result = regional.collect_evidence(self.jobs, Mock(),
+                direct_fetch=Mock(return_value=("connect_failure", None)),
+                regional_fetch=regional_fetch, pause=lambda _:None)
+            self.assertTrue(all(value is None for value in result.values()))
+            regional_fetch.assert_not_called()
+
+    @patch("src.services.regional_editorial.requests.get")
+    def test_relay_oidc_header_only_no_secret_query(self, get):
+        response = get.return_value.__enter__.return_value
+        response.status_code = 403
+        with patch.dict(os.environ, {"REGIONAL_AUTH_MODE": "oidc"}, clear=True):
+            with self.assertRaises(regional.EvidenceError):
+                regional.relay(self.entries, self.keys, "test.jwt.signature")
+        self.assertEqual(get.call_args.kwargs["headers"]["x-vercel-trusted-oidc-idp-token"], "test.jwt.signature")
+        self.assertNotIn("x-vercel-protection-bypass", get.call_args.kwargs["headers"])
+        self.assertEqual(get.call_args.kwargs["params"], {"keys": ",".join(self.keys)})
+        self.assertFalse(get.call_args.kwargs["allow_redirects"])
