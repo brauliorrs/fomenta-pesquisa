@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T20:34:45.402280-03:00",
+  "generated_at": "2026-12-31T07:11:44.092394-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
   "total_elegiveis_automaticamente": 0,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-30T20:35:47.661832-03:00",
+    "gerado_em": "2026-12-31T07:44:06.036268-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
-    "publicacoes_feed_hoje": 1,
-    "carrossel_ja_publicado_hoje": true,
-    "capacidade_restante_hoje": 0,
+    "publicacoes_feed_hoje": 0,
+    "carrossel_ja_publicado_hoje": false,
+    "capacidade_restante_hoje": 10,
     "total_ineditos": 0,
     "previstos_no_horizonte": 0,
     "em_risco_antes_do_vencimento": 0,
@@ -20,12 +20,12 @@
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
   },
-  "total_registros_catalogo_distintos": 299,
+  "total_registros_catalogo_distintos": 297,
   "total_bloqueados_ou_sem_prazo": 251,
-  "total_encerrados_monitorados": 10,
+  "total_encerrados_monitorados": 9,
   "tipo_fila": "fila_1_ineditos",
   "total_prontos": 0,
   "total_ineditos": 0,
-  "total_ja_publicados": 48,
+  "total_ja_publicados": 46,
   "itens": []
 }
