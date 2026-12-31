@@ -1,12 +1,12 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-30T16:42:58.927786-03:00",
+  "gerado_em": "2026-12-31T16:59:12.507018-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
-  "catalogo_total": 295,
-  "sem_prazo": 247,
-  "elegiveis_para_visita": 223,
-  "visitados_elegiveis": 222,
+  "catalogo_total": 297,
+  "sem_prazo": 250,
+  "elegiveis_para_visita": 226,
+  "visitados_elegiveis": 225,
   "pendentes_de_visita_elegiveis": 1,
   "ids_pendentes_visita": [
     "fundacao_de_amparo_a_ciencia_e_tecnologi_d96f3a3d"
@@ -16,14 +16,16 @@
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
-  "novos_links_visitados_nesta_execucao": 1,
+  "novos_links_visitados_nesta_execucao": 3,
   "ids_primeira_visita": [
-    "coordenacao_de_aperfeicoamento_de_pessoa_493dad70"
+    "coordenacao_de_aperfeicoamento_de_pessoa_4a139699",
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_88d4d7ae",
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_92b2d573"
   ],
   "falhas_de_acesso_recuperadas_nesta_execucao": 0,
   "ids_acesso_recuperado": [],
-  "erros_de_acesso_ou_formato_atuais": 74,
-  "fontes_sem_prazo_extraivel_atuais": 72,
+  "erros_de_acesso_ou_formato_atuais": 75,
+  "fontes_sem_prazo_extraivel_atuais": 73,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -39,14 +41,14 @@
       "visitados": 2
     },
     "CAPES": {
-      "elegiveis_para_visita": 14,
+      "elegiveis_para_visita": 15,
       "excluidos_da_auditoria": 2,
       "outra_classificacao": 1,
-      "prazo_encerrado": 4,
+      "prazo_encerrado": 5,
       "primeira_visita_nesta_execucao": 1,
-      "sem_prazo": 16,
+      "sem_prazo": 17,
       "sem_prazo_extraivel": 9,
-      "visitados": 14
+      "visitados": 15
     },
     "CONFAP": {
       "elegiveis_para_visita": 23,
@@ -60,14 +62,15 @@
     },
     "FACEPE": {
       "ainda_nao_visitados": 1,
-      "elegiveis_para_visita": 42,
+      "elegiveis_para_visita": 44,
       "excluidos_da_auditoria": 6,
       "falha_de_acesso_ou_formato": 12,
-      "outra_classificacao": 1,
+      "outra_classificacao": 2,
       "prazo_encerrado": 17,
-      "sem_prazo": 48,
-      "sem_prazo_extraivel": 11,
-      "visitados": 41
+      "primeira_visita_nesta_execucao": 2,
+      "sem_prazo": 50,
+      "sem_prazo_extraivel": 12,
+      "visitados": 43
     },
     "FAPAC": {
       "elegiveis_para_visita": 28,
@@ -165,7 +168,7 @@
     },
     "SERRAPILHEIRA": {
       "elegiveis_para_visita": 15,
-      "outra_classificacao": 1,
+      "falha_de_acesso_ou_formato": 1,
       "prazo_encerrado": 10,
       "sem_prazo": 15,
       "sem_prazo_extraivel": 4,
@@ -173,5 +176,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "9e805fdf01d87463f5daa711e11261fb5a954abd9ca08343f0aeaa9e5f7c1a98"
+  "catalogo_sha256": "201916dfe8810edd609e4406e50cf3430064a981a1b2cb204cd56e3d9235a7ce"
 }

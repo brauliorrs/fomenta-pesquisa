@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "gerado_em": "2026-12-30T16:42:58.927786-03:00",
+  "gerado_em": "2026-12-31T16:59:12.507018-03:00",
   "sumario": {
-    "candidatos_para_validacao": 2,
+    "candidatos_para_validacao": 3,
     "rejeitados_por_ambiguidade": {},
     "publicacoes_autorizadas": 0
   },
@@ -46,8 +46,28 @@
       ],
       "publicacao_autorizada": false,
       "alteracao_do_catalogo_autorizada": false
+    },
+    "fundacao_de_amparo_a_ciencia_e_tecnologi_88d4d7ae": {
+      "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_88d4d7ae",
+      "fonte": "FACEPE",
+      "titulo": "41/2026 - Edital nº 41/2026 – Facepe Programa de Bolsas de Fixação de Pesquisadores (PBFP 2027.1)",
+      "link_catalogado": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital-41_2026_PBFP_final.pdf",
+      "documento_consultado": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital-41_2026_PBFP_final.pdf",
+      "prazo_candidato": "2027-01-31",
+      "fase_inferida_a_conferir": "submissao_proposta",
+      "trecho_documental": "Limite para submissão eletrônica das propostas 31/01/2027 (até 23:59h)",
+      "ultima_verificacao": "2026-12-31T16:59:12.507018-03:00",
+      "decisao": "AGUARDANDO_CONFIRMACAO_EDITORIAL",
+      "pendencias": [
+        "comprovar_edital_e_fase",
+        "verificar_erratas_e_ultima_versao",
+        "identificar_publico_alvo",
+        "confirmar_hora_e_fuso"
+      ],
+      "publicacao_autorizada": false,
+      "alteracao_do_catalogo_autorizada": false
     }
   },
   "observacao": "Candidato não é prazo oficial confirmado. Apenas o ledger documental aprovado é reconciliado sob HOLD.",
-  "catalogo_sha256": "9e805fdf01d87463f5daa711e11261fb5a954abd9ca08343f0aeaa9e5f7c1a98"
+  "catalogo_sha256": "201916dfe8810edd609e4406e50cf3430064a981a1b2cb204cd56e3d9235a7ce"
 }
