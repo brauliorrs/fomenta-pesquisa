@@ -1,12 +1,12 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-31T16:59:12.507018-03:00",
+  "gerado_em": "2027-01-01T17:02:32.021336-03:00",
   "escopo": "P1 operacao diagnostica; sem alteracao do catalogo ou autorizacao de publicacao",
   "baseline_sem_prazo_2026_11_27": 208,
   "catalogo_total": 297,
-  "sem_prazo": 250,
-  "elegiveis_para_visita": 226,
-  "visitados_elegiveis": 225,
+  "sem_prazo": 251,
+  "elegiveis_para_visita": 227,
+  "visitados_elegiveis": 226,
   "pendentes_de_visita_elegiveis": 1,
   "ids_pendentes_visita": [
     "fundacao_de_amparo_a_ciencia_e_tecnologi_d96f3a3d"
@@ -16,16 +16,18 @@
     "noticia_institucional_sem_inscricoes": 7,
     "pagina_agregadora_nao_e_edital": 1
   },
-  "novos_links_visitados_nesta_execucao": 3,
+  "novos_links_visitados_nesta_execucao": 2,
   "ids_primeira_visita": [
-    "coordenacao_de_aperfeicoamento_de_pessoa_4a139699",
-    "fundacao_de_amparo_a_ciencia_e_tecnologi_88d4d7ae",
-    "fundacao_de_amparo_a_ciencia_e_tecnologi_92b2d573"
+    "fundacao_de_apoio_a_pesquisa_e_a_inovaca_0dbe1b4e",
+    "instituto_de_pesquisa_economica_aplicada_c7369cc8"
   ],
-  "falhas_de_acesso_recuperadas_nesta_execucao": 0,
-  "ids_acesso_recuperado": [],
+  "falhas_de_acesso_recuperadas_nesta_execucao": 2,
+  "ids_acesso_recuperado": [
+    "instituto_de_pesquisa_economica_aplicada_2b8f02e6",
+    "instituto_serrapilheira_10a_chamada_publ_888e0d67"
+  ],
   "erros_de_acesso_ou_formato_atuais": 75,
-  "fontes_sem_prazo_extraivel_atuais": 73,
+  "fontes_sem_prazo_extraivel_atuais": 72,
   "fontes": {
     "ANP": {
       "elegiveis_para_visita": 1,
@@ -45,7 +47,6 @@
       "excluidos_da_auditoria": 2,
       "outra_classificacao": 1,
       "prazo_encerrado": 5,
-      "primeira_visita_nesta_execucao": 1,
       "sem_prazo": 17,
       "sem_prazo_extraivel": 9,
       "visitados": 15
@@ -67,7 +68,6 @@
       "falha_de_acesso_ou_formato": 12,
       "outra_classificacao": 2,
       "prazo_encerrado": 17,
-      "primeira_visita_nesta_execucao": 2,
       "sem_prazo": 50,
       "sem_prazo_extraivel": 12,
       "visitados": 43
@@ -140,8 +140,9 @@
     },
     "FAPITEC": {
       "elegiveis_para_visita": 1,
+      "falha_de_acesso_ou_formato": 1,
+      "primeira_visita_nesta_execucao": 1,
       "sem_prazo": 1,
-      "sem_prazo_extraivel": 1,
       "visitados": 1
     },
     "FAPPR": {
@@ -159,16 +160,19 @@
       "visitados": 2
     },
     "IPEA": {
-      "elegiveis_para_visita": 24,
+      "acesso_recuperado_na_execucao": 1,
+      "elegiveis_para_visita": 25,
       "falha_de_acesso_ou_formato": 3,
-      "prazo_encerrado": 18,
-      "sem_prazo": 24,
+      "prazo_encerrado": 19,
+      "primeira_visita_nesta_execucao": 1,
+      "sem_prazo": 25,
       "sem_prazo_extraivel": 3,
-      "visitados": 24
+      "visitados": 25
     },
     "SERRAPILHEIRA": {
+      "acesso_recuperado_na_execucao": 1,
       "elegiveis_para_visita": 15,
-      "falha_de_acesso_ou_formato": 1,
+      "outra_classificacao": 1,
       "prazo_encerrado": 10,
       "sem_prazo": 15,
       "sem_prazo_extraivel": 4,
@@ -176,5 +180,5 @@
     }
   },
   "observacao": "Um acesso recuperado significa leitura concluída, NÃO nova inscrição vigente. Caso sem prazo extraível continua em HOLD.",
-  "catalogo_sha256": "201916dfe8810edd609e4406e50cf3430064a981a1b2cb204cd56e3d9235a7ce"
+  "catalogo_sha256": "599d3bd19909f2f29e672d52cbeb14e0340d60c418be467dd73f601f66228995"
 }
