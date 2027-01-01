@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T08:15:22.922949-03:00",
+  "generated_at": "2027-01-01T18:35:24.209602-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
   "total_elegiveis_automaticamente": 0,
   "previsao_capacidade": {
-    "gerado_em": "2027-01-01T08:16:27.880508-03:00",
+    "gerado_em": "2027-01-01T19:07:52.897563-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
     "publicacoes_feed_hoje": 1,
@@ -20,11 +20,11 @@
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
   },
-  "total_registros_catalogo_distintos": 297,
+  "total_registros_catalogo_distintos": 298,
   "total_bloqueados_ou_sem_prazo": 252,
   "total_encerrados_monitorados": 9,
   "tipo_fila": "fila_2_ja_publicados",
-  "total_ja_publicados": 45,
+  "total_ja_publicados": 46,
   "total_ineditos": 0,
   "itens": [
     {
@@ -477,7 +477,7 @@
       "orgao": "Fundação de Amparo a Ciencia e Tecnologia do Estado de Pernambuco",
       "prazo": "2027-02-15T23:59:00-03:00",
       "status": "atualizado",
-      "score_editorial": 0,
+      "score_editorial": 100,
       "ultima_postagem": "2026-12-26T07:07:43.688361-03:00",
       "quantidade_postagens": 1,
       "instagram_feed_publicado": true,
@@ -487,11 +487,11 @@
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf",
-      "caption": "Oportunidade no radar: Edital nº 39/2026 — Programa de Bolsas de Incentivo Acadêmico(BIA 2027)\n\nA oportunidade está aberta para público-alvo não confirmado no edital oficial na categoria bolsa, com abertura registrada em 23/12/2026 e prazo final em 15/02/2027.\n\nInstituição: Fundação de Amparo a Ciencia e Tecnologia do Estado de Pernambuco\nPúblico-alvo: Público-alvo não confirmado no edital oficial\nTipo: Bolsa\nAbertura das inscrições: 23/12/2026\nPrazo final: 15/02/2027\n\nLink oficial do edital:\nhttps://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Facepe #Bolsapesquisa #Chamadapublica #Pesquisape",
+      "caption": "Oportunidade no radar: Edital nº 39/2026 — Programa de Bolsas de Incentivo Acadêmico(BIA 2027)\n\nPrograma de Bolsas de Incentivo Acadêmico (BIA 2027): propostas institucionais via AgilFAP para apoiar ingressantes oriundos de escolas públicas.\n\nInstituição: Fundação de Amparo a Ciencia e Tecnologia do Estado de Pernambuco\nPúblico-alvo: Instituições públicas de ensino superior de Pernambuco, por coordenador institucional do BIA designado pelo dirigente máximo; estudantes ingressantes de graduação que atendam ao edital são beneficiários.\nTipo: Bolsa\nAbertura das inscrições: 23/12/2026\nPrazo final: 15/02/2027\n\nLink oficial do edital:\nhttps://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Facepe #Bolsapesquisa #Chamadapublica #Instituicoesdepesquisa #Estudantes",
       "card_header": "EDITAL FACEPE",
       "card_title": "Edital nº 39/2026 — Programa de Bolsas de Incentivo Acadêmico(BIA 2027)",
       "card_deadline": "PRAZO: 15/02",
-      "card_summary": "Voltado a público-alvo não confirmado no edital oficial. Prazo final em 15/02/2027. Confira os critérios no edital.",
+      "card_summary": "Programa de Bolsas de Incentivo Acadêmico (BIA 2027): propostas institucionais via AgilFAP para apoiar ingressantes oriundos de escolas públicas.",
       "card_handle": "@editais.pesquisa",
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
@@ -1095,6 +1095,32 @@
     },
     {
       "posicao_fila": 42,
+      "id": "fundacao_de_amparo_a_pesquisa_do_acre_ed_d2203dce",
+      "titulo": "EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025",
+      "fonte": "FAPAC",
+      "orgao": "Fundação de Amparo à Pesquisa do Acre",
+      "prazo": null,
+      "status": "novo",
+      "score_editorial": 65,
+      "ultima_postagem": null,
+      "quantidade_postagens": 0,
+      "instagram_feed_publicado": true,
+      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
+      "repostagem_bloqueada": true,
+      "urgencia_dias": null,
+      "risco_vencimento": "prazo_desconhecido",
+      "prazo_com_horario": false,
+      "link": "https://fapac.ac.gov.br/wp-content/uploads/2025/05/EDITAL.pdf",
+      "caption": "Oportunidade no radar: EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025\n\nCHAMAMENTO PÚBLICO PARA A SELEÇÃO DE ORGANIZAÇÕES DA SOCIEDADE CIVIL.\n\nInstituição: Fundação de Amparo à Pesquisa do Acre\nPúblico-alvo: Pesquisadores, bolsistas, mentores e empreendedores do Acre\nTipo: Inovacao\nAbertura das inscrições: Não informado\nPrazo final: Não informado\n\nLink oficial do edital:\nhttps://fapac.ac.gov.br/wp-content/uploads/2025/05/EDITAL.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapac #Projetosdepesquisa #Bolsapesquisa #Selecao #Chamadapublica",
+      "card_header": "EDITAL FAPAC",
+      "card_title": "EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025",
+      "card_deadline": "",
+      "card_summary": "CHAMAMENTO PÚBLICO PARA A SELEÇÃO DE ORGANIZAÇÕES DA SOCIEDADE CIVIL.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    },
+    {
+      "posicao_fila": 43,
       "id": "instituto_de_pesquisa_economica_aplicada_b39f146d",
       "titulo": "Processo Seletivo Simplificado PROCIN 002/2026 -",
       "fonte": "IPEA",
@@ -1120,7 +1146,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 43,
+      "posicao_fila": 44,
       "id": "instituto_de_pesquisa_economica_aplicada_8f2f8b18",
       "titulo": "Processo Seletivo Simplificado PROCIN 003/2026 -",
       "fonte": "IPEA",
@@ -1146,7 +1172,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 44,
+      "posicao_fila": 45,
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_a999578f",
       "titulo": "Edital nº 36/2026 — Ciência, Tecnologia e Inovação nos Museus de Pernambuco",
       "fonte": "FACEPE",
@@ -1172,7 +1198,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 45,
+      "posicao_fila": 46,
       "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_271e831e",
       "titulo": "Fapern lança edital para vaga remanescente com atuação em Mossoró",
       "fonte": "FAPERN",
