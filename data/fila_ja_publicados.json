@@ -1,86 +1,41 @@
 {
-  "generated_at": "2026-12-31T18:41:28.247786-03:00",
+  "generated_at": "2027-01-01T07:42:16.699672-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
-  "total_elegiveis_automaticamente": 0,
+  "total_elegiveis_automaticamente": 1,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-31T18:42:09.093405-03:00",
+    "gerado_em": "2027-01-01T08:14:33.297812-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
     "publicacoes_feed_hoje": 0,
     "carrossel_ja_publicado_hoje": false,
     "capacidade_restante_hoje": 10,
-    "total_ineditos": 0,
-    "previstos_no_horizonte": 0,
+    "total_ineditos": 1,
+    "previstos_no_horizonte": 1,
     "em_risco_antes_do_vencimento": 0,
     "itens_em_risco": [],
     "fora_do_horizonte": 0,
     "ids_fora_do_horizonte": [],
-    "previsoes": [],
+    "previsoes": [
+      {
+        "id": "instituto_de_pesquisa_economica_aplicada_81102393",
+        "data_prevista": "2027-01-01",
+        "prazo": "2027-01-18",
+        "horario_publicacao_confirmado": false
+      }
+    ],
     "alerta_gargalo": false,
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
   },
   "total_registros_catalogo_distintos": 297,
-  "total_bloqueados_ou_sem_prazo": 251,
-  "total_encerrados_monitorados": 11,
+  "total_bloqueados_ou_sem_prazo": 252,
+  "total_encerrados_monitorados": 9,
   "tipo_fila": "fila_2_ja_publicados",
-  "total_ja_publicados": 46,
-  "total_ineditos": 0,
+  "total_ja_publicados": 44,
+  "total_ineditos": 1,
   "itens": [
     {
       "posicao_fila": 1,
-      "id": "fundacao_de_amparo_a_pesquisa_do_acre_ed_d2203dce",
-      "titulo": "EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025",
-      "fonte": "FAPAC",
-      "orgao": "Fundação de Amparo à Pesquisa do Acre",
-      "prazo": "2026-12-31",
-      "status": "atualizado",
-      "score_editorial": 65,
-      "ultima_postagem": "2026-05-05T03:16:09.815766-03:00",
-      "quantidade_postagens": 2,
-      "instagram_feed_publicado": true,
-      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
-      "repostagem_bloqueada": true,
-      "urgencia_dias": 0,
-      "risco_vencimento": "vence_hoje_horario_desconhecido",
-      "prazo_com_horario": false,
-      "link": "https://fapac.ac.gov.br/wp-content/uploads/2025/05/EDITAL.pdf",
-      "caption": "Oportunidade no radar: EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025\nÚltimo dia de inscrição.\n\nCHAMAMENTO PÚBLICO PARA A SELEÇÃO DE ORGANIZAÇÕES DA SOCIEDADE CIVIL.\n\nInstituição: Fundação de Amparo à Pesquisa do Acre\nPúblico-alvo: Pesquisadores, bolsistas, mentores e empreendedores do Acre\nTipo: Inovacao\nAbertura das inscrições: 17/02/2012\nPrazo final: 31/12/2026\n\nLink oficial do edital:\nhttps://fapac.ac.gov.br/wp-content/uploads/2025/05/EDITAL.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapac #Projetosdepesquisa #Bolsapesquisa #Selecao #Chamadapublica",
-      "card_header": "EDITAL FAPAC",
-      "card_title": "EDITAL INOV@GOV 01/2025 – DOE 14.021 – PAGINAS 21à 24 – 14 de maio de 2025",
-      "card_deadline": "ÚLTIMO DIA",
-      "card_summary": "CHAMAMENTO PÚBLICO PARA A SELEÇÃO DE ORGANIZAÇÕES DA SOCIEDADE CIVIL.",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    },
-    {
-      "posicao_fila": 2,
-      "id": "fundacao_de_amparo_a_pesquisa_do_estado__562385ad",
-      "titulo": "Portaria FAPEMIG PRE nº 010/2023 - Credenciamento ao Programa de Capacitação de Recursos Humanos (PCRH)",
-      "fonte": "FAPEMIG",
-      "orgao": "Fundação de Amparo à Pesquisa do Estado de Minas Gerais",
-      "prazo": "2026-12-31",
-      "status": "atualizado",
-      "score_editorial": 65,
-      "ultima_postagem": "2026-05-05T03:16:09.815766-03:00",
-      "quantidade_postagens": 2,
-      "instagram_feed_publicado": true,
-      "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
-      "repostagem_bloqueada": true,
-      "urgencia_dias": 0,
-      "risco_vencimento": "vence_hoje_horario_desconhecido",
-      "prazo_com_horario": false,
-      "link": "https://api.site.fapemig.br/wp-content/uploads/10671_PORTARIA-PRE-N°-0102023.pdf",
-      "caption": "Oportunidade no radar: Portaria FAPEMIG PRE nº 010/2023 - Credenciamento ao Programa de Capacitação de Recursos Humanos (PCRH)\nÚltimo dia de inscrição.\n\nEstabelecer normas para o credenciamento e renovação de instituições públicas estaduais ao PCRH, que oferece bolsas e treinamentos para servidores envolvidos com ciência, tecnologia, inovação ou ensino superior.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Minas Gerais\nPúblico-alvo: - ICTs públicas estaduais (preferencialmente) - Outros órgãos da administração pública estadual com atuação em CT&I, ensino superior ou serviços técnico-científico\nTipo: Formacao\nAbertura das inscrições: 07/01/2026\nPrazo final: 31/12/2026\n\nLink oficial do edital:\nhttps://api.site.fapemig.br/wp-content/uploads/10671_PORTARIA-PRE-N°-0102023.pdf\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapemig #Bolsapesquisa #Inovacao #Empreendedorismo #Pesquisamg",
-      "card_header": "EDITAL FAPEMIG",
-      "card_title": "Portaria FAPEMIG PRE nº 010/2023 - Credenciamento ao Capacitação de Recursos Humanos",
-      "card_deadline": "ÚLTIMO DIA",
-      "card_summary": "Voltado a - ICTs públicas estaduais (preferencialmente) - Outros órgãos da administração pública estadual com atuação em CT&I, ensino superior ou serviços...",
-      "card_handle": "@editais.pesquisa",
-      "card_footer_note": "Link do edital e detalhes abaixo."
-    },
-    {
-      "posicao_fila": 3,
       "id": "instituto_de_pesquisa_economica_aplicada_36f49983",
       "titulo": "Chamada Pública 039/2026",
       "fonte": "IPEA",
@@ -93,11 +48,11 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 5,
+      "urgencia_dias": 4,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16650-chamada-publica-039-2026",
-      "caption": "Oportunidade no radar: Chamada Pública 039/2026\nPrazo encerra em 5 dias.\n\nIpea - Instituto de Pesquisa Econômica Aplicada.\n\nInstituição: Instituto de Pesquisa Economica Aplicada\nPúblico-alvo: Pesquisadores e bolsistas\nTipo: Pesquisa\nAbertura das inscrições: Não informado\nPrazo final: 05/01/2027\n\nLink oficial do edital:\nhttps://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16650-chamada-publica-039-2026\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Ipea #Projetosdepesquisa #Chamadapublica #Pesquisadores #Prazofinal",
+      "caption": "Oportunidade no radar: Chamada Pública 039/2026\nPrazo encerra em 4 dias.\n\nIpea - Instituto de Pesquisa Econômica Aplicada.\n\nInstituição: Instituto de Pesquisa Economica Aplicada\nPúblico-alvo: Pesquisadores e bolsistas\nTipo: Pesquisa\nAbertura das inscrições: Não informado\nPrazo final: 05/01/2027\n\nLink oficial do edital:\nhttps://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16650-chamada-publica-039-2026\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Ipea #Projetosdepesquisa #Chamadapublica #Pesquisadores #Prazofinal",
       "card_header": "EDITAL IPEA",
       "card_title": "Chamada Pública 039/2026",
       "card_deadline": "PRAZO: 05/01",
@@ -106,7 +61,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 4,
+      "posicao_fila": 2,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__8fa9c825",
       "titulo": "Edital Comunicar Ciência – 2026",
       "fonte": "FAPESP",
@@ -119,11 +74,11 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 6,
+      "urgencia_dias": 5,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18498",
-      "caption": "Oportunidade no radar: Edital Comunicar Ciência – 2026\nPrazo encerra em 6 dias.\n\nÁrea: divulgação científica.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Pesquisadores, grupos de pesquisa e instituições cientificas\nTipo: Bolsa\nAbertura das inscrições: 24/11/2026\nPrazo final: 06/01/2027\n\nLink oficial do edital:\nhttps://fapesp.br/18498\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Bolsapesquisa #Chamadapublica #Pesquisadores",
+      "caption": "Oportunidade no radar: Edital Comunicar Ciência – 2026\nPrazo encerra em 5 dias.\n\nÁrea: divulgação científica.\n\nInstituição: Fundação de Amparo à Pesquisa do Estado de Sao Paulo\nPúblico-alvo: Pesquisadores, grupos de pesquisa e instituições cientificas\nTipo: Bolsa\nAbertura das inscrições: 24/11/2026\nPrazo final: 06/01/2027\n\nLink oficial do edital:\nhttps://fapesp.br/18498\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Fapesp #Projetosdepesquisa #Bolsapesquisa #Chamadapublica #Pesquisadores",
       "card_header": "EDITAL FAPESP",
       "card_title": "Edital Comunicar Ciência – 2026",
       "card_deadline": "PRAZO: 06/01",
@@ -132,7 +87,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 5,
+      "posicao_fila": 3,
       "id": "conselho_nacional_de_desenvolvimento_cie_768de8a0",
       "titulo": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
       "fonte": "CNPQ",
@@ -145,11 +100,11 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 7,
+      "urgencia_dias": 6,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
-      "caption": "Oportunidade no radar: Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq\nPrazo encerra em 7 dias.\n\nSeleção para bolsas de produtividade em pesquisa e em desenvolvimento tecnológico e extensão inovadora. Consultar os critérios de julgamento atualizados de cada área.\n\nInstituição: Conselho Nacional de Desenvolvimento Científico e Tecnológico\nPúblico-alvo: Pesquisadores doutores com currículo Lattes e vínculo formal com instituição de execução, observados os requisitos específicos de cada modalidade (PQ, DT e PQ-Sr) e do comitê assessor.\nTipo: Bolsa\nAbertura das inscrições: 07/10/2026\nPrazo final: 07/01/2027\n\nLink oficial do edital:\nhttps://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Cnpq #Projetosdepesquisa #Bolsapesquisa #Selecao #Chamadapublica",
+      "caption": "Oportunidade no radar: Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq\nPrazo encerra em 6 dias.\n\nSeleção para bolsas de produtividade em pesquisa e em desenvolvimento tecnológico e extensão inovadora. Consultar os critérios de julgamento atualizados de cada área.\n\nInstituição: Conselho Nacional de Desenvolvimento Científico e Tecnológico\nPúblico-alvo: Pesquisadores doutores com currículo Lattes e vínculo formal com instituição de execução, observados os requisitos específicos de cada modalidade (PQ, DT e PQ-Sr) e do comitê assessor.\nTipo: Bolsa\nAbertura das inscrições: 07/10/2026\nPrazo final: 07/01/2027\n\nLink oficial do edital:\nhttps://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Cnpq #Projetosdepesquisa #Bolsapesquisa #Selecao #Chamadapublica",
       "card_header": "EDITAL CNPq",
       "card_title": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
       "card_deadline": "PRAZO: 07/01",
@@ -158,7 +113,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 6,
+      "posicao_fila": 4,
       "id": "instituto_serrapilheira_1a_chamada_publi_1eaac62c",
       "titulo": "1ª chamada pública de colaboração",
       "fonte": "SERRAPILHEIRA",
@@ -171,11 +126,11 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 8,
+      "urgencia_dias": 7,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://serrapilheira.org/ano/chamada-colaborativa-2026/",
-      "caption": "Oportunidade no radar: 1ª chamada pública de colaboração\n\nInstituto de financiamento e apoio à pesquisa e divulgação científica no Brasil.\n\nInstituição: Instituto Serrapilheira\nPúblico-alvo: Pesquisadores e pos-doutorandos\nTipo: Pesquisa\nAbertura das inscrições: Não informado\nPrazo final: 08/01/2027\n\nLink oficial do edital:\nhttps://serrapilheira.org/ano/chamada-colaborativa-2026/\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Serrapilheira #Projetosdepesquisa #Chamadapublica #Pesquisadores",
+      "caption": "Oportunidade no radar: 1ª chamada pública de colaboração\nPrazo encerra em 7 dias.\n\nInstituto de financiamento e apoio à pesquisa e divulgação científica no Brasil.\n\nInstituição: Instituto Serrapilheira\nPúblico-alvo: Pesquisadores e pos-doutorandos\nTipo: Pesquisa\nAbertura das inscrições: Não informado\nPrazo final: 08/01/2027\n\nLink oficial do edital:\nhttps://serrapilheira.org/ano/chamada-colaborativa-2026/\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Serrapilheira #Projetosdepesquisa #Chamadapublica #Pesquisadores #Prazofinal",
       "card_header": "EDITAL SERRAPILHEIRA",
       "card_title": "1ª chamada pública de colaboração",
       "card_deadline": "PRAZO: 08/01",
@@ -184,7 +139,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 7,
+      "posicao_fila": 5,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_6822bd84",
       "titulo": "Programa Brasileiro de Professores no CERN",
       "fonte": "CAPES",
@@ -197,7 +152,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 11,
+      "urgencia_dias": 10,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programas-de-cooperacao-internacional-de-formacao-de-professores-da-educacao-basica/programa-brasileiro-de-professores-no-cern",
@@ -210,7 +165,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 8,
+      "posicao_fila": 6,
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_e3276423",
       "titulo": "35/2026 -",
       "fonte": "FACEPE",
@@ -223,7 +178,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 11,
+      "urgencia_dias": 10,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.facepe.br/wp-content/uploads/2026/10/Edital_FACEPE_35_2026_PBPG_2027.1.pdf",
@@ -236,7 +191,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 9,
+      "posicao_fila": 7,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__9a978eb6",
       "titulo": "PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1",
       "fonte": "FAPESP",
@@ -249,7 +204,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 13,
+      "urgencia_dias": 12,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18434",
@@ -262,7 +217,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 10,
+      "posicao_fila": 8,
       "id": "fundacao_carlos_chagas_filho_de_amparo_a_2cfe607e",
       "titulo": "Edital FAPERJ Nº 37/2026 – Programa Bolsa de Pós-Doutorado Sênior (PDS)",
       "fonte": "FAPERJ",
@@ -275,7 +230,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 14,
+      "urgencia_dias": 13,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_37_2026_–_Bolsa_de_Pós-Doutorado_Sênior_(PDS).pdf",
@@ -288,7 +243,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 11,
+      "posicao_fila": 9,
       "id": "conselho_nacional_de_desenvolvimento_cie_507fe90e",
       "titulo": "Chamada Pública CNPq/Petrobras nº 31/2026 - Projeto InspirAÇÃO",
       "fonte": "CNPQ",
@@ -301,7 +256,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 15,
+      "urgencia_dias": 14,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
@@ -314,7 +269,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 12,
+      "posicao_fila": 10,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_277fb150",
       "titulo": "Projetos de Cooperação entre Instituições para Qualificação de Profissionais de Nível Superior (PCI)",
       "fonte": "CAPES",
@@ -327,7 +282,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 18,
+      "urgencia_dias": 17,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
@@ -340,7 +295,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 13,
+      "posicao_fila": 11,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_315be8dc",
       "titulo": "Chamada Pública de Unidades Embrapii nº 01/2026 – 3 Institutos Federais",
       "fonte": "EMBRAPII",
@@ -353,7 +308,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 22,
+      "urgencia_dias": 21,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://embrapii.org.br/chamadas-publicas/chamada-publica-de-unidades-embrapii-no-01-2026/",
@@ -366,7 +321,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 14,
+      "posicao_fila": 12,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__87ba0e73",
       "titulo": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
       "fonte": "FAPESP",
@@ -379,7 +334,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 26,
+      "urgencia_dias": 25,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18515",
@@ -392,7 +347,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 15,
+      "posicao_fila": 13,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__fb4efa9f",
       "titulo": "Auxílio à Inovação Regular – Iniciação Tecnológica: Bolsa FAPESP de Iniciação Tecnológica (IT)",
       "fonte": "FAPESP",
@@ -405,7 +360,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 29,
+      "urgencia_dias": 28,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18570",
@@ -418,7 +373,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 16,
+      "posicao_fila": 14,
       "id": "fundacao_carlos_chagas_filho_de_amparo_a_dee3d643",
       "titulo": "Edital FAPERJ Nº 43/2026 – Programa Luiz Pinguelli Rosa de Apoio à Mobilidade e Instalação de Pesquisadores Originários de Regiões em Conflitos em ICTs do Estado do Rio de Janeiro – 4ª Edição 2027/2028",
       "fonte": "FAPERJ",
@@ -431,7 +386,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 35,
+      "urgencia_dias": 34,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_43_2026_–_Programa_Luiz_Pinguelli_Rosa_de_Apoio_à_Mobilidade_e_Instalação_de_Pesquisadores_Originários_de_Regiões_em_Conflito_ou_Refugiados_-_4ª_edição_-_2027-2028.pdf",
@@ -444,7 +399,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 17,
+      "posicao_fila": 15,
       "id": "conselho_nacional_de_desenvolvimento_cie_53a09d36",
       "titulo": "Chamada Pública CNPq/Embrapii nº 39/2026 - Programa de Mestrado e Doutorado para Inovação (MAI/DAI) CNPq/Embrapii",
       "fonte": "CNPQ",
@@ -457,7 +412,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 43,
+      "urgencia_dias": 42,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
@@ -470,7 +425,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 18,
+      "posicao_fila": 16,
       "id": "conselho_nacional_de_desenvolvimento_cie_58f61a96",
       "titulo": "Chamada Pública CNPq/MCTI N° 36/2026 - Apoio a cursos de curta duração em biodiversidade, no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica (CFBBA)",
       "fonte": "CNPQ",
@@ -483,7 +438,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 43,
+      "urgencia_dias": 42,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
@@ -496,7 +451,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 19,
+      "posicao_fila": 17,
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_b46fd5e4",
       "titulo": "Edital nº 39/2026 — Programa de Bolsas de Incentivo Acadêmico(BIA 2027)",
       "fonte": "FACEPE",
@@ -509,7 +464,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 46,
+      "urgencia_dias": 45,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www2.facepe.br/wp-content/uploads/2026/12/Edital_FACEPE_39-2026_BIA_-_Bolsa_de_Incentivo_Academico.pdf",
@@ -522,7 +477,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 20,
+      "posicao_fila": 18,
       "id": "conselho_nacional_das_fundacoes_estaduai_2ec029ee",
       "titulo": "Serrapilheira lança edital com R$ 3 milhões em apoio a cinco jovens cientistas",
       "fonte": "CONFAP",
@@ -535,7 +490,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 46,
+      "urgencia_dias": 45,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://news.confap.org.br/serrapilheira-lanca-edital-com-r-3-milhoes-em-apoio-a-cinco-jovens-cientistas/",
@@ -548,20 +503,20 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 21,
+      "posicao_fila": 19,
       "id": "conselho_nacional_de_desenvolvimento_cie_96ed289a",
       "titulo": "Chamada CNPq/MIR Nº 22/2026 - Ciência e Tecnologia para Fortalecimento do Sistema Nacional de Promoção da Igualdade Racial",
       "fonte": "CNPQ",
       "orgao": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
       "prazo": "2027-02-15",
-      "status": "ajuste_horario_em_revisao",
+      "status": "atualizado",
       "score_editorial": 0,
       "ultima_postagem": "2026-12-24T18:01:00.975572-03:00",
       "quantidade_postagens": 1,
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 46,
+      "urgencia_dias": 45,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/chamada-publica-cnpq-N-22-2026",
@@ -574,7 +529,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 22,
+      "posicao_fila": 20,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_7eeb3dd0",
       "titulo": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026",
       "fonte": "CAPES",
@@ -587,7 +542,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 48,
+      "urgencia_dias": 47,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
@@ -600,7 +555,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 23,
+      "posicao_fila": 21,
       "id": "fundacao_carlos_chagas_filho_de_amparo_a_78c265b3",
       "titulo": "Edital FAPERJ Nº 42/2026 – Programa de Mobilidade Internacional FAPERJ-FRANÇA (6ª edição)",
       "fonte": "FAPERJ",
@@ -613,7 +568,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 48,
+      "urgencia_dias": 47,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_42_2026_–_Programa_de_Mobilidade_Internacional_FAPERJ-FRANÇA_(6ª_edição).pdf",
@@ -626,7 +581,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 24,
+      "posicao_fila": 22,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_3761be4a",
       "titulo": "Chamada Pública Centro de Competência Embrapii nº 02/2026 – Inteligência Artificial para Produtividade Industrial",
       "fonte": "EMBRAPII",
@@ -639,7 +594,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 50,
+      "urgencia_dias": 49,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-02-2026/",
@@ -652,7 +607,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 25,
+      "posicao_fila": 23,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__ee23fe8c",
       "titulo": "Chamada Pesquisa e Desenvolvimento de Plataformas Digitais Baseadas em Software Livre e Protocolos Abertos",
       "fonte": "FAPESP",
@@ -665,7 +620,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 53,
+      "urgencia_dias": 52,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18444",
@@ -678,7 +633,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 26,
+      "posicao_fila": 24,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__c286716f",
       "titulo": "SPRINT 2026",
       "fonte": "FAPESP",
@@ -691,7 +646,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 53,
+      "urgencia_dias": 52,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18407",
@@ -704,7 +659,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 27,
+      "posicao_fila": 25,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__09bd0d35",
       "titulo": "Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação",
       "fonte": "FAPESP",
@@ -717,7 +672,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 53,
+      "urgencia_dias": 52,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18456",
@@ -730,7 +685,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 28,
+      "posicao_fila": 26,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__89a27b18",
       "titulo": "Edital do Programa FICA-SP (Fixação e Incentivo à Carreira Acadêmica em São Paulo)",
       "fonte": "FAPESP",
@@ -743,7 +698,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 57,
+      "urgencia_dias": 56,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18238",
@@ -756,7 +711,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 29,
+      "posicao_fila": 27,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_4e806dfe",
       "titulo": "Chamada Interna nº 03 para Projetos de Alto Impacto em Descarbonização e Circularidade nos Setores de Aço e Cimento – GIZ/IKI",
       "fonte": "EMBRAPII",
@@ -769,7 +724,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 57,
+      "urgencia_dias": 56,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://embrapii.org.br/chamadas-publicas/chamada-interna-no-03-para-projetos-de-alto-impacto-em-descarbonizacao-do-setor-de-aco-e-cimento-giz/",
@@ -782,7 +737,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 30,
+      "posicao_fila": 28,
       "id": "conselho_nacional_de_desenvolvimento_cie_56c23fd2",
       "titulo": "Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
       "fonte": "CNPQ",
@@ -795,7 +750,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 60,
+      "urgencia_dias": 59,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
@@ -808,7 +763,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 31,
+      "posicao_fila": 29,
       "id": "conselho_nacional_de_desenvolvimento_cie_648e9f22",
       "titulo": "CHAMADA CNPq N° 38/2026 - CIÊNCIA, TECNOLOGIA E INOVAÇÃO PARA ENFRENTAMENTO AO FEMINICÍDIO E ÀS VIOLÊNCIAS DE GÊNERO CONTRA AS MULHERES NO BRASIL",
       "fonte": "CNPQ",
@@ -821,7 +776,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 61,
+      "urgencia_dias": 60,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
@@ -834,7 +789,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 32,
+      "posicao_fila": 30,
       "id": "conselho_nacional_de_desenvolvimento_cie_545acf93",
       "titulo": "Chamada CNPq/MCTI/FNDCT - CT-HIDRO Nº 27/2026 – Vulnerabilidades em Eventos Climáticos Extremos",
       "fonte": "CNPQ",
@@ -847,7 +802,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 62,
+      "urgencia_dias": 61,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
@@ -860,7 +815,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 33,
+      "posicao_fila": 31,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__aff197c3",
       "titulo": "Chamada de Propostas FAPESP e Instituto Pasteur de Montevideo 2026",
       "fonte": "FAPESP",
@@ -873,7 +828,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 63,
+      "urgencia_dias": 62,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18455",
@@ -886,7 +841,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 34,
+      "posicao_fila": 32,
       "id": "empresa_brasileira_de_pesquisa_e_inovaca_8306f6f9",
       "titulo": "Chamada Pública Centro de Competência Embrapii nº 01/2026 – Minerais Críticos para Transição Energética",
       "fonte": "EMBRAPII",
@@ -899,7 +854,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 64,
+      "urgencia_dias": 63,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://embrapii.org.br/chamadas-publicas/chamada-publica-centro-de-competencia-embrapii-no-01-2026/",
@@ -912,7 +867,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 35,
+      "posicao_fila": 33,
       "id": "conselho_nacional_de_desenvolvimento_cie_7eedb51d",
       "titulo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
       "fonte": "CNPQ",
@@ -925,7 +880,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 71,
+      "urgencia_dias": 70,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
@@ -938,7 +893,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 36,
+      "posicao_fila": 34,
       "id": "coordenacao_de_aperfeicoamento_de_pessoa_9a543277",
       "titulo": "Programa de Mobilidade Brasillinois",
       "fonte": "CAPES",
@@ -951,7 +906,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 90,
+      "urgencia_dias": 89,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-de-mobilidade-brasillinois",
@@ -964,7 +919,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 37,
+      "posicao_fila": 35,
       "id": "conselho_nacional_de_desenvolvimento_cie_14e1e4ae",
       "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
       "fonte": "CNPQ",
@@ -977,7 +932,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 90,
+      "urgencia_dias": 89,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
@@ -990,7 +945,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 38,
+      "posicao_fila": 36,
       "id": "conselho_nacional_de_desenvolvimento_cie_cdd4ed91",
       "titulo": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
       "fonte": "CNPQ",
@@ -1003,7 +958,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 90,
+      "urgencia_dias": 89,
       "risco_vencimento": "prazo_futuro_confirmado_com_horario",
       "prazo_com_horario": true,
       "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
@@ -1016,7 +971,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 39,
+      "posicao_fila": 37,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__fe0a452e",
       "titulo": "Chamada de Propostas CEPID – Ciências da Saúde, Biológicas, Agronomia e Veterinária",
       "fonte": "FAPESP",
@@ -1029,7 +984,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 120,
+      "urgencia_dias": 119,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesp.br/18565",
@@ -1042,7 +997,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 40,
+      "posicao_fila": 38,
       "id": "fundacao_de_amparo_a_pesquisa_do_estado__0ad58335",
       "titulo": "DIRETRIZES ESPECÍFICAS DA FAPEAM - CHAMADA TRANSNACIONAL CONJUNTA TRAJETÓRIAS PARA AS FLORESTAS: CONSTRUINDO CONHECIMENTO E SOLUÇÕES PARA FLORESTAS RESILIENTES E UM FUTURO SUSTENTÁVEL DE BASE FLORESTAL - “CHAMADA FOREST 2026”",
       "fonte": "FAPEAM",
@@ -1055,7 +1010,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 153,
+      "urgencia_dias": 152,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://www.fapeam.am.gov.br/wp-content/uploads/2026/10/Chamada-FOREST-2026-Resolucao-CD-038-2026-Proc.-2780-2026-03.pdf",
@@ -1068,7 +1023,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 41,
+      "posicao_fila": 39,
       "id": "fundacao_de_amparo_a_pesquisa_e_inovacao_77bc2ae8",
       "titulo": "EDITAL SUPLEMENTAR FAPESC N.º 66/2025 PROGRAMA HORIZONTE EUROPA (2026–2027)",
       "fonte": "FAPESC",
@@ -1081,7 +1036,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 181,
+      "urgencia_dias": 180,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesc.sc.gov.br/wp-content/uploads/2025/11/documento_do_processo_materializado-3.pdf",
@@ -1094,7 +1049,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 42,
+      "posicao_fila": 40,
       "id": "fundacao_de_amparo_a_pesquisa_e_inovacao_8e9b374d",
       "titulo": "EDITAL SUPLEMENTAR DE SUBVENÇÃO ECONÔMICA FAPESC N.º 65/2025 PROGRAMA HORIZONTE EUROPA (2026–2027)",
       "fonte": "FAPESC",
@@ -1107,7 +1062,7 @@
       "instagram_feed_publicado": true,
       "validacao_inscricoes": "HOLD_editorial_repostagem_suspensa",
       "repostagem_bloqueada": true,
-      "urgencia_dias": 547,
+      "urgencia_dias": 546,
       "risco_vencimento": "prazo_futuro_sem_horario",
       "prazo_com_horario": false,
       "link": "https://fapesc.sc.gov.br/wp-content/uploads/2025/11/Edital-65_2025-Horizonte-Europa-assinado.pdf",
@@ -1120,7 +1075,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 43,
+      "posicao_fila": 41,
       "id": "instituto_de_pesquisa_economica_aplicada_b39f146d",
       "titulo": "Processo Seletivo Simplificado PROCIN 002/2026 -",
       "fonte": "IPEA",
@@ -1146,7 +1101,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 44,
+      "posicao_fila": 42,
       "id": "instituto_de_pesquisa_economica_aplicada_8f2f8b18",
       "titulo": "Processo Seletivo Simplificado PROCIN 003/2026 -",
       "fonte": "IPEA",
@@ -1172,7 +1127,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 45,
+      "posicao_fila": 43,
       "id": "fundacao_de_amparo_a_ciencia_e_tecnologi_a999578f",
       "titulo": "Edital nº 36/2026 — Ciência, Tecnologia e Inovação nos Museus de Pernambuco",
       "fonte": "FACEPE",
@@ -1198,7 +1153,7 @@
       "card_footer_note": "Link do edital e detalhes abaixo."
     },
     {
-      "posicao_fila": 46,
+      "posicao_fila": 44,
       "id": "fundacao_de_apoio_a_pesquisa_do_estado_d_271e831e",
       "titulo": "Fapern lança edital para vaga remanescente com atuação em Mossoró",
       "fonte": "FAPERN",

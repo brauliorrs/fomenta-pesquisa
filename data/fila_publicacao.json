@@ -1,31 +1,65 @@
 {
-  "generated_at": "2026-12-31T18:41:28.247786-03:00",
+  "generated_at": "2027-01-01T07:42:16.699672-03:00",
   "criterio": "triagem_automatica_nao_equivale_a_inscricoes_confirmadas",
-  "total_elegiveis_automaticamente": 0,
+  "total_elegiveis_automaticamente": 1,
   "previsao_capacidade": {
-    "gerado_em": "2026-12-31T18:42:09.093405-03:00",
+    "gerado_em": "2027-01-01T08:14:33.297812-03:00",
     "modelo": "previsao_conservadora_um_carrossel_por_dia_sem_postagem_automatica",
     "capacidade_diaria": 10,
     "publicacoes_feed_hoje": 0,
     "carrossel_ja_publicado_hoje": false,
     "capacidade_restante_hoje": 10,
-    "total_ineditos": 0,
-    "previstos_no_horizonte": 0,
+    "total_ineditos": 1,
+    "previstos_no_horizonte": 1,
     "em_risco_antes_do_vencimento": 0,
     "itens_em_risco": [],
     "fora_do_horizonte": 0,
     "ids_fora_do_horizonte": [],
-    "previsoes": [],
+    "previsoes": [
+      {
+        "id": "instituto_de_pesquisa_economica_aplicada_81102393",
+        "data_prevista": "2027-01-01",
+        "prazo": "2027-01-18",
+        "horario_publicacao_confirmado": false
+      }
+    ],
     "alerta_gargalo": false,
     "horizonte_dias": 60,
     "observacao": "Previsão, não agendamento. Dias futuros no próprio vencimento não são considerados sem hora comprovada de publicação."
   },
   "total_registros_catalogo_distintos": 297,
-  "total_bloqueados_ou_sem_prazo": 251,
-  "total_encerrados_monitorados": 11,
+  "total_bloqueados_ou_sem_prazo": 252,
+  "total_encerrados_monitorados": 9,
   "tipo_fila": "fila_1_ineditos",
-  "total_prontos": 0,
-  "total_ineditos": 0,
-  "total_ja_publicados": 46,
-  "itens": []
+  "total_prontos": 1,
+  "total_ineditos": 1,
+  "total_ja_publicados": 44,
+  "itens": [
+    {
+      "posicao_fila": 1,
+      "id": "instituto_de_pesquisa_economica_aplicada_81102393",
+      "titulo": "Chamada Pública 040/2026",
+      "fonte": "IPEA",
+      "orgao": "Instituto de Pesquisa Economica Aplicada",
+      "prazo": "2027-01-18",
+      "status": "novo",
+      "score_editorial": 90,
+      "ultima_postagem": null,
+      "quantidade_postagens": 0,
+      "instagram_feed_publicado": false,
+      "validacao_inscricoes": "triagem_automatica_sem_homologacao_do_prazo_oficial",
+      "repostagem_bloqueada": false,
+      "urgencia_dias": 17,
+      "risco_vencimento": "prazo_futuro_sem_horario",
+      "prazo_com_horario": false,
+      "link": "https://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16655-chamada-publica-040-2026",
+      "caption": "Oportunidade no radar: Chamada Pública 040/2026\n\nIpea - Instituto de Pesquisa Econômica Aplicada.\n\nInstituição: Instituto de Pesquisa Economica Aplicada\nPúblico-alvo: Pesquisadores e bolsistas\nTipo: Pesquisa\nAbertura das inscrições: Não informado\nPrazo final: 18/01/2027\n\nLink oficial do edital:\nhttps://www.ipea.gov.br/portal/bolsas-de-pesquisa-lista/16655-chamada-publica-040-2026\n\nSalve este post para consultar depois e compartilhe com quem pode aproveitar esta oportunidade.\nNo post, o link do edital e os detalhes ficam logo abaixo na legenda.\n\n#Editalaberto #Fomentopesquisa #Pesquisa #Ciencia #Oportunidadeacademica #Ipea #Projetosdepesquisa #Chamadapublica #Pesquisadores",
+      "card_header": "EDITAL IPEA",
+      "card_title": "Chamada Pública 040/2026",
+      "card_deadline": "PRAZO: 18/01",
+      "card_summary": "Ipea - Instituto de Pesquisa Econômica Aplicada.",
+      "card_handle": "@editais.pesquisa",
+      "card_footer_note": "Link do edital e detalhes abaixo."
+    }
+  ]
 }
